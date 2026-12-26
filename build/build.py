@@ -33,6 +33,48 @@ for l in R('items.txt').splitlines():
     assert f[5] in CATS and all(m in MODELS for m in f[6].split(',') if m),l[:40]
     items.append(dict(id=f[0],date=f[1],len=f[2],views=v,ch=f[4],cat=f[5],models=[m for m in f[6].split(',') if m],s=[Lv,U,T,H,E],total=Lv+U+T+H+E,title=f[8],hu=f[9],en=f[10]))
 assert len(items)==100 and len({i['id'] for i in items})==100
+# --- nézettségtörténet, eszközök, receptek, how-to ---
+HIST=json.loads(R('history.json')) if os.path.exists(os.path.join(B,'history.json')) else {}
+def parse_kv(path):
+    out={};cur=None
+    for l in R(path).splitlines():
+        if not l.strip() or l.startswith('#'): continue
+        if l[0] in '@=': cur=l[1:];out[cur]={};continue
+        k,v=l.split(':',1);out[cur].setdefault(k.strip(),[]).append(v.strip())
+    return out
+RECIPES={}
+for rid,d in parse_kv('recipes.txt').items():
+    r={}
+    for k in 'TNSPQW':
+        for lg in ('hu','en'):
+            v=d[k+'.'+lg][0]; r.setdefault(k,{})[lg]=v if k in 'TQ' else [x.strip() for x in v.split(';;')]
+    RECIPES[rid]=r
+TOOLS={}
+for l in R('tools.txt').splitlines():
+    if l.strip() and not l.startswith('#'):
+        f=l.split('|'); assert len(f)==5,l; TOOLS[f[0]]=dict(n=f[1],u=f[2],hu=f[3],en=f[4])
+HOW={}
+for head,d in parse_kv('how.txt').items():
+    i,r,t=head.split('|'); assert r in RECIPES,head
+    subs=[]
+    for srow in d.get('s',[]):
+        p=[x.strip() for x in srow.split(' ~ ')]; assert len(p) in (2,5),srow
+        sec=0
+        for part in p[0].split(':'): sec=sec*60+int(part)
+        subs.append(dict(ts=p[0],sec=sec,t=p[1],r=p[2] if len(p)==5 else '',x=dict(hu=p[3],en=p[4]) if len(p)==5 else None))
+    HOW[i]=dict(r=r,t=[x for x in t.split(',') if x],x=dict(hu=d['x.hu'][0],en=d['x.en'][0]),m=dict(hu=d['m.hu'][0],en=d['m.en'][0]),
+        links=[[x.strip() for x in lr.split(' ~ ')] for lr in d.get('l',[])],subs=subs)
+tnow=datetime.datetime.fromisoformat(meta['to']+'T12:00:00')
+for i in items:
+    h=HIST.get(i['id'],[])
+    if h: i['views']=h[-1][1]
+    i['s'][4]=round(max(0,min(10,10*(math.log10(max(i['views'],1))-4.3)/2.4))); i['total']=sum(i['s'])
+    days=max(1.0,(tnow-datetime.datetime.fromisoformat(i['date']+'T12:00:00')).total_seconds()/86400+0.5)
+    i['vpd']=round(i['views']/days); i['vh']=h; i['pace']=0; i['pwin']=0
+    if len(h)>=2:
+        t0,t1=[datetime.datetime.fromisoformat(x[0].replace('Z','+00:00')) for x in h[-2:]]; dt=(t1-t0).total_seconds()/3600
+        if dt>=0.3 and h[-1][1]>h[-2][1]: i['pace']=round((h[-1][1]-h[-2][1])/dt); i['pwin']=round(dt*60)
+    hw=HOW[i['id']]; i['tools']=hw['t']; i['how']=hw
 items.sort(key=lambda i:(-i['total'],-i['views']))
 prev=json.loads(R('prev.json')) if os.path.exists(os.path.join(B,'prev.json')) else None
 for n,i in enumerate(items,1):
@@ -42,7 +84,7 @@ now=datetime.datetime.now(zoneinfo.ZoneInfo('Europe/Budapest')); stamp=meta.get(
 d0,d1=datetime.date.fromisoformat(meta['from']),datetime.date.fromisoformat(meta['to'])
 assert all(meta['from']<=i['date']<=meta['to'] for i in items)
 DATA=dict(version=meta['version'],stamp=stamp,**{'from':meta['from'],'to':meta['to']},days=(d1-d0).days,first=prev is None,items=items,changes=meta['changes'],
- cats={k:dict(hu=v[0],en=v[1],c=v[2],dhu=v[3],den=v[4]) for k,v in CATS.items()},models={k:dict(n=v[0],o=v[1],u=v[2],s=v[3]) for k,v in MODELS.items()},pw='5ad5a6a232cbab8f4deafea56847f4a71dcf32164c4cfc70cd822e43b0d25909')
+ cats={k:dict(hu=v[0],en=v[1],c=v[2],dhu=v[3],den=v[4]) for k,v in CATS.items()},models={k:dict(n=v[0],o=v[1],u=v[2],s=v[3]) for k,v in MODELS.items()},recipes=RECIPES,tools=TOOLS,pw='5ad5a6a232cbab8f4deafea56847f4a71dcf32164c4cfc70cd822e43b0d25909')
 b64=lambda p:base64.b64encode(open(p,'rb').read()).decode()
 SZE=os.path.join(B,'logo')
 def sze(n):

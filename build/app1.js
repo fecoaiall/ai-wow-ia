@@ -23,7 +23,16 @@ const T={hu:{
  ch_t:'Mi változott?',ch_p:'A portál minden pénteken délben frissül. Itt látod, mi változott az előző kiadáshoz képest.',dl_t:'Letöltések',dl_p:'A nyitófilm, a teljes lista és a logó letölthető formában.',
  st_t:'Statisztika',st_lock:'Ez a rész jelszóval védett.',st_pw:'Jelszó',st_go:'Belépés',st_bad:'Nem megfelelő jelszó.',st_out:'Kilépés',st_ref:'Frissítés',st_own:'A saját megnyitásaimat ne számolja ebben a böngészőben',st_load:'Betöltés…',st_ok:'Élő adat · frissítve: ',st_err:'A számlálószolgáltatás most nem érhető el.',st_items:'Legtöbbször megnyitott projektek',st_itemsb:'Projektszámlálók betöltése',st_days:'Megnyitások naponta (30 nap)',st_sec:'Melyik részt nézik?',st_how:'Hogyan használják?',st_since:'az előző megnézésed óta',
  st_note:'Mit számol? Egy megnyitás = egy böngészőlap-munkamenet. A „Böngészők” egy böngészőt csak egyszer számol. A számokat a külső, ingyenes Abacus szolgáltatás tárolja; csak darabszám megy ki, személyes adat, IP-cím vagy süti nem. A jelszó a megjelenítést védi ebben az oldalban; a számlálók technikailag nem titkosak, aki a forráskódból kikeresi a címüket, lekérdezheti őket.',
- sk:{open:'Megnyitás',uniq:'Böngészők',lang_hu:'Magyar nyelven',lang_en:'Angol nyelven',dev_m:'Telefonról',dev_d:'Számítógépről',yt:'Videóra kattintás',intro:'Nyitófilm indítása',det:'Részletoldal megnyitása',mob:'Mobilnézet gomb',thl:'Világos téma',fav:'Kedvencnek jelölés',gal:'Galaxis megnyitása',surp:'„Lepj meg!”',csv:'CSV-export'},
+ sk:{open:'Megnyitás',uniq:'Böngészők',lang_hu:'Magyar nyelven',lang_en:'Angol nyelven',dev_m:'Telefonról',dev_d:'Számítógépről',yt:'Videóra kattintás',intro:'Nyitófilm indítása',det:'Részletoldal megnyitása',mob:'Mobilnézet gomb',thl:'Világos téma',fav:'Kedvencnek jelölés',gal:'Galaxis megnyitása',surp:'„Lepj meg!”',csv:'CSV-export',copy:'Prompt másolása'},
+ 'm.how':'Így csináld meg','m.an/views':'Nézettség','m.an/tools':'Eszközök',dayu:'nap',houru:'óra',toolsl:'Eszközök',s_vpd:'Napi átlag',s_pace:'Mért ütem',byrec:'Útmutató',bytool:'Eszköz',
+ d_more:'Miről szól?',d_views:'Nézettség',d_tools:'Eszközök és rendszerek',d_how:'Így csináld meg',d_need:'Mi kell hozzá?',d_spec:'Specifikáció és beállítás',d_steps:'Lépésről lépésre',d_warn:'Buktatók',d_prompt:'Minta prompt',d_links:'A készítő anyagai és háttér',d_subs:'A videó részei',d_score:'Pontszám',
+ d_copy:'Prompt másolása',d_copied:'A prompt a vágólapra került',d_jump:'Ugrás a videóban',d_all:'Mind kinyitása / becsukása',d_same:'Ugyanígy készítheted el',d_role:'Mire való?',d_tool:'Eszköz',
+ d_pnote:'Saját mintaprompt, a videó leírása alapján írtuk; a készítő eredeti promptjait (ahol közzétette) a linkek között találod.',
+ d_src:'Az útmutató a videó leírására és fejezeteire épül, a videó teljes megnézése nélkül. Az árak, keretek és elérhetőségek a készítők közlései a megjelenés idején.',
+ v_total:'Összes megtekintés',v_vpd:'Átlag naponta a megjelenés óta',v_pace:'Mért ütem',v_rank:'Helyezés nézettség szerint',v_win:'perces mérés alapján',v_nopace:'még nincs két mérés',v_hist:'Mérési pontok',v_note:'A görbe a portál frissítéseikor rögzített értékekből épül; az első két pont ugyanazon a napon készült, ezért az ütem csak tájékoztató.',
+ h_t:'Így csináld meg',h_p:'Tizenkilenc útmutató-típus. Mindegyik megmondja, mi kell hozzá, milyen beállítással, milyen lépésekben, és ad egy másolható mintapromptot. A projektek részletoldalán a videóra szabva jelennek meg.',h_n:'projekt',
+ av_t:'Nézettség',av_p:'Ki mennyit ért el, és most milyen ütemben nő.',av_c1:'Legtöbb megtekintés',av_c2:'Legnagyobb napi átlag',av_c3:'Leggyorsabban növők (mért ütem)',
+ at2_t:'Eszközök és rendszerek',at2_p:'Melyik eszköz hány projektben szerepel. Kattints egy eszközre a hozzá tartozó projektekért.',
  foot:'Széchenyi István Egyetem · Szauter Ferenc (FECO) · A videók a készítőik tulajdonai; a portál csak hivatkozik rájuk.'
 },en:{
  sub:'From Artificial Intelligence to Intelligence Amplified – and back',tag:'The 100 most jaw-dropping AI projects of the last 15 days',
@@ -42,20 +51,29 @@ const T={hu:{
  ch_t:'What changed?',ch_p:'The portal is updated every Friday at noon. This page shows what changed since the previous edition.',dl_t:'Downloads',dl_p:'The opening film, the full list and the logo in downloadable form.',
  st_t:'Statistics',st_lock:'This section is password protected.',st_pw:'Password',st_go:'Enter',st_bad:'Incorrect password.',st_out:'Sign out',st_ref:'Refresh',st_own:'Do not count my own visits in this browser',st_load:'Loading…',st_ok:'Live data · updated: ',st_err:'The counter service is not reachable right now.',st_items:'Most opened projects',st_itemsb:'Load project counters',st_days:'Opens per day (30 days)',st_sec:'Which sections are viewed?',st_how:'How is it used?',st_since:'since your last visit',
  st_note:'What is counted? One open = one browser-tab session. “Browsers” counts each browser once. Numbers are stored by the free external Abacus service; only counts are sent, no personal data, IP address or cookies. The password protects the display on this page; the counters themselves are not technically secret, and anyone who digs their address out of the source code could query them.',
- sk:{open:'Opens',uniq:'Browsers',lang_hu:'In Hungarian',lang_en:'In English',dev_m:'From phone',dev_d:'From computer',yt:'Video clicks',intro:'Opening film plays',det:'Detail pages opened',mob:'Mobile view button',thl:'Light theme',fav:'Starred as favourite',gal:'Galaxy opened',surp:'“Surprise me!”',csv:'CSV export'},
+ sk:{open:'Opens',uniq:'Browsers',lang_hu:'In Hungarian',lang_en:'In English',dev_m:'From phone',dev_d:'From computer',yt:'Video clicks',intro:'Opening film plays',det:'Detail pages opened',mob:'Mobile view button',thl:'Light theme',fav:'Starred as favourite',gal:'Galaxy opened',surp:'“Surprise me!”',csv:'CSV export',copy:'Prompt copies'},
+ 'm.how':'How to do it','m.an/views':'Views','m.an/tools':'Tools',dayu:'day',houru:'hour',toolsl:'Tools',s_vpd:'Daily average',s_pace:'Measured pace',byrec:'Guide',bytool:'Tool',
+ d_more:'What is it about?',d_views:'Views',d_tools:'Tools and systems',d_how:'How to do it',d_need:'What you need',d_spec:'Specification and settings',d_steps:'Step by step',d_warn:'Pitfalls',d_prompt:'Sample prompt',d_links:'Creator materials and background',d_subs:'Parts of the video',d_score:'Score',
+ d_copy:'Copy prompt',d_copied:'Prompt copied to clipboard',d_jump:'Jump to this part',d_all:'Open / close all',d_same:'Make it the same way',d_role:'What is it for?',d_tool:'Tool',
+ d_pnote:'Our own sample prompt, written from the video description; the creator\'s original prompts (where published) are among the links.',
+ d_src:'The guide is based on the video description and chapters, without watching the full video. Prices, limits and availability are the creators\' statements at the time of release.',
+ v_total:'Total views',v_vpd:'Average per day since release',v_pace:'Measured pace',v_rank:'Rank by views',v_win:'minute measurement',v_nopace:'not yet two measurements',v_hist:'Data points',v_note:'The curve is built from values recorded at each portal update; the first two points are from the same day, so the pace is indicative only.',
+ h_t:'How to do it',h_p:'Nineteen types of guide. Each says what you need, with which settings, in which steps, and gives a sample prompt to copy. On each project page they appear tailored to the video.',h_n:'projects',
+ av_t:'Views',av_p:'Who reached how many, and how fast it is growing now.',av_c1:'Most views',av_c2:'Highest daily average',av_c3:'Fastest growing (measured pace)',
+ at2_t:'Tools and systems',at2_p:'Which tool appears in how many projects. Click a tool for its projects.',
  foot:'Széchenyi István University · Ferenc Szauter (FECO) · Videos belong to their creators; this portal only links to them.'
 }};
 const t=k=>T[L][k]??k;
-const IT=DATA.items,BY=Object.fromEntries(IT.map(i=>[i.id,i])),CAT=DATA.cats,MOD=DATA.models;
+const IT=DATA.items,BY=Object.fromEntries(IT.map(i=>[i.id,i])),CAT=DATA.cats,MOD=DATA.models,REC=DATA.recipes,TOOL=DATA.tools;
 const catName=c=>CAT[c][L],fmtN=n=>n.toLocaleString(L==='hu'?'hu-HU':'en-GB');
-const fmtV=v=>v>=1e6?(v/1e6).toLocaleString(L==='hu'?'hu-HU':'en-GB',{maximumFractionDigits:1})+' M':Math.round(v/1e3)+(L==='hu'?' E':'K');
+const fmtV=v=>v<1000?String(v):v>=1e6?(v/1e6).toLocaleString(L==='hu'?'hu-HU':'en-GB',{maximumFractionDigits:1})+' M':Math.round(v/1e3)+(L==='hu'?' E':'K');
 const fmtD=d=>{const x=new Date(d+'T12:00:00');return x.toLocaleDateString(L==='hu'?'hu-HU':'en-GB',{month:'short',day:'numeric'})};
 const yt=id=>'https://www.youtube.com/watch?v='+id;
 const ph=it=>'data:image/svg+xml,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180"><rect width="320" height="180" fill="#161A2C"/><circle cx="160" cy="90" r="46" fill="none" stroke="${CAT[it.cat].c}" stroke-width="10" opacity=".7"/><path d="M148 70l34 20-34 20z" fill="${CAT[it.cat].c}"/></svg>`);
 let fav=new Set(LS.get('fav',[]));
 /* ---------- menü ---------- */
-const MENU=[{grp:'g1'},{r:'home',ico:'⌂'},{k:'top',ico:'★',kids:[{r:'top/all'},{k:'tiers',kids:TIERS.map(x=>({r:'top/tier/'+x,tier:x}))},{k:'cats',kids:Object.keys(CAT).map(c=>({r:'top/cat/'+c,cat:c}))}]},{r:'galaxy',ico:'✦'},
- {grp:'g2'},{k:'an',ico:'∑',kids:['overview','models','creators','timeline'].map(x=>({r:'an/'+x}))},{r:'score',ico:'%'},{r:'name',ico:'◆'},
+const MENU=[{grp:'g1'},{r:'home',ico:'⌂'},{k:'top',ico:'★',kids:[{r:'top/all'},{k:'tiers',kids:TIERS.map(x=>({r:'top/tier/'+x,tier:x}))},{k:'cats',kids:Object.keys(CAT).map(c=>({r:'top/cat/'+c,cat:c}))}]},{r:'galaxy',ico:'✦'},{r:'how',ico:'✎'},
+ {grp:'g2'},{k:'an',ico:'∑',kids:['overview','views','tools','models','creators','timeline'].map(x=>({r:'an/'+x}))},{r:'score',ico:'%'},{r:'name',ico:'◆'},
  {grp:'g3'},{r:'fav',ico:'☆'},{r:'changes',ico:'↻'},{r:'dl',ico:'↓'},{r:'stats',ico:'▤'}];
 const leaves=[];(function w(n,p){n.forEach(x=>{if(x.kids)w(x.kids,p.concat(x.k));else if(x.r){x.path=p;leaves.push(x)}})})(MENU,[]);
 const label=x=>x.tier?T[L].tier[x.tier]:x.cat?catName(x.cat):t('m.'+(x.r||x.k));
@@ -84,26 +102,28 @@ function mini(it){return `<span class="mini" title="${CR.map((c,i)=>T[L].cr[i]+'
 function chips(it){return `<span class="chips"><a class="chip" href="#/top/cat/${it.cat}"><i style="background:${CAT[it.cat].c}"></i>${esc(catName(it.cat))}</a>${it.models.map(m=>`<a class="chip" href="#/top/all" data-model="${m}">${esc(MOD[m].n)}</a>`).join('')}</span>`}
 function mvBadge(it){if(DATA.first)return '';if(it.prev==null)return `<span class="mv">${t('new')}</span>`;const d=it.prev-it.rank;return d?`<span class="mv" style="background:${d>0?'#5FBF8A':'#E86A8E'};color:#10202b">${d>0?'▲':'▼'} ${Math.abs(d)}</span>`:''}
 function card(it){return `<article class="it" data-id="${it.id}"><a class="th" href="#/p/${it.id}" aria-label="${esc(it.title)}"><img loading="lazy" src="https://i.ytimg.com/vi/${it.id}/mqdefault.jpg" alt="" onerror="this.onerror=null;this.src=BYPH('${it.id}')"><span class="rk">#${it.rank}</span><span class="tier t${it.tier}">${it.tier}</span>${mvBadge(it)}<span class="ln">${it.len}</span><span class="pl">▶</span></a>
-<div class="b"><a class="ti" href="#/p/${it.id}">${esc(it.title)}</a><div class="me">${esc(it.ch)} · ${fmtD(it.date)} · ${fmtV(it.views)} ${t('views')}</div>
-<div class="sc">${ring(it)}${mini(it)}</div><div class="de">${esc(it[L])}</div>${chips(it)}
+<div class="b"><a class="ti" href="#/p/${it.id}">${esc(it.title)}</a><div class="me">${esc(it.ch)} · ${fmtD(it.date)}</div><div class="vw">${vline(it)}</div>
+<div class="sc">${ring(it)}${mini(it)}</div><div class="de">${esc(it.how.m[L])}</div>${chips(it)}
+<div class="tl"><b>${t('toolsl')}:</b> ${it.tools.length?it.tools.slice(0,5).map(k=>`<a href="#/top/all" data-tool="${k}">${esc(TOOL[k].n)}</a>`).join(' · ')+(it.tools.length>5?' +'+(it.tools.length-5):''):'–'}</div>
 <div class="ft"><a class="btn sm pri" href="${yt(it.id)}" target="_blank" rel="noopener" data-yt="${it.id}">▶ ${t('watch')}</a><a class="btn sm" href="#/p/${it.id}">${t('details')}</a><button class="fav ${fav.has(it.id)?'on':''}" data-fav="${it.id}" aria-label="☆">${fav.has(it.id)?'★':'☆'}</button></div></div></article>`}
 window.BYPH=id=>ph(BY[id]);
+function vline(it){return `<b>${fmtV(it.views)}</b> ${t('views')} · ~${fmtV(it.vpd)}/${t('dayu')}${it.pace?` · <span class="up">▲ +${fmtN(it.pace)}/${t('houru')}</span>`:''}`}
 /* ---------- lista ---------- */
-const st={sort:'score',model:'',q:'',page:1};
+const st={sort:'score',model:'',q:'',page:1,tool:'',rec:''};
 function listView(base,title,lead,rt){
- let a=base.slice();if(st.model)a=a.filter(i=>i.models.includes(st.model));
- if(st.q){const q=st.q.toLowerCase();a=a.filter(i=>(i.title+' '+i.ch+' '+i.hu+' '+i.en+' '+i.models.map(m=>MOD[m].n).join(' ')+' '+CAT[i.cat].hu+' '+CAT[i.cat].en).toLowerCase().includes(q))}
- const so=st.sort;a.sort(so==='score'?(x,y)=>x.rank-y.rank:so==='views'?(x,y)=>y.views-x.views:so==='date'?(x,y)=>y.date.localeCompare(x.date)||x.rank-y.rank:(x,y)=>y.s[+so]/CMAX[+so]-x.s[+so]/CMAX[+so]||x.rank-y.rank);
+ let a=base.slice();if(st.model)a=a.filter(i=>i.models.includes(st.model));if(st.tool)a=a.filter(i=>i.tools.includes(st.tool));if(st.rec)a=a.filter(i=>i.how.r===st.rec||i.how.subs.some(s=>s.r===st.rec));
+ if(st.q){const q=st.q.toLowerCase();a=a.filter(i=>(i.title+' '+i.ch+' '+i.hu+' '+i.en+' '+i.how.m.hu+' '+i.how.m.en+' '+i.tools.map(k=>TOOL[k].n).join(' ')+' '+i.how.subs.map(s=>s.t).join(' ')+' '+i.models.map(m=>MOD[m].n).join(' ')+' '+CAT[i.cat].hu+' '+CAT[i.cat].en).toLowerCase().includes(q))}
+ const so=st.sort;a.sort(so==='score'?(x,y)=>x.rank-y.rank:so==='views'?(x,y)=>y.views-x.views:so==='vpd'?(x,y)=>y.vpd-x.vpd:so==='pace'?(x,y)=>y.pace-x.pace||y.vpd-x.vpd:so==='date'?(x,y)=>y.date.localeCompare(x.date)||x.rank-y.rank:(x,y)=>y.s[+so]/CMAX[+so]-x.s[+so]/CMAX[+so]||x.rank-y.rank);
  const per=document.documentElement.classList.contains('nar')?6:12,pages=Math.max(1,Math.ceil(a.length/per));if(st.page>pages)st.page=1;const pg=a.slice((st.page-1)*per,st.page*per);
  const ms=[...new Set(base.flatMap(i=>i.models))].sort((x,y)=>MOD[x].n.localeCompare(MOD[y].n));
  return `<section><div class="lbl">Top 100 · ${a.length} ${t('k1')}</div><h1>${esc(title)}</h1><p class="lead">${esc(lead)}</p>
- <div class="tools"><label>${t('sort')}: <select id="fsort">${[['score',t('s_score')],['views',t('s_views')],['date',t('s_date')],...T[L].cr.map((c,i)=>[i,c])].map(([v,n])=>`<option value="${v}" ${String(st.sort)===String(v)?'selected':''}>${n}</option>`).join('')}</select></label>
+ <div class="tools"><label>${t('sort')}: <select id="fsort">${[['score',t('s_score')],['views',t('s_views')],['vpd',t('s_vpd')],['pace',t('s_pace')],['date',t('s_date')],...T[L].cr.map((c,i)=>[i,c])].map(([v,n])=>`<option value="${v}" ${String(st.sort)===String(v)?'selected':''}>${n}</option>`).join('')}</select></label>
  <label>${t('bymodel')}: <select id="fmodel"><option value="">${t('all')}</option>${ms.map(m=>`<option value="${m}" ${st.model===m?'selected':''}>${esc(MOD[m].n)}</option>`).join('')}</select></label>
- ${st.q?`<button class="chip on" id="fq">“${esc(st.q)}” ✕</button>`:''}<button class="btn sm" id="fcsv">${t('exp')}</button></div>
+ ${st.q?`<button class="chip on" id="fq">“${esc(st.q)}” ✕</button>`:''}${st.tool?`<button class="chip on" id="ftool">${t('bytool')}: ${esc(TOOL[st.tool].n)} ✕</button>`:''}${st.rec?`<button class="chip on" id="frec">${t('byrec')}: ${esc(REC[st.rec].T[L])} ✕</button>`:''}<button class="btn sm" id="fcsv">${t('exp')}</button></div>
  ${pg.length?`<div class="items">${pg.map(card).join('')}</div>`:`<p class="card">${t('none')}</p>`}
  ${pages>1?`<div class="pager">${Array.from({length:pages},(_,i)=>`<button class="tb" data-pg="${i+1}" aria-pressed="${st.page===i+1}">${i*per+1}–${Math.min(a.length,(i+1)*per)}</button>`).join('')}</div>`:''}${pn(rt)}</section>`}
 function pn(rt){const i=leaves.findIndex(x=>x.r===rt);if(i<0)return '';const p=leaves[i-1],n=leaves[i+1];return `<div class="pn">${p?`<a class="btn" href="#/${p.r}">← ${esc(short(label(p)))}</a>`:'<span></span>'}${n?`<a class="btn" href="#/${n.r}">${esc(short(label(n)))} →</a>`:''}</div>`}
-function csv(a){const rows=[['rank','tier','score',...T.en.cr,'title','channel','date','views','theme','models','url']].concat(a.map(i=>[i.rank,i.tier,i.total,...i.s,i.title,i.ch,i.date,i.views,CAT[i.cat][L],i.models.map(m=>MOD[m].n).join('; '),yt(i.id)]));
+function csv(a){const rows=[['rank','tier','score',...T.en.cr,'title','channel','date','views','views_per_day','pace_per_hour','theme','models','tools','guide','url']].concat(a.map(i=>[i.rank,i.tier,i.total,...i.s,i.title,i.ch,i.date,i.views,i.vpd,i.pace,CAT[i.cat][L],i.models.map(m=>MOD[m].n).join('; '),i.tools.map(k=>TOOL[k].n).join('; '),REC[i.how.r].T[L],yt(i.id)]));
  const b=new Blob(['\ufeff'+rows.map(r=>r.map(c=>'"'+String(c).replace(/"/g,'""')+'"').join(';')).join('\r\n')],{type:'text/csv'});const u=URL.createObjectURL(b),l=document.createElement('a');l.href=u;l.download='AI_wow_IA_top100_'+DATA.stamp.replace(/[: ]/g,'_')+'.csv';l.click();setTimeout(()=>URL.revokeObjectURL(u),2e3);hit('csv')}
 /* ---------- diagram-segédek ---------- */
 function bars(rows,max){max=max||Math.max(...rows.map(r=>r.v),1);return `<div class="bars">${rows.map(r=>`<div class="bar"><span>${r.href?`<a href="${r.href}">${esc(r.l)}</a>`:esc(r.l)}</span><b>${r.t??r.v}</b><div class="tr"><span style="width:${Math.max(1.5,r.v/max*100)}%;background:${r.c||'var(--cy)'}"></span></div></div>`).join('')}</div>`}
@@ -124,19 +144,49 @@ V.home=()=>{const top=IT.slice(0,5),tv=IT.reduce((a,i)=>a+i.views,0),nc=new Set(
 V['top/all']=()=>listView(IT,t('m.top/all'),t('tag')+'.','top/all');
 TIERS.forEach(x=>V['top/tier/'+x]=()=>listView(IT.filter(i=>i.tier===x),T[L].tier[x],T[L].tierd[x],'top/tier/'+x));
 Object.keys(CAT).forEach(c=>V['top/cat/'+c]=()=>listView(IT.filter(i=>i.cat===c),catName(c),CAT[c]['d'+L],'top/cat/'+c));
-V.p=id=>{const it=BY[id];if(!it)return V.home();const rel=IT.filter(x=>x.id!==id&&(x.cat===it.cat||x.models.some(m=>it.models.includes(m)))).sort((a,b)=>(b.models.filter(m=>it.models.includes(m)).length+(b.cat===it.cat))-(a.models.filter(m=>it.models.includes(m)).length+(a.cat===it.cat))||a.rank-b.rank).slice(0,4);
- const p=IT[it.rank-2],n=IT[it.rank];
+function promptBox(rid,x,key){const p=REC[rid].Q[L].replace('{x}',x[L]);return `<div class="pbox"><pre class="prompt" id="pr_${key}">${esc(p)}</pre><button class="btn sm pri" data-copy="pr_${key}">⧉ ${t('d_copy')}</button></div>`}
+function ul(a,ord){return `<${ord?'ol':'ul'} class="lst">${a.map(x=>`<li>${esc(x)}</li>`).join('')}</${ord?'ol':'ul'}>`}
+function spark(it){const h=it.vh;if(h.length<2)return '';const W=300,H=70,ts=h.map(p=>Date.parse(p[0])),vs=h.map(p=>p[1]),t0=ts[0],t1=ts[ts.length-1],v0=Math.min(...vs),v1=Math.max(...vs),x=k=>12+(ts[k]-t0)/Math.max(1,t1-t0)*(W-24),y=k=>H-12-(vs[k]-v0)/Math.max(1,v1-v0)*(H-28);
+ return `<svg class="ch" viewBox="0 0 ${W} ${H}" style="max-width:340px"><polyline points="${h.map((p,k)=>x(k).toFixed(1)+','+y(k).toFixed(1)).join(' ')}" fill="none" stroke="var(--am)" stroke-width="2.5"/>${h.map((p,k)=>`<circle cx="${x(k).toFixed(1)}" cy="${y(k).toFixed(1)}" r="4" fill="var(--am)"><title>${p[0].replace('T',' ').replace('Z',' UTC')}: ${fmtN(p[1])}</title></circle>`).join('')}</svg>`}
+V.p=id=>{const it=BY[id];if(!it)return V.home();const hw=it.how,rc=REC[hw.r];
+ const rel=IT.filter(x=>x.id!==id&&(x.cat===it.cat||x.how.r===hw.r||x.models.some(m=>it.models.includes(m)))).sort((a,b)=>(b.models.filter(m=>it.models.includes(m)).length+(b.cat===it.cat)+(b.how.r===hw.r))-(a.models.filter(m=>it.models.includes(m)).length+(a.cat===it.cat)+(a.how.r===hw.r))||a.rank-b.rank).slice(0,4);
+ const p=IT[it.rank-2],n=IT[it.rank],vr=IT.slice().sort((a,b)=>b.views-a.views).findIndex(x=>x.id===id)+1;
+ const bg=it.models.filter(m=>MOD[m].u),secs=[['more',t('d_more')],['views',t('d_views')],['tools',t('d_tools')],['how',t('d_how')],['prompt',t('d_prompt')]].concat(hw.subs.length?[['subs',t('d_subs')+' ('+hw.subs.length+')']]:[]).concat([['links',t('d_links')]]);
  return `<section><div class="lbl">#${it.rank} · ${esc(catName(it.cat))}</div><h1 style="text-transform:none;font-size:clamp(20px,2.6vw,30px)">${esc(it.title)}</h1>
- <div class="row" style="margin:10px 0 14px"><span class="tier t${it.tier}">${it.tier}</span><span class="note">${T[L].tier[it.tier].slice(4)} · ${esc(it.ch)} · ${fmtD(it.date)} · ${fmtN(it.views)} ${t('views')} · ${it.len}</span></div>
+ <div class="row" style="margin:10px 0 12px"><span class="tier t${it.tier}">${it.tier}</span><span class="note">${T[L].tier[it.tier].slice(4)} · ${esc(it.ch)} · ${fmtD(it.date)} · ${it.len} · ${vline(it)}</span></div>
+ <div class="jump">${secs.map(([k,l])=>`<button class="chip" data-jump="s-${k}">${esc(l)}</button>`).join('')}</div>
  <div class="det"><div><div class="player" id="player"><img src="https://i.ytimg.com/vi/${it.id}/hqdefault.jpg" alt="" onerror="this.onerror=null;this.src=BYPH('${it.id}')"><button class="pb" data-embed="${it.id}" aria-label="${t('play')}"><span class="play" style="width:66px;height:66px;border-radius:50%;background:var(--am);display:flex;align-items:center;justify-content:center;font-size:26px;color:#2a1c05;padding-left:5px">▶</span></button></div>
- <div class="row" style="margin:12px 0"><a class="btn pri" href="${yt(it.id)}" target="_blank" rel="noopener" data-yt="${it.id}">▶ ${t('watch')} (YouTube)</a><button class="btn" data-fav="${it.id}">${fav.has(it.id)?'★':'☆'} ${t('m.fav')}</button><button class="btn" id="share">⧉ ${t('share')}</button></div>
- <div class="card"><h3>${t('why')}</h3><p style="margin:8px 0 10px">${esc(it[L])}</p>${chips(it)}
- ${it.models.filter(m=>MOD[m].u).length?`<h3 style="margin-top:14px">${t('bg')}</h3><ul style="margin:6px 0 0;padding-left:18px">${it.models.filter(m=>MOD[m].u).map(m=>`<li><a href="${MOD[m].u}" target="_blank" rel="noopener">${esc(MOD[m].n)} – ${esc(MOD[m].s)}</a></li>`).join('')}</ul>`:''}</div></div>
- <div class="grid"><div class="card"><div class="row">${ring(it,70)}<div><div class="kpi"><div class="l">${t('s_score')}</div></div><b>#${it.rank}</b> / ${IT.length} · <a href="#/top/tier/${it.tier}">${T[L].tier[it.tier]}</a></div></div>
- <div style="margin-top:12px">${bars(it.s.map((v,i)=>({l:T[L].cr[i],v:v/CMAX[i],t:v+' / '+CMAX[i],c:CCOL[i]})),1)}</div><a class="note" href="#/score">${t('m.score')} →</a></div>
- <div class="card"><h3>${t('radar')}</h3>${radar(it)}</div></div></div>
+ <div class="row" style="margin:12px 0"><a class="btn pri" href="${yt(it.id)}" target="_blank" rel="noopener" data-yt="${it.id}">▶ ${t('watch')} (YouTube)</a><button class="btn" data-fav="${it.id}">${fav.has(it.id)?'★':'☆'} ${t('m.fav')}</button><button class="btn" id="share">⧉ ${t('share')}</button></div></div>
+ <div class="card"><div class="row">${ring(it,70)}<div><div class="kpi"><div class="l">${t('s_score')}</div></div><b>#${it.rank}</b> / ${IT.length} · <a href="#/top/tier/${it.tier}">${T[L].tier[it.tier]}</a></div></div>
+ <div style="margin-top:12px">${bars(it.s.map((v,i)=>({l:T[L].cr[i],v:v/CMAX[i],t:v+' / '+CMAX[i],c:CCOL[i]})),1)}</div>${radar(it)}<a class="note" href="#/score">${t('m.score')} →</a></div></div>
+
+ <div class="card sec" id="s-more"><h2>${t('d_more')}</h2><p>${esc(it[L])}</p><p>${esc(hw.m[L])}</p>${chips(it)}</div>
+
+ <div class="card sec" id="s-views"><h2>${t('d_views')}</h2><div class="grid g4" style="margin-top:10px">
+  <div class="kpi"><div class="l">${t('v_total')}</div><div class="n">${fmtN(it.views)}</div></div>
+  <div class="kpi"><div class="l">${t('v_vpd')}</div><div class="n">${fmtN(it.vpd)}</div></div>
+  <div class="kpi"><div class="l">${t('v_pace')}</div><div class="n">${it.pace?'+'+fmtN(it.pace)+'/'+t('houru'):'–'}</div><div class="d">${it.pace?it.pwin+' '+t('v_win'):t('v_nopace')}</div></div>
+  <div class="kpi"><div class="l">${t('v_rank')}</div><div class="n">#${vr}</div><div class="d">/ ${IT.length}</div></div></div>
+  ${it.vh.length>1?`<div style="margin-top:10px">${spark(it)}</div>`:''}<p class="note">${t('v_hist')}: ${it.vh.map(p=>p[0].slice(5,16).replace('T',' ')+' UTC – '+fmtN(p[1])).join(' · ')}. ${t('v_note')}</p></div>
+
+ <div class="card sec" id="s-tools"><h2>${t('d_tools')}</h2>${it.tools.length?`<div class="tw"><table><tr><th>${t('d_tool')}</th><th>${t('d_role')}</th></tr>${it.tools.map(k=>`<tr><td>${TOOL[k].u?`<a href="${TOOL[k].u}" target="_blank" rel="noopener"><b>${esc(TOOL[k].n)}</b></a>`:`<b>${esc(TOOL[k].n)}</b>`}<br><a class="note" href="#/top/all" data-tool="${k}">${IT.filter(x=>x.tools.includes(k)).length} ${t('h_n')} →</a></td><td>${esc(TOOL[k][L])}</td></tr>`).join('')}</table></div>`:''}
+  ${it.models.length?`<p class="note" style="margin-top:10px">${t('models')}: ${it.models.map(m=>`<b>${esc(MOD[m].n)}</b> (${esc(MOD[m].o)})`).join(' · ')}</p>`:''}</div>
+
+ <div class="card sec" id="s-how"><h2>${t('d_how')}: ${esc(rc.T[L])}</h2><div class="grid g2" style="margin-top:10px"><div><h3>${t('d_need')}</h3>${ul(rc.N[L])}<h3>${t('d_spec')}</h3>${ul(rc.S[L])}</div><div><h3>${t('d_steps')}</h3>${ul(rc.P[L],1)}<h3>${t('d_warn')}</h3>${ul(rc.W[L])}</div></div><p class="note">${t('d_src')}</p></div>
+
+ <div class="card sec" id="s-prompt"><h2>${t('d_prompt')}</h2>${promptBox(hw.r,hw.x,'main')}<p class="note">${t('d_pnote')}</p></div>
+
+ ${hw.subs.length?`<div class="card sec" id="s-subs"><div class="row" style="justify-content:space-between"><h2>${t('d_subs')} (${hw.subs.length})</h2>${hw.subs.some(s=>s.r)?`<button class="btn sm" id="suball">${t('d_all')}</button>`:''}</div><div class="subs">${hw.subs.map((s,k)=>`<div class="sub"><a class="ts" href="${yt(it.id)}&t=${s.sec}s" target="_blank" rel="noopener" data-yt="${it.id}" title="${t('d_jump')}">▶ ${s.ts}</a><div class="sb"><b>${esc(s.t)}</b>${s.r?`<details><summary>${t('d_same')}: ${esc(REC[s.r].T[L])}</summary><p class="note">${esc(s.x[L].charAt(0).toUpperCase()+s.x[L].slice(1))}.</p>${promptBox(s.r,s.x,'s'+k)}<div class="grid g2"><div><h3>${t('d_need')}</h3>${ul(REC[s.r].N[L])}</div><div><h3>${t('d_steps')}</h3>${ul(REC[s.r].P[L],1)}</div></div></details>`:''}</div></div>`).join('')}</div></div>`:''}
+
+ <div class="card sec" id="s-links"><h2>${t('d_links')}</h2><ul class="lst"><li><a href="${yt(it.id)}" target="_blank" rel="noopener" data-yt="${it.id}">${esc(it.title)} – YouTube</a></li>${hw.links.map(l=>`<li><a href="${l[2]}" target="_blank" rel="noopener">${esc(l[L==='hu'?0:1])}</a></li>`).join('')}${bg.map(m=>`<li><a href="${MOD[m].u}" target="_blank" rel="noopener">${esc(MOD[m].n)} – ${t('bg').toLowerCase()} (${esc(MOD[m].s)})</a></li>`).join('')}<li><a href="#/how">${t('m.how')}: ${esc(rc.T[L])}</a> · <a href="#/top/all" data-rec="${hw.r}">${IT.filter(x=>x.how.r===hw.r).length} ${t('h_n')} →</a></li></ul></div>
+
  <h2 style="margin:22px 0 10px">${t('related')}</h2><div class="items">${rel.map(card).join('')}</div>
  <div class="pn">${p?`<a class="btn" href="#/p/${p.id}">← #${p.rank} ${esc(p.title.slice(0,30))}…</a>`:'<span></span>'}${n?`<a class="btn" href="#/p/${n.id}">#${n.rank} ${esc(n.title.slice(0,30))}… →</a>`:''}</div></section>`};
+V.how=()=>`<section><div class="lbl">${t('m.g2')}</div><h1>${t('h_t')}</h1><p class="lead">${t('h_p')}</p><div class="grid g3">${Object.keys(REC).map(r=>{const a=IT.filter(i=>i.how.r===r),sn=IT.reduce((s,i)=>s+i.how.subs.filter(x=>x.r===r).length,0);return `<div class="card"><h3>${esc(REC[r].T[L])}</h3><p class="note">${esc(REC[r].N[L][0])}</p><p class="note"><b>${a.length}</b> ${t('h_n')}${sn?' · '+sn+' '+t('d_subs').toLowerCase():''}</p><div class="row"><a class="btn sm pri" href="#/top/all" data-rec="${r}">${t('details')} →</a>${a[0]?`<a class="btn sm" href="#/p/${a[0].id}">#${a[0].rank}</a>`:''}</div></div>`}).join('')}</div>${pn('how')}</section>`;
+V['an/views']=()=>{const top=(f,fmt)=>bars(IT.slice().sort((a,b)=>f(b)-f(a)).filter(i=>f(i)>0).slice(0,12).map(i=>({l:'#'+i.rank+' '+i.title.slice(0,44),v:f(i),t:fmt(f(i)),c:CAT[i.cat].c,href:'#/p/'+i.id})));
+ return `<section><div class="lbl">${t('m.an')}</div><h1>${t('av_t')}</h1><p class="lead">${t('av_p')}</p><div class="grid g2"><div class="card"><h3>${t('av_c1')}</h3><br>${top(i=>i.views,fmtV)}</div><div class="card"><h3>${t('av_c2')}</h3><br>${top(i=>i.vpd,v=>fmtV(v)+'/'+t('dayu'))}</div><div class="card"><h3>${t('av_c3')}</h3><br>${top(i=>i.pace,v=>'+'+fmtN(v)+'/'+t('houru'))}<p class="note">${t('v_note')}</p></div><div class="card"><h3>${t('k2')}</h3><div class="kpi"><div class="n">${fmtN(IT.reduce((a,i)=>a+i.views,0))}</div><div class="d">${t('avg')}: ${fmtN(Math.round(IT.reduce((a,i)=>a+i.views,0)/IT.length))} · ${t('s_vpd')}: ${fmtN(IT.reduce((a,i)=>a+i.vpd,0))}/${t('dayu')}</div></div></div></div>${pn('an/views')}</section>`};
+V['an/tools']=()=>{const rows=Object.keys(TOOL).map(k=>({k,n:IT.filter(i=>i.tools.includes(k)).length})).filter(r=>r.n).sort((a,b)=>b.n-a.n);
+ return `<section><div class="lbl">${t('m.an')}</div><h1>${t('at2_t')}</h1><p class="lead">${t('at2_p')}</p><div class="card tw"><table><tr><th>${t('d_tool')}</th><th>${t('cnt')}</th><th>${t('d_role')}</th></tr>${rows.map(r=>`<tr><td><a href="#/top/all" data-tool="${r.k}"><b>${esc(TOOL[r.k].n)}</b></a>${TOOL[r.k].u?` <a class="note" href="${TOOL[r.k].u}" target="_blank" rel="noopener">↗</a>`:''}</td><td>${r.n}</td><td>${esc(TOOL[r.k][L])}</td></tr>`).join('')}</table></div>${pn('an/tools')}</section>`};
 V['an/overview']=()=>{const cs=Object.keys(CAT),by=c=>IT.filter(i=>i.cat===c);
  const W=560,H=260,x=v=>40+(Math.log10(v)-4.2)/(6.8-4.2)*(W-60),y=s=>H-30-(s-55)/(97-55)*(H-50);
  return `<section><div class="lbl">${t('m.an')}</div><h1>${t('a_t')}</h1><p class="lead">${t('a_p')}</p><div class="grid g2">

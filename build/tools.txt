@@ -1,0 +1,60 @@
+# id|név|url|szerep (hu)|role (en)
+chatgpt|ChatGPT|https://chatgpt.com/|Csevegőfelület a GPT-modellekhez; innen indul a munka|Chat surface for the GPT models; where the work starts
+codex|Codex|https://openai.com/codex/|Az OpenAI kódoló ügynöke; hosszú, önálló futásokhoz (Persistent mód)|OpenAI's coding agent; for long autonomous runs (Persistent mode)
+oaiapi|OpenAI API|https://platform.openai.com/|Programozói hozzáférés a modellekhez|Programmatic access to the models
+claude|Claude|https://claude.ai/|Csevegőfelület a Claude-modellekhez|Chat surface for the Claude models
+ccode|Claude Code|https://docs.claude.com/en/docs/claude-code/overview|Az Anthropic kódoló ügynöke parancssorban|Anthropic's coding agent in the terminal
+builds3d|Claude 3D Builds|https://claude.ai/|Tárgyak tervezése, szimulálása és exportálása a beszélgetésből|Designing, simulating and exporting objects from a chat
+gemini|Gemini|https://gemini.google.com/|A Google csevegő- és Live felülete|Google's chat and Live surface
+aistudio|Google AI Studio|https://aistudio.google.com/|Fejlesztői felület a Google modelljeihez|Developer surface for Google's models
+flow|Google Flow|https://labs.google/flow|Kép- és videókészítő felület|Image and video creation surface
+flowmusic|Flow Music||A Google zenei alkalmazása a Lyria 4-gyel|Google's music app with Lyria 4
+ue|Unreal Engine 5.9|https://www.unrealengine.com/|Játékmotor; valós idejű, filmes minőségű megjelenítés|Game engine; real-time, cinematic rendering
+unity|Unity|https://unity.com/|Játékmotor|Game engine
+godot|Godot|https://godotengine.org/|Ingyenes, könnyű játékmotor|Free, lightweight game engine
+blender|Blender|https://www.blender.org/|Ingyenes 3D-modellező és renderelő|Free 3D modelling and rendering
+bmcp|Blender MCP|https://github.com/ahujasid/blender-mcp|Kapcsolat, amelyen át az ügynök vezérli a Blendert|The link through which the agent drives Blender
+three|Three.js|https://threejs.org/|3D a böngészőben, telepítés nélkül|3D in the browser, nothing to install
+cpp|C++ fordító és CMake|https://cmake.org/|Saját renderelő fordításához|For compiling your own renderer
+ffmpeg|FFmpeg|https://ffmpeg.org/|Képkockák és hang összefűzése videóvá|Assembling frames and audio into video
+higgs|Higgsfield (MCP)|https://higgsfield.ai/|Kép-, videó- és 3D-modellek egy helyen; ügynökből is vezérelhető, GPU-bérléssel|Image, video and 3D models in one place; agent-controllable, with GPU rental
+tripo|Tripo|https://www.tripo3d.ai/|Képből 3D-modell|Image to 3D model
+runpod|Runpod|https://www.runpod.io/|Bérelhető felhős videókártya|Rentable cloud GPUs
+kling|Kling 4.5 Preview|https://klingai.com/|Videómodell; egy menetben akár 45 mp|Video model; up to 45 s in one pass
+dreamina|Dreamina|https://dreamina.capcut.com/|A ByteDance felülete több kép- és videómodellel; MCP és parancssor|ByteDance's platform with several image and video models; MCP and CLI
+seedance|Seedance 2.6|https://dreamina.capcut.com/|Videómodell natív 4K-val|Video model with native 4K
+happywan|HappyWan||Az Alibaba videómodellje (gyűjtőfelületeken érhető el)|Alibaba's video model (available on aggregators)
+musev|Muse Video 2|https://www.meta.ai/|A Meta videómodellje hanggal|Meta's video model with sound
+nb3|Nano Banana 3|https://gemini.google.com/|A Google képmodellje; pontos szerkesztés, rétegek|Google's image model; precise edits, layers
+openart|OpenArt|https://openart.ai/|Gyűjtőfelület kép- és videómodellekhez|Aggregator for image and video models
+metahuman|MetaHuman|https://www.unrealengine.com/metahuman|Valósághű digitális ember Unrealhez|Realistic digital humans for Unreal
+polyhaven|Poly Haven|https://polyhaven.com/|Ingyenes anyagok, HDRI-k és modellek|Free materials, HDRIs and models
+ps|Photoshop|https://www.adobe.com/products/photoshop.html|Képszerkesztő, amelyet az ügynök kezel|Image editor operated by the agent
+davinci|DaVinci Resolve|https://www.blackmagicdesign.com/products/davinciresolve|Videóvágó, amelyet az ügynök kezel|Video editor operated by the agent
+ae|After Effects|https://www.adobe.com/products/aftereffects.html|Mozgógrafika és effektek|Motion graphics and effects
+houdini|Houdini|https://www.sidefx.com/|Fizikai szimuláció és rombolás|Physics simulation and destruction
+slicer|Szeletelőprogram (pl. PrusaSlicer)|https://github.com/prusa3d/PrusaSlicer|A modell előkészítése nyomtatáshoz|Preparing the model for printing
+printer|3D-nyomtató||A próbadarab és a végleges alkatrész legyártása|Making the test piece and the final part
+scan3d|3D-szkenner||A meglévő alkatrészek és a beépítési hely felmérése|Capturing existing parts and the installation space
+lmstudio|LM Studio|https://lmstudio.ai/|Nyílt modellek futtatása grafikus felületen|Running open models with a graphical interface
+llamacpp|llama.cpp|https://github.com/ggml-org/llama.cpp|Nyílt modellek futtatása parancssorból|Running open models from the command line
+hf|Hugging Face|https://huggingface.co/|A modellfájlok (GGUF) letöltőhelye|Where the model files (GGUF) come from
+n8n|n8n|https://n8n.io/|Munkafolyamat-automatizáló|Workflow automation
+vm|Virtuális gép|https://www.virtualbox.org/|Elkülönített környezet a teszthez|An isolated environment for testing
+lean|Lean 4|https://lean-lang.org/|Formális bizonyítások gépi ellenőrzése|Machine-checking formal proofs
+suno|Suno|https://suno.com/|Zenemodell az összevetéshez|Music model for comparison
+lyria|Lyria 4|https://aistudio.google.com/|A Google zenemodellje|Google's music model
+unitreers|Unitree RobotSkills|https://github.com/unitreerobotics/unitree_robotskills|Nyílt forráskódú robotképesség-keret|Open-source robot skill framework
+firecrawl|Firecrawl|https://www.firecrawl.dev/|Weboldalak adatainak begyűjtése ügynöknek|Collecting web data for an agent
+aura|Aura|https://www.tryaura.dev/|Játékfejlesztő kiegészítő Unityhez és Unrealhez|Game-dev add-on for Unity and Unreal
+kicad|KiCad|https://www.kicad.org/|Nyomtatott áramkörök tervezése|PCB design
+skydive|Skydive (ChatGPT, macOS)|https://chatgpt.com/|Az OpenAI gépkezelő funkciója|OpenAI's computer-use feature
+voiceapp|ChatGPT hangmód élő videóval|https://chatgpt.com/|Látó, halló, beszélő asszisztens telefonon|An assistant on the phone that sees, hears and speaks
+mcp|MCP (Model Context Protocol)|https://modelcontextprotocol.io/|Szabvány, amelyen át az ügynök külső eszközöket vezérel|The standard through which an agent drives external tools
+github|GitHub|https://github.com/|Forráskód és letölthető projektek|Source code and downloadable projects
+webcam|Webkamera||Élő kép a modellnek|Live picture for the model
+mac|Mac (macOS)||A Skydive egyelőre macOS-en fut|Skydive currently runs on macOS
+voyager|GPT-Ada (OpenAI Voyager)|https://openai.com/index/next-generation-game-development/|Meghívásos program a GPT-Ada modellhez|Invite-only programme for the GPT-Ada model
+isaac|NVIDIA Isaac Sim|https://developer.nvidia.com/isaac/sim|Robotszimulátor|Robot simulator
+ros|ROS 2|https://www.ros.org/|Robotszoftver-keretrendszer|Robot software framework
+paper|Az eredeti cikk vagy közlemény||Az elsődleges forrás, a videó leírásából|The primary source, from the video description

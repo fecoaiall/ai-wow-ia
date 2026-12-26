@@ -22,6 +22,17 @@ Cél: a portál mindig az elmúlt kb. 15 nap 100 legnagyobb wow hatású AI-proj
    Pontozás: Látvány 0–25, Újdonság 0–25, Technikai mélység 0–20, Hasznosíthatóság 0–20; az Elérést a build számolja.
    A magyar és angol leírás 1–2 mondat, csak a videó címéből és leírásából igazolható állítással.
    Új téma vagy modell: a `build.py` CATS / MODELS szótárába kell felvenni.
+3b. Útmutató-réteg (kötelező, a build hibát jelez, ha egy videóhoz hiányzik):
+   - `build/how.txt`: minden videóhoz `=ID|recept|eszközök` fejléc, `x.hu`/`x.en` (a recept {x} helye: mit készítsen az olvasó),
+     `m.hu`/`m.en` (bővebb leírás a videó TELJES leírása alapján: eszközök, számok, költségek, idők), `l:` sorok a készítő
+     anyagaihoz (promptok, fájlok, GitHub; csak a leírásban szereplő link), és `s:` sorok a videó részeihez
+     (`időbélyeg ~ fejezetcím ~ recept ~ x.hu ~ x.en`; recept nélkül csak ugrópont). Ha a videó több projektet mutat be,
+     mindegyik kapjon saját `s:` sort recepttel. Biztonsági szempontból kényes részhez (zárak, mások adatai) ne adj receptet.
+   - `build/recipes.txt`: útmutató-típusok (mi kell hozzá, specifikáció, lépések, mintaprompt, buktatók). Új típus csak akkor kell,
+     ha egyik meglévő sem illik. `build/tools.txt`: eszköztár; új eszköznél csak biztosan létező hivatalos URL szerepelhet.
+   - Nézettség: a friss megtekintésszámokat add hozzá a történethez: `python3 build/addviews.py "ID:szám ID:szám ..."`.
+     A build ebből számolja a napi átlagot és a mért ütemet; a kiesett videók története maradhat.
+   - Az útmutató csak azt állíthatja a videóról, ami a leírásában vagy a fejezeteiben szerepel; a mintaprompt saját szöveg.
 4. `build/meta.json`: `version` növelése, `from` = mai nap − 15, `to` = mai nap, a `changes` lista ELEJÉRE új
    bejegyzés (hu + en): hány új belépő, kik estek ki, a legnagyobb emelkedők, új modellek.
 5. `sh build/publish.sh`, majd `python3 build/test.py` (ERRORS [] és OVERFLOW nélkül).

@@ -1,0 +1,268 @@
+# Receptek (how-to típusok). Formátum: @id, majd KULCS.nyelv: érték; listaelemek ' ;; ' jellel. {x} = a videóra szabott tárgy.
+# T = cím, N = mi kell hozzá, S = specifikáció / beállítás, P = lépések, Q = minta prompt, W = buktatók
+
+@try
+T.hu: Próbáld ki magad az új modellt
+T.en: Try the new model yourself
+N.hu: Előfizetés vagy API-hozzáférés az adott modellhez ;; Egy saját, kézzelfogható feladat (ne általános kérdés) ;; 1–2 óra, hogy többször is nekifuss
+N.en: A subscription or API access for the model ;; A concrete task of your own (not a general question) ;; 1–2 hours so you can iterate
+S.hu: Kezdd a legmagasabb gondolkodási szinten, és csak utána mérd, mennyit veszítesz alacsonyabbon ;; Adj mérhető célt és elfogadási feltételt ;; Csatolj mindent, amit egy kollégának is odaadnál: képet, vázlatot, PDF-et, példát
+S.en: Start at the highest reasoning level, then measure what you lose on lower ones ;; Give a measurable goal and an acceptance test ;; Attach whatever you would hand a colleague: images, sketches, PDFs, examples
+P.hu: Válassz egy feladatot, amit az előző modell nem tudott megoldani ;; Írd le a célt, a korlátokat és azt, miből látod, hogy kész ;; Hagyd egyben végigdolgozni, ne szakítsd meg ;; Nézd meg az eredményt, és egyetlen üzenetben add vissza az összes észrevételt ;; Jegyezd fel az időt és a fogyasztást, és vesd össze a korábbi modellel
+P.en: Pick a task the previous model could not solve ;; Describe the goal, the constraints and how you will know it is done ;; Let it work through in one go, do not interrupt ;; Review the result and give all feedback in a single message ;; Note time and usage and compare with the previous model
+Q.hu: Feladat: {x}. Dolgozz önállóan az elejétől a végéig. Előbb írj rövid tervet (cél, lépések, kockázatok), aztán hajtsd végre. Minden nagyobb lépés után ellenőrizd magad: futtasd le, nézd meg képernyőképen, javítsd, ami nem jó. A végén adj rövid átadási jegyzetet: mi készült el, mit nem tudtál ellenőrizni, mennyi idő és fogyasztás volt.
+Q.en: Task: {x}. Work independently from start to finish. First write a short plan (goal, steps, risks), then execute it. After every major step check yourself: run it, look at a screenshot, fix what is wrong. Finish with a short handover note: what is done, what you could not verify, how much time and usage it took.
+W.hu: A bemutatók a legjobb futást mutatják; számolj 2–3 próbálkozással ;; A heti keret gyorsan fogy a legmagasabb szinten
+W.en: Demos show the best run; expect 2–3 attempts ;; Weekly limits drain fast at the highest level
+
+@game
+T.hu: Játszható játék egy promptból, hosszú önálló futással
+T.en: A playable game from one prompt with a long autonomous run
+N.hu: Kódoló ügynök (Codex vagy Claude Code) a legerősebb modellel ;; Játékmotor telepítve: Unreal Engine, Godot vagy Unity (böngészős változathoz elég a Three.js) ;; Erős gép dedikált videókártyával az Unrealhez; Godot és Three.js átlagos laptopon is megy ;; 3D-modellekhez képből modellt készítő szolgáltatás (pl. Tripo) vagy ingyenes CC-modellek ;; Több óra felügyelet nélküli futási idő és elég keret
+N.en: A coding agent (Codex or Claude Code) with the strongest model ;; A game engine installed: Unreal Engine, Godot or Unity (Three.js is enough for a browser version) ;; A strong PC with a dedicated GPU for Unreal; Godot and Three.js run on an average laptop ;; An image-to-3D service (e.g. Tripo) or free CC models for assets ;; Several hours of unattended run time and enough quota
+S.hu: Időlétra: készíts 1 perces, 1 órás és 10–24 órás változatot ugyanabból a promptból ;; Hosszú futáshoz kapcsold be a tartós (persistent) módot, illetve a legmagasabb gondolkodási szintet ;; Kötelező önellenőrzés: a modell indítsa el a játékot, készítsen képernyőképet, és javítson ;; Vezess fejlesztési naplót idővel és költséggel
+S.en: Time ladder: make 1-minute, 1-hour and 10–24-hour versions from the same prompt ;; For long runs turn on persistent mode or the highest reasoning level ;; Mandatory self-check: the model must launch the game, take screenshots and fix issues ;; Keep a devlog with time and cost
+P.hu: Telepítsd a motort, és kösd össze az ügynökkel (parancssor vagy a motor MCP-kapcsolata) ;; Add meg a játék ötletét egy bekezdésben, 2–3 referenciaképpel ;; Kérj előbb egyoldalas tervet és szürke dobozos (grey-box) változatot ;; Indítsd el a hosszú futást, és hagyd dolgozni; közben ne írj bele ;; Játszd végig, írd össze a hibákat, és egy üzenetben add vissza ;; Építs kiadható csomagot, és jegyezd fel az időt, a tokent és a költséget
+P.en: Install the engine and connect it to the agent (command line or the engine's MCP link) ;; Give the game idea in one paragraph with 2–3 reference images ;; Ask for a one-page design and a grey-box version first ;; Start the long run and let it work; do not interrupt ;; Play it through, list the bugs and return them in one message ;; Build a shippable package and note time, tokens and cost
+Q.hu: Te vagy a vezető fejlesztő. Építs teljes, játszható játékot: {x}. A gépen telepített motort használd, és indokold a választást. Dolgozz önállóan a teljes munkamenetben: 1) írj egyoldalas tervet (alapciklus, irányítás, győzelem és vereség feltétele); 2) készíts szürke dobozos változatot, és futtasd; 3) adj hozzá grafikát, hangot, kezelőfelületet és legalább három pályát vagy arénát; 4) minden mérföldkő után indítsd el a játékot, készíts képernyőképet, teszteld szkripttel, és javítsd, ami elromlott; 5) vezess DEVLOG.md-t idővel, döntésekkel, ismert hibákkal és a fogyasztással. Ne állj meg kérdezni: hozz észszerű döntéseket, és a végén sorold fel őket. Átadandó: futtatható build, forrás és ötsoros „így játssz” leírás.
+Q.en: You are the lead developer. Build a complete, playable game: {x}. Use the engine installed on this machine and justify the choice. Work autonomously for the whole session: 1) write a one-page design (core loop, controls, win and lose conditions); 2) build a grey-box version and run it; 3) add art, audio, UI and at least three levels or arenas; 4) after every milestone launch the game, take screenshots, test by script and fix what broke; 5) keep a DEVLOG.md with time, decisions, known bugs and usage. Do not stop to ask: make reasonable choices and list them at the end. Deliver a runnable build, the source and a five-line "how to play".
+W.hu: Az egyperces változat látványos, de törékeny; a minőség az órák számával nő, a költség is ;; Más szellemi tulajdonát (GTA, ismert karakterek) ne terjeszd; saját világot kérj
+W.en: The one-minute version looks good but is fragile; quality grows with hours, and so does cost ;; Do not distribute someone else's IP (GTA, known characters); ask for an original world
+
+@scene3d
+T.hu: 3D-jelenet vagy kisfilm kódból, Blenderben és Unrealben
+T.en: A 3D scene or short film from code in Blender and Unreal
+N.hu: Kódoló ügynök (Codex vagy Claude Code) ;; Blender (ingyenes) és a Blender MCP-kapcsolat; valós idejű bejáráshoz Unreal Engine ;; Referenciaképek a kívánt látványról, műszaki tárgynál rajz vagy méretek ;; Ingyenes anyagok és HDRI-k (pl. Poly Haven) ;; Végső rendereléshez bérelt felhős GPU, ha a saját gép lassú
+N.en: A coding agent (Codex or Claude Code) ;; Blender (free) and the Blender MCP link; Unreal Engine for real-time walkthroughs ;; Reference images of the look you want; drawings or dimensions for technical objects ;; Free materials and HDRIs (e.g. Poly Haven) ;; A rented cloud GPU for final renders if your own machine is slow
+S.hu: Sorrend: durva változat → anyagok és fény → olcsó ellenőrző képek → végső render ;; Játékba szánt modellnél adj háromszög-keretet (pl. 50 ezer alatt) ;; A modell minden kör után rendereljen állóképet, és vesse össze a referenciával
+S.en: Order: rough version → materials and light → cheap check renders → final render ;; For game-ready models give a triangle budget (e.g. under 50k) ;; After every round the model should render a still and compare it with the reference
+P.hu: Telepítsd a Blendert, kapcsold be az MCP-bővítményt, és csatlakoztasd az ügynököt ;; Add meg a referenciákat, és kérj forgatókönyvet vagy alkatrészlistát ;; Építtesd meg a durva jelenetet, és nézd meg több szögből ;; Kérd az anyagokat, a fényt és a kameramozgást; hibánál a képre hivatkozz ;; Renderelj alacsony felbontású próbát, csak utána a véglegeset ;; Ha interaktív kell: exportáld Unrealbe, és kérd a logikát (Blueprint) is
+P.en: Install Blender, enable the MCP add-on and connect the agent ;; Provide the references and ask for a storyboard or parts list ;; Have the rough scene built and inspect it from several angles ;; Ask for materials, lighting and camera moves; point at the image when something is off ;; Render a low-resolution test before the final ;; If it must be interactive: export to Unreal and ask for the logic (Blueprint) too
+Q.hu: A Blender MCP-n keresztül dolgozz; a programot én nem nyitom meg. Készítsd el: {x}. Lépések: 1) írj jelenetlistát és alkatrészlistát méretekkel; 2) építsd meg a durva geometriát, és renderelj négy nézetet; 3) vesd össze a csatolt referenciákkal, és sorold fel az eltéréseket; 4) javíts, majd adj fizikailag helyes anyagokat és fényt; 5) készíts 720p próbarendert, és csak a jóváhagyásom után a véglegeset. Minden kör végén mentsd a .blend fájlt új verziószámmal, és írd le, mi változott.
+Q.en: Work through the Blender MCP; I will not open the program. Create: {x}. Steps: 1) write a shot list and a parts list with dimensions; 2) build the rough geometry and render four views; 3) compare with the attached references and list the differences; 4) fix them, then add physically correct materials and lighting; 5) make a 720p test render and only after my approval the final one. At the end of every round save the .blend under a new version number and describe what changed.
+W.hu: Az első háló gyakran túl sűrű (milliós háromszögszám); kérj külön optimalizáló kört ;; A felhős GPU percre fizet: előbb mindig olcsó próbarender
+W.en: The first mesh is often far too dense (millions of triangles); ask for a separate optimisation pass ;; Cloud GPUs bill by the minute: always do a cheap test render first
+
+@codevid
+T.hu: Videó kódból, videógenerátor nélkül (vagy csak utófestéshez)
+T.en: Video from code, with no video generator (or only for a final paint pass)
+N.hu: Kódoló ügynök (Codex vagy Claude Code) ;; Renderelési út: saját C++ renderelő, Three.js vagy Blender ;; C++ fordító és CMake, illetve FFmpeg a képkockák összefűzéséhez ;; Erős GPU (saját vagy bérelt) a 4K-hoz ;; Ha fotórealisztikus végeredmény kell: videómodell, amely a kódból renderelt durva videót vezérlésként kapja
+N.en: A coding agent (Codex or Claude Code) ;; A rendering route: your own C++ renderer, Three.js or Blender ;; A C++ compiler and CMake, plus FFmpeg to assemble frames ;; A strong GPU (own or rented) for 4K ;; For a photoreal result: a video model that takes the code-rendered rough video as guidance
+S.hu: Dolgozz snittlistából: snittenként kamera, mozgás, időtartam ;; Minden képkocka programból jön, így egy snitt újragenerálás nélkül javítható ;; A hangot és a zenét is kódból kérd, vagy külön hangeszközből
+S.en: Work from a shot list: camera, motion and duration per shot ;; Every frame comes from a program, so one shot can be fixed without regenerating the rest ;; Ask for sound and music from code too, or use a separate audio tool
+P.hu: Írasd meg az ötletből a snittlistát (10–12 snitt) ;; Építtesd meg a renderelőt, vagy indulj egy kész kezdőkészletből ;; Kérj alacsony felbontású animatikot, és nézd végig ;; Egy üzenetben add vissza a javításokat snittszámmal ;; Rendereld ki véglegesen, fűzd össze FFmpeggel, tedd alá a hangot ;; Ha kell, a durva videót add vezérlésként egy videómodellnek, és írd meg, hol követheti szorosan és hol rögtönözhet
+P.en: Have a shot list written from the idea (10–12 shots) ;; Have the renderer built or start from a ready starter kit ;; Ask for a low-resolution animatic and watch it through ;; Return the fixes in one message with shot numbers ;; Render the final, assemble with FFmpeg and add audio ;; If needed, feed the rough video to a video model as guidance and state where it must follow closely and where it may improvise
+Q.hu: Készíts videót kizárólag kódból: {x}. Ne használj videógenerátort és kész játékmotort. 1) Írj 12 snittes listát (kamera, mozgás, másodperc). 2) Írj kis 3D-renderelőt (C++ vagy Three.js), amely képkockákat ment. 3) Renderelj 480p animatikot, és fűzd össze FFmpeggel. 4) Nézd vissza a saját videódat, és sorold fel, mi nem működik. 5) Javíts, majd rendereld 1080p-ben (ha a GPU bírja, 4K-ban). 6) A hangot és a zenét is programból állítsd elő. Mérd és írd le az időt és a költséget.
+Q.en: Make a video purely from code: {x}. Do not use a video generator or a ready-made game engine. 1) Write a 12-shot list (camera, motion, seconds). 2) Write a small 3D renderer (C++ or Three.js) that saves frames. 3) Render a 480p animatic and assemble it with FFmpeg. 4) Watch your own video and list what does not work. 5) Fix it, then render at 1080p (4K if the GPU allows). 6) Generate sound and music from code as well. Measure and report time and cost.
+W.hu: A kódból készült kép „tiszta”, de steril; a fotórealizmushoz ma még kell egy videómodelles utófestés ;; A renderidő a felbontással négyzetesen nő
+W.en: Code-made footage is clean but sterile; photorealism still needs a video-model paint pass today ;; Render time grows with the square of resolution
+
+@cad
+T.hu: Alkatrész tervezése beszélgetésből, nyomtatható fájlig
+T.en: Designing a part from a chat, through to a printable file
+N.hu: Claude-előfizetés a 3D Builds funkcióval (a videókban Claude Pro, Opus 5.6) ;; Kiinduló anyag: kézi vázlat, fotók, meglévő STEP-fájl vagy 3D-szken ;; Pontos méretek tolómérővel lemérve ;; Szeletelőprogram és 3D-nyomtató, vagy nyomtatószolgáltatás
+N.en: A Claude subscription with the 3D Builds feature (Claude Pro with Opus 5.6 in the videos) ;; Starting material: a hand sketch, photos, an existing STEP file or a 3D scan ;; Exact dimensions measured with callipers ;; A slicer and a 3D printer, or a print service
+S.hu: Add meg az anyagot, a terhelést és a rögzítési pontokat ;; Kérj szilárdsági ellenőrzést, működő animációt és összeszerelési útmutatót ;; Exportálj STEP-et (szerkesztéshez) és STL-t vagy 3MF-et (nyomtatáshoz)
+S.en: State material, load and mounting points ;; Ask for a stress check, a working animation and assembly instructions ;; Export STEP (for editing) and STL or 3MF (for printing)
+P.hu: Fotózd le vagy rajzold fel a feladatot, és mérd le a csatlakozó méreteket ;; Írd le, mit kell tudnia az alkatrésznek, és mekkora terhet visel ;; Nézd meg a modellt, és kérd a szilárdsági vizsgálatot ;; Kérd meg, hogy keressen hibát a saját tervében ;; Exportáld, szeleteld, és nyomtass előbb gyors próbadarabot az illesztéshez ;; Mérd vissza, és a tényleges eltéréssel kérj javítást
+P.en: Photograph or sketch the job and measure the mating dimensions ;; Describe what the part must do and what load it carries ;; Inspect the model and ask for the stress analysis ;; Ask it to find faults in its own design ;; Export, slice and print a quick test piece for fit first ;; Measure it and ask for a fix using the actual deviation
+Q.hu: Tervezd meg 3D Builds-ben: {x}. Adatok: anyag és gyártás (pl. PETG, FDM-nyomtatás, 0,4 mm-es fúvóka), a csatlakozó méretek a csatolt fotón és vázlaton, a terhelés: [írd ide]. Kérem: 1) a paraméteres modellt; 2) szilárdsági ellenőrzést a megadott terhelésre, biztonsági tényezővel; 3) működő animációt, ha van mozgó rész; 4) a saját terved kritikáját: hol törhet, mi nem nyomtatható támasz nélkül; 5) darabjegyzéket és összeszerelési lépéseket; 6) STEP- és 3MF-exportot. Ha hiányzik egy méret, kérdezz, ne találd ki.
+Q.en: Design in 3D Builds: {x}. Data: material and process (e.g. PETG, FDM printing, 0.4 mm nozzle), mating dimensions on the attached photo and sketch, load: [fill in]. I need: 1) the parametric model; 2) a stress check for the given load with a safety factor; 3) a working animation if there are moving parts; 4) a critique of your own design: where it may break, what cannot print without supports; 5) a bill of materials and assembly steps; 6) STEP and 3MF exports. If a dimension is missing, ask instead of guessing.
+W.hu: A szimuláción átment alkatrész sem biztos, hogy befér a helyére: mindig nyomtass próbadarabot ;; Teherviselő vagy biztonsági alkatrészt mérnöki ellenőrzés nélkül ne használj
+W.en: A part that passes simulation may still not fit: always print a test piece ;; Do not use load-bearing or safety parts without an engineering check
+
+@vidfilm
+T.hu: Rövidfilm vagy anime videómodellel, következetes szereplőkkel
+T.en: A short film or anime with a video model and consistent characters
+N.hu: Hozzáférés a videómodellhez (Kling 4.5 Preview, Seedance 2.6 vagy Muse Video 2) közvetlenül vagy egy gyűjtőfelületen ;; Képmodell a szereplő- és helyszínlapokhoz ;; Csevegőmodell rendezőasszisztensnek (történet, snittlista, promptok) ;; Vágóprogram és kreditkeret: számolj snittenként 2–3 próbával
+N.en: Access to the video model (Kling 4.5 Preview, Seedance 2.6 or Muse Video 2) directly or through an aggregator ;; An image model for character and location sheets ;; A chat model as assistant director (story, shot list, prompts) ;; An editor and a credit budget: plan for 2–3 takes per shot
+S.hu: Szereplőlap: elöl-, oldal- és hátulnézet, arckifejezések, ugyanaz a ruha ;; Snittenként kezdő és záró képkocka, kameramozgás, időtartam ;; Hosszú, egysnittes jelenetnél (30–45 mp) írd le időrendben, mi történik
+S.en: Character sheet: front, side and back views, expressions, the same outfit ;; Per shot a start and an end frame, camera move and duration ;; For long single-take scenes (30–45 s) describe what happens in time order
+P.hu: Írd meg a történetet öt mondatban, és bontsd snittlistára ;; Készítsd el a szereplő- és helyszínlapokat, és ezeket csatold minden generáláshoz ;; Generáld le az első snittet, nézd meg, mi csúszott el, és a promptot javítsd ;; Haladj jelenetenként; a nehéz mozgásnál adj kezdő és záró képet ;; Kérd a hangot és a párbeszédet is, vagy tedd alá külön ;; Vágd össze, és jegyezd fel a felhasznált krediteket
+P.en: Write the story in five sentences and break it into a shot list ;; Create character and location sheets and attach them to every generation ;; Generate the first shot, see what slipped and fix the prompt ;; Go scene by scene; for hard motion provide start and end frames ;; Ask for sound and dialogue too, or add them separately ;; Edit it together and note the credits used
+Q.hu: Rendezőasszisztensként dolgozz. A film: {x}. 1) Írj 12–16 snittes listát: snittszám, helyszín, mi történik, kameramozgás, másodperc. 2) Írj szereplőlap-promptot minden főszereplőhöz (elöl, oldalt, hátul, három arckifejezés, ugyanaz a ruha). 3) Minden snitthez írj videómodell-promptot ebben a szerkezetben: [stílus és fény] · [szereplő a lap szerint] · [cselekvés időrendben] · [kamera] · [hang]. 4) Jelöld meg, melyik snitthez kell kezdő és záró képkocka. 5) Adj becslést a szükséges próbák számára.
+Q.en: Act as assistant director. The film: {x}. 1) Write a 12–16 shot list: shot number, location, action, camera move, seconds. 2) Write a character-sheet prompt for every lead (front, side, back, three expressions, same outfit). 3) For each shot write a video-model prompt in this structure: [style and light] · [character per the sheet] · [action in time order] · [camera] · [sound]. 4) Mark which shots need a start and an end frame. 5) Estimate the number of takes needed.
+W.hu: Mások szereplőivel készült rajongói film nem terjeszthető szabadon; saját figurákkal dolgozz ;; A szereplő a 3–4. snittnél kezd „elmászni”: mindig a lapot csatold, ne az előző videót
+W.en: Fan films with other people's characters cannot be freely distributed; work with your own ;; Characters start drifting around shot 3–4: always attach the sheet, not the previous clip
+
+@ad
+T.hu: Termékreklám egy fotóból, ügynöki futószalagon
+T.en: A product ad from one photo on an agent pipeline
+N.hu: Egy jó termékfotó semleges háttérrel ;; Gyűjtőfelület kép- és videómodellekkel (pl. Dreamina, Higgsfield vagy CapCut Web) ;; Ha automatizálnád: kódoló ügynök és a felület MCP- vagy parancssori kapcsolata ;; Márkaadatok: színek, hangnem, célcsoport, formátum
+N.en: One good product photo on a neutral background ;; An aggregator with image and video models (e.g. Dreamina, Higgsfield or CapCut Web) ;; To automate: a coding agent and the platform's MCP or command-line link ;; Brand data: colours, tone, audience, format
+S.hu: Storyboard 4–6 snittel; minden snitthez állókép készül, abból videó ;; Formátumok: 9:16 közösségi médiára, 16:9 weblapra ;; A terméket minden képen a fotóról kérd, ne szövegből
+S.en: A 4–6 shot storyboard; each shot gets a still, then a clip ;; Formats: 9:16 for social, 16:9 for the web ;; Always take the product from the photo, never from text
+P.hu: Írd meg a storyboardot (nyitókép, termék közelről, használat, zárókép felirattal) ;; Generáld le az állóképeket a termékfotóból ;; Állóképenként készíts 5 másodperces videót a kívánt kameramozgással ;; Fűzd össze idővonalon, tedd alá a zenét és a feliratot ;; Az ügyfélkérést egyetlen mondatban add át, és csak az érintett snittet generáld újra ;; Exportálj mindkét képarányban
+P.en: Write the storyboard (opening, product close-up, in use, end card with text) ;; Generate the stills from the product photo ;; Make a 5-second clip per still with the desired camera move ;; Assemble on a timeline, add music and captions ;; Pass a client change as one sentence and regenerate only the affected shot ;; Export in both aspect ratios
+Q.hu: A csatolt termékfotóból készíts 20 másodperces reklámot: {x}. 1) Írj négysnittes storyboardot (snittenként 5 mp): nyitókép, közeli, használat közben, zárókép a szlogennel. 2) Minden snitthez generálj 4K állóképet; a termék pontosan a fotó szerint nézzen ki. 3) Az állóképekből készíts videót a megadott kameramozgással. 4) Fűzd össze, adj hozzá zenét és feliratot. 5) Add ki 9:16 és 16:9 arányban. Írd le snittenként a felhasznált modellt és kreditet.
+Q.en: From the attached product photo make a 20-second ad: {x}. 1) Write a four-shot storyboard (5 s per shot): opening, close-up, in use, end card with the slogan. 2) Generate a 4K still for each shot; the product must look exactly like the photo. 3) Turn the stills into clips with the given camera move. 4) Assemble, add music and captions. 5) Deliver in 9:16 and 16:9. Report the model and credits used per shot.
+W.hu: A felirat és a logó gyakran torzul a videóban: ezeket a vágóban tedd rá ;; Az akciós árak és ingyenes keretek a videók szerint időhöz kötöttek
+W.en: Text and logos often warp in generated video: add them in the editor ;; Per the videos, discounts and free allowances are time-limited
+
+@computer
+T.hu: A számítógép vezérlése szóban (gépkezelő ügynök)
+T.en: Controlling the computer by voice (computer-use agent)
+N.hu: Skydive a ChatGPT macOS-alkalmazásában; az OpenAI leírása szerint Pro-előfizetéssel az EGT-n, az Egyesült Királyságon és Svájcon kívül, Business Premiummal mindenhol ;; Alternatíva más rendszerre: Gemini gépkezelés Macen vagy a Claude gépkezelő funkciója ;; Mikrofon, és ha kell, webkamera ;; Olyan feladat, amely több programot érint
+N.en: Skydive in the ChatGPT macOS app; per OpenAI's description for Pro users outside the EEA, UK and Switzerland, and for Business Premium everywhere ;; Alternatives elsewhere: Gemini computer use on Mac or Claude's computer-use feature ;; A microphone and, if needed, a webcam ;; A task that spans several applications
+S.hu: Kezdd visszafordítható feladattal (ablakrendezés, fájlok átnevezése másolaton) ;; Külön engedély kelljen a küldéshez, fizetéshez, törléshez ;; Érzékeny adatot tartalmazó ablakot zárj be előtte
+S.en: Start with reversible tasks (arranging windows, renaming files on a copy) ;; Require separate approval for sending, paying and deleting ;; Close windows with sensitive data beforehand
+P.hu: Kapcsold be a funkciót, és add meg a kért rendszerengedélyeket ;; Próbáld ki egy egyszerű paranccsal: rendezze el az ablakokat ;; Adj többlépéses feladatot egy alkotóprogramban (plakát, videóvágás) ;; Közben szólj bele szóban, ha másfelé megy ;; Nézd át az eredményt, és jegyezd fel, hol akadt el
+P.en: Turn the feature on and grant the requested system permissions ;; Test with a simple command: arrange the windows ;; Give a multi-step task in a creative app (poster, video cut) ;; Speak up while it works if it goes off course ;; Review the result and note where it got stuck
+Q.hu: Vezéreld a gépemet a következő feladathoz: {x}. Szabályok: előbb mondd el három pontban, mit fogsz csinálni; csak a megnevezett programokat nyisd meg; mentés előtt mutasd meg az eredményt; üzenetet küldeni, fizetni és törölni csak külön jóváhagyásommal lehet. Ha elakadsz, állj meg, és mondd meg, mit látsz a képernyőn.
+Q.en: Operate my computer for this task: {x}. Rules: first tell me in three points what you will do; open only the named apps; show me the result before saving; sending messages, paying and deleting need my separate approval. If you get stuck, stop and tell me what you see on screen.
+W.hu: A gépkezelő ügynök mindent lát, ami a képernyőn van; külön felhasználói fiókban próbáld ki ;; Magyarországról a Skydive Pro-előfizetéssel a leírás szerint nem érhető el
+W.en: A computer-use agent sees everything on screen; try it in a separate user account ;; Per the description, Skydive is not available with Pro from inside the EEA
+
+@live
+T.hu: Élő, látó-halló-beszélő asszisztens
+T.en: A live assistant that sees, hears and speaks
+N.hu: ChatGPT-alkalmazás iOS-en vagy Androidon (hangmód, élő videó ikon), illetve a Gemini alkalmazás Live módja ;; Fejlesztéshez: a GPT-Live-1.2 vagy a Gemini Live Duplex 1 API-ja ;; Stabil internet, jó fény a kamerának ;; Telefonállvány, ha mozgást figyeltetsz
+N.en: The ChatGPT app on iOS or Android (voice mode, live video icon) or Live mode in the Gemini app ;; For development: the GPT-Live-1.2 or Gemini Live Duplex 1 API ;; A stable connection and good light for the camera ;; A phone stand if it has to watch movement
+S.hu: Mondd meg előre, mikor szóljon közbe, és mikor hallgasson ;; Egy feladat egyszerre: számolás, javítás vagy magyarázat ;; A kamera lássa az egész mozdulatot vagy munkadarabot
+S.en: Tell it in advance when to interject and when to stay quiet ;; One job at a time: counting, correcting or explaining ;; The camera must see the whole movement or workpiece
+P.hu: Indíts hangbeszélgetést, és kapcsold be az élő videót ;; Add meg a szerepet és a szabályt (mit figyeljen, mikor szóljon) ;; Próbáld ki egyszerű számlálással, és csempéssz bele hibát ;; Válts tanulási feladatra (akkord, rajz, szerelés) ;; Jegyezd fel, miben téved; ebből lesz a jobb utasítás
+P.en: Start a voice conversation and turn on live video ;; Give it a role and a rule (what to watch, when to speak) ;; Test with simple counting and slip in a mistake ;; Switch to a learning task (a chord, a drawing, an assembly) ;; Note where it errs; that becomes your better instruction
+Q.hu: Élő videón figyelsz. Feladat: {x}. Szabályok: csak akkor szólalj meg, ha hibát látsz vagy kérdezlek; a visszajelzés legfeljebb egy mondat; számolj hangosan, ha ismétlést végzek; ha nem látod jól, kérd, hogy állítsak a kamerán. A végén foglald össze három pontban, min javítsak.
+Q.en: You are watching live video. Task: {x}. Rules: speak only when you see a mistake or I ask; keep feedback to one sentence; count aloud when I do repetitions; if you cannot see well, ask me to adjust the camera. At the end summarise in three points what I should improve.
+W.hu: Edzésnél és szerelésnél a tanácsa nem szakvélemény ;; Zajos helyen a közbeszólás logikája romlik
+W.en: For exercise and repairs its advice is not professional guidance ;; Interjection logic degrades in noisy places
+
+@bench
+T.hu: Saját modell-összehasonlító teszt
+T.en: Your own model comparison test
+N.hu: Hozzáférés az összevetett modellekhez (előfizetés vagy API) ;; Egy rögzített prompt és azonos körülmények ;; Táblázat az időnek, a költségnek és a pontszámnak ;; 3–5 feladat a saját munkádból
+N.en: Access to the compared models (subscription or API) ;; One fixed prompt and identical conditions ;; A sheet for time, cost and score ;; 3–5 tasks from your own work
+S.hu: Ugyanaz a prompt, ugyanazok a csatolmányok, ugyanaz a gondolkodási szint ;; Előre rögzített pontozás (működik-e, mennyire szép, mennyi javítás kellett) ;; Mérd a tokent és a pénzt, ne csak az eredményt
+S.en: Same prompt, same attachments, same reasoning level ;; Scoring fixed in advance (does it work, how good it looks, how many fixes) ;; Measure tokens and money, not only the result
+P.hu: Válassz 3–5 feladatot, amely számodra fontos ;; Írd meg a promptot és a pontozólapot ;; Futtasd le minden modellen és, ha van, minden gondolkodási szinten ;; Próbáld ki az eredményt saját kezűleg, ne a modell beszámolójára hagyatkozz ;; Töltsd ki a táblázatot, és számolj ár-érték arányt
+P.en: Pick 3–5 tasks that matter to you ;; Write the prompt and the score sheet ;; Run it on every model and, if available, every reasoning level ;; Try the output yourself; do not rely on the model's own report ;; Fill in the sheet and compute value for money
+Q.hu: Ezt a promptot változtatás nélkül add minden modellnek: „{x}. Egyetlen futásból dolgozz, kérdés nélkül. A végén írd le, mennyi ideig dolgoztál, és mit nem tudtál ellenőrizni.” Utána pontozz 1–5 között: működik-e elsőre, megfelel-e a leírásnak, milyen a minősége, hány javítás kellett. Jegyezd fel modellenként az időt, a tokent és a költséget.
+Q.en: Give this prompt unchanged to every model: "{x}. Work in a single run without asking questions. At the end state how long you worked and what you could not verify." Then score 1–5: does it work first time, does it match the brief, how good is it, how many fixes were needed. Record time, tokens and cost per model.
+W.hu: Egy futás nem mérés: legalább kétszer ismételd ;; A szponzorált videók eszközajánlásait kezeld fenntartással
+W.en: One run is not a measurement: repeat at least twice ;; Treat tool recommendations in sponsored videos with caution
+
+@local
+T.hu: Nyílt modell futtatása a saját gépeden
+T.en: Running an open model on your own machine
+N.hu: Gép 16–24 GB videómemóriával, vagy Apple-chipes Mac sok egyesített memóriával ;; Futtatókörnyezet: LM Studio (grafikus) vagy llama.cpp (parancssor) ;; A modell kvantált GGUF-fájlja a Hugging Face-ről ;; Kódoló ügynök vagy felület, amelyet a helyi szerverre irányítasz
+N.en: A machine with 16–24 GB of VRAM, or an Apple-silicon Mac with plenty of unified memory ;; A runtime: LM Studio (graphical) or llama.cpp (command line) ;; The model's quantised GGUF file from Hugging Face ;; A coding agent or UI pointed at the local server
+S.hu: Kvantálás: 24 GB-on Q4 körül, kisebb kártyán kisebb változat vagy rövidebb kontextus ;; Kontextus: kezdd 8–32 ezer tokennel, és csak utána növeld ;; Hosszú feladathoz adj teszteket és visszaállási pontot
+S.en: Quantisation: around Q4 on 24 GB, a smaller variant or shorter context on smaller cards ;; Context: start with 8–32k tokens and raise it later ;; For long jobs provide tests and a rollback point
+P.hu: Nézd meg, mennyi videómemóriád van ;; Töltsd le a géphez illő GGUF-fájlt ;; Indítsd el LM Studióban vagy llama.cpp-vel, és mérd a sebességet (token/mp) ;; Kapcsold rá az ügynöködet a helyi végpontra ;; Futtasd le ugyanazt a feladatot, amit a felhős modellel is, és vesd össze ;; Jegyezd fel, hol elég a helyi modell, és hol nem
+P.en: Check how much VRAM you have ;; Download the GGUF that fits your machine ;; Start it in LM Studio or with llama.cpp and measure speed (tokens/s) ;; Point your agent at the local endpoint ;; Run the same task you gave a cloud model and compare ;; Note where the local model is enough and where it is not
+Q.hu: Helyi modellen futsz, korlátozott kontextussal. Feladat: {x}. Dolgozz kis lépésekben: minden lépés után futtasd a teszteket, és csak zöld állapotban lépj tovább. Ne olvass be egész fájlokat, csak a szükséges részt. Ha háromszor elakadsz ugyanott, állj meg, és írd le, mit próbáltál.
+Q.en: You are running on a local model with limited context. Task: {x}. Work in small steps: run the tests after each step and continue only when green. Do not read whole files, only the part you need. If you get stuck three times at the same point, stop and describe what you tried.
+W.hu: A cenzúrázatlan közösségi változatok jogi és biztonsági kockázatot hordoznak; egyetemi gépen ne használd ;; A helyi futás ingyenesnek tűnik, de az áram és az idő is költség
+W.en: Uncensored community builds carry legal and safety risk; do not use them on university machines ;; Local looks free, but power and time are costs too
+
+@agentdev
+T.hu: Dolgozz úgy az ügynökkel, mint a profik
+T.en: Work with the agent the way the pros do
+N.hu: Kódoló ügynök (Claude Code vagy Codex) egy valódi tárolón ;; Projektleíró fájl (CLAUDE.md vagy megfelelője) a szabályokkal ;; Tesztek, amelyekből az ügynök látja, hogy jó irányba megy ;; Verziókezelés és külön ág minden feladatnak
+N.en: A coding agent (Claude Code or Codex) on a real repository ;; A project file (CLAUDE.md or equivalent) with the rules ;; Tests that tell the agent it is on track ;; Version control and a separate branch per task
+S.hu: Mérhető cél és határidő a promptban ;; Képernyőkép, vázlat vagy PDF csatolása a vizuális feladatokhoz ;; Több ügynök csak akkor, ha a feladat tényleg párhuzamosítható
+S.en: A measurable goal and a deadline in the prompt ;; Attach a screenshot, sketch or PDF for visual tasks ;; Multiple agents only when the task really parallelises
+P.hu: Írd meg a projektleíró fájlt: parancsok, stílus, tiltások ;; Add ki a feladatot céllal, elfogadási teszttel és határidővel ;; Kérj tervet, hagyd jóvá, aztán engedd dolgozni ;; Nézd át a változást úgy, mint egy kolléga munkáját ;; Ami kétszer előjött, írd be a projektleíró fájlba
+P.en: Write the project file: commands, style, prohibitions ;; Issue the task with a goal, an acceptance test and a deadline ;; Ask for a plan, approve it, then let it work ;; Review the change as you would a colleague's ;; Whatever came up twice goes into the project file
+Q.hu: Cél: {x}. Kész, ha: [mérhető feltétel]. Határidő: [időpont]; ha addig nincs kész, add át a legjobb működő állapotot és a hiánylistát. Előbb írj tervet legfeljebb tíz lépésben. Külön ágon dolgozz, minden lépés után futtasd a teszteket. Ne futtasd újra azt, ami már zöld. A végén: mi változott, mit ellenőriztél, mit nem.
+Q.en: Goal: {x}. Done when: [measurable condition]. Deadline: [time]; if not finished by then, hand over the best working state and a gap list. First write a plan of at most ten steps. Work on a separate branch and run the tests after each step. Do not re-run what is already green. At the end: what changed, what you verified, what you did not.
+W.hu: Az ügynök szívesen „kész”-t jelent ellenőrzés nélkül: kérj bizonyítékot ;; A hosszú futás drága; a határidő fegyelmez
+W.en: Agents like to report "done" without checking: ask for evidence ;; Long runs are expensive; a deadline keeps them disciplined
+
+@app
+T.hu: Weboldal vagy alkalmazás egy promptból
+T.en: A website or app from one prompt
+N.hu: Csevegő- vagy kódoló felület a modellhez (böngészőben futó eredményhez elég a csevegő) ;; Tartalom: szöveg, képek, márkaszínek ;; Élesítéshez tárhely (pl. GitHub Pages) ;; Adatot kezelő alkalmazásnál tesztadatok
+N.en: A chat or coding surface for the model (chat is enough for browser output) ;; Content: copy, images, brand colours ;; Hosting for go-live (e.g. GitHub Pages) ;; Test data for apps that handle data
+S.hu: Egyetlen önálló fájl, külső függőség nélkül, ha lehet ;; Mobilon és asztalin is működjön ;; Adj vizuális referenciát, mert szövegből átlagos lesz
+S.en: One self-contained file without external dependencies where possible ;; Must work on mobile and desktop ;; Give a visual reference; text alone yields average design
+P.hu: Írd le, kinek szól, és mit kell tennie a látogatónak ;; Csatolj referenciát vagy vázlatot ;; Kérd el az első változatot, és nyisd meg telefonon is ;; Egy üzenetben sorold fel a javításokat ;; Tedd ki tárhelyre, és ellenőrizd a hivatkozásokat
+P.en: Describe who it is for and what the visitor must do ;; Attach a reference or sketch ;; Get the first version and open it on a phone too ;; List the fixes in one message ;; Publish it and check the links
+Q.hu: Készíts teljes, működő megoldást: {x}. Egyetlen önálló HTML-fájl legyen (vagy indokold, ha több kell). Legyen mobilbarát, gyors, akadálymentes. Előbb mondd el öt pontban a felépítést, aztán írd meg. A végén ellenőrizd 380 és 1440 képpont szélességen, és sorold fel, mit teszteltél.
+Q.en: Build a complete, working solution: {x}. Make it a single self-contained HTML file (or justify why more is needed). It must be mobile-friendly, fast and accessible. First outline the structure in five points, then write it. Finally check it at 380 and 1440 pixels wide and list what you tested.
+W.hu: Feltöltött fájlokat fogadó alkalmazásnál kérj külön biztonsági átnézést ;; A szép felület mögött hiányozhat a hibakezelés
+W.en: For apps that accept uploads ask for a separate security review ;; A nice UI may hide missing error handling
+
+@see
+T.hu: Kép-, hang- és videóértés: mit lát ki belőle a modell?
+T.en: Image, audio and video understanding: what can the model read from it?
+N.hu: Modell natív hang- és videóbemenettel (a videókban GPT-6.3 Astra) ;; Saját felvétel: fotó, hang vagy rövid videó ;; Ellenőrzési mód: tudd, mi a helyes válasz
+N.en: A model with native audio and video input (GPT-6.3 Astra in the videos) ;; Your own recording: a photo, a sound or a short clip ;; A way to verify: know the right answer
+S.hu: Jó minőségű, vágatlan felvétel ;; Egy kérdés egyszerre ;; Kérd, hogy jelölje, miben bizonytalan
+S.en: A good-quality, uncut recording ;; One question at a time ;; Ask it to mark what it is unsure about
+P.hu: Készíts felvételt a vizsgált dologról ;; Tedd fel a kérdést, és kérd az indoklást is ;; Ellenőrizd a választ a valósággal ;; Nehezíts: rosszabb fény, zaj, részleges kép ;; Jegyezd fel, hol a határ
+P.en: Record the thing you want examined ;; Ask the question and request the reasoning ;; Check the answer against reality ;; Make it harder: worse light, noise, a partial view ;; Note where the limit is
+Q.hu: A csatolt felvétel alapján: {x}. Írd le, mit látsz vagy hallasz pontosan, ebből mire következtetsz, és mennyire vagy biztos benne (alacsony, közepes, magas). Ha valamit nem lehet megállapítani a felvételből, mondd ki.
+Q.en: Based on the attached recording: {x}. Describe exactly what you see or hear, what you infer from it and how confident you are (low, medium, high). If something cannot be determined from the recording, say so.
+W.hu: Más emberről, más lakásáról vagy kulcsáról készült felvétellel ne kísérletezz ;; A magabiztos hang nem bizonyíték
+W.en: Do not experiment with recordings of other people, their homes or their keys ;; A confident tone is not evidence
+
+@robot
+T.hu: Robotika: mit tudsz ebből magad kipróbálni?
+T.en: Robotics: what can you try yourself?
+N.hu: Szimulátor (pl. NVIDIA Isaac Sim) vagy egy kisebb valós robot ;; Nyílt forráskódú képességkeret (pl. a Unitree RobotSkills tárolója) ;; Linuxos gép erős videókártyával és ROS 2-ismeret ;; Valós robotnál biztonságos, elkerített próbatér
+N.en: A simulator (e.g. NVIDIA Isaac Sim) or a small real robot ;; An open-source skill framework (e.g. the Unitree RobotSkills repository) ;; A Linux machine with a strong GPU and ROS 2 knowledge ;; For a real robot a safe, fenced test area
+S.hu: Előbb szimulációban, csak utána valós gépen ;; A feladatot mérhetően add meg: kiindulás, cél, időkeret, sikerfeltétel ;; Vészleállító mindig kéznél
+S.en: Simulation first, real hardware only afterwards ;; Define the task measurably: start, goal, time budget, success condition ;; Always keep an emergency stop at hand
+P.hu: Nézd meg a videóhoz tartozó tárolót vagy közleményt ;; Állítsd fel a szimulátort a robot modelljével ;; Futtass egy kész képességet változtatás nélkül ;; Írj egy saját, egyszerű képességet (megfog, áttesz) ;; Mérd a sikerarányt 20 próbából ;; Csak ezután gondolkodj valós hardverben
+P.en: Look at the repository or announcement behind the video ;; Set up the simulator with the robot's model ;; Run an existing skill unchanged ;; Write a simple skill of your own (pick, place) ;; Measure the success rate over 20 trials ;; Only then think about real hardware
+Q.hu: Segíts szimulációban reprodukálni ezt: {x}. 1) Mondd meg, mi kell hozzá (szimulátor, robotmodell, tároló). 2) Írd le a telepítés lépéseit a gépemre. 3) Írj egy minimális képességet, amely a feladat első részét megoldja. 4) Adj mérési tervet: hány próba, mi számít sikernek. Jelezd, mit nem lehet valós robot nélkül ellenőrizni.
+Q.en: Help me reproduce this in simulation: {x}. 1) Tell me what it needs (simulator, robot model, repository). 2) Give the installation steps for my machine. 3) Write a minimal skill that solves the first part of the task. 4) Provide a measurement plan: how many trials, what counts as success. State what cannot be verified without a real robot.
+W.hu: A gyártói videó a legjobb felvételt mutatja; a sikerarányt ritkán közlik ;; A szimulációból a valóságba vitel külön, nehéz lépés
+W.en: A manufacturer's video shows the best take; success rates are rarely given ;; Moving from simulation to reality is a separate, hard step
+
+@sci
+T.hu: Tudományos eredmény: kövesd, értsd meg, ellenőrizd
+T.en: A scientific result: follow it, understand it, check it
+N.hu: A cikk vagy előnyomat (a videó leírásában hivatkozva) ;; Erős csevegőmodell magyarázónak ;; Formális bizonyításnál Lean 4 telepítve, ha magad ellenőriznéd ;; Egy, a területhez értő kolléga véleménye
+N.en: The paper or preprint (linked in the video description) ;; A strong chat model as explainer ;; For formal proofs Lean 4 installed if you want to check it yourself ;; The opinion of a colleague in the field
+S.hu: Válaszd szét: mit állít a cikk, mit ellenőriztek géppel, mit fogadott el a szakma ;; Kérj magyarázatot három szinten: laikus, mérnök, szakértő ;; Forrás nélkül ne idézz belőle
+S.en: Separate what the paper claims, what was machine-checked and what the field has accepted ;; Ask for an explanation at three levels: lay, engineer, expert ;; Do not quote it without the source
+P.hu: Nyisd meg az eredeti forrást, ne csak a videót ;; Töltsd fel a modellnek, és kérj szerkezeti összefoglalót ;; Kérdezz rá a leggyengébb pontra és a feltevésekre ;; Formális bizonyításnál futtasd le az ellenőrzőt ;; Nézd meg, mit mondanak független szakértők ;; Írd le magadnak egy bekezdésben, mi biztos és mi nem
+P.en: Open the original source, not only the video ;; Upload it to the model and ask for a structural summary ;; Ask about the weakest point and the assumptions ;; For formal proofs run the checker ;; See what independent experts say ;; Write yourself one paragraph on what is certain and what is not
+Q.hu: A csatolt cikk alapján: {x}. Magyarázd el három szinten (középiskolás, mérnök, szakértő). Sorold fel külön: 1) mit állít pontosan; 2) mire épít; 3) mit ellenőriztek géppel és mit nem; 4) mi a leggyengébb pontja; 5) mit jelentene a gyakorlatban, ha igaz. Ne szépíts: ha valami még nincs elfogadva, mondd ki.
+Q.en: Based on the attached paper: {x}. Explain it at three levels (high-school student, engineer, expert). List separately: 1) what exactly it claims; 2) what it builds on; 3) what was machine-checked and what was not; 4) its weakest point; 5) what it would mean in practice if true. Do not gloss over: if something is not yet accepted, say so.
+W.hu: A „megoldották” a videókban gyakran azt jelenti: közzétették, de még nem bírálták el ;; A modell magyarázata is tévedhet; a forrás a mérvadó
+W.en: "Solved" in videos often means posted but not yet refereed ;; The model's explanation can be wrong too; the source is authoritative
+
+@music
+T.hu: Zeneszám készítése zenemodellel
+T.en: Making a track with a music model
+N.hu: Lyria 4 a Google AI Studióban vagy a Flow Music alkalmazásban; összevetéshez Suno ;; Stílusleírás: korszak, műfaj, tempó, hangszerelés ;; Saját dalszöveg, ha énekes számot kérsz ;; Zeneszerkesztő (DAW) az utómunkához, ha komolyan gondolod
+N.en: Lyria 4 in Google AI Studio or the Flow Music app; Suno for comparison ;; A style brief: era, genre, tempo, instrumentation ;; Your own lyrics if you want vocals ;; A DAW for post-production if you are serious
+S.hu: Előbb daltervet kérj (szakaszok, hossz), aztán generálj ;; Szakaszonként és hangszerenként szerkessz, ne az egészet generáld újra ;; 48 kHz-es sztereó kimenetet kérj, ha elérhető
+S.en: Ask for a song plan first (sections, length), then generate ;; Edit by section and by instrument instead of regenerating the whole ;; Ask for 48 kHz stereo output where available
+P.hu: Írd le a stílust egy konkrét korszakkal és két-három hangszerrel ;; Generálj két változatot, és válaszd ki a jobbat ;; Javítsd szakaszonként: refrén, átvezetés, befejezés ;; Cseréld vagy írd át a szöveget ;; Exportáld sávonként, és keverd meg szerkesztőben
+P.en: Describe the style with a specific era and two or three instruments ;; Generate two versions and pick the better ;; Fix by section: chorus, bridge, ending ;; Swap or rewrite the lyrics ;; Export stems and mix in a DAW
+Q.hu: Készíts dalt: {x}. Előbb adj daltervet (intró, versszak, refrén, átvezetés, outro; másodpercre), hangnemet és tempót. A hangszerelés legyen korhű. Az ének [magyar/angol] nyelvű, a csatolt szöveggel. Generálás után sorold fel, melyik szakaszt javítanád, és miért.
+Q.en: Make a song: {x}. First give a song plan (intro, verse, chorus, bridge, outro; in seconds), key and tempo. Keep the instrumentation true to the era. Vocals in [Hungarian/English] with the attached lyrics. After generating, list which section you would fix and why.
+W.hu: Kiadás előtt nézd meg a szolgáltatás felhasználási feltételeit ;; Élő előadó stílusának másolását a modellek korlátozzák
+W.en: Check the service's terms of use before releasing ;; Models restrict copying a living artist's style
+
+@imgedit
+T.hu: Pontos képszerkesztés és rétegekre bontás
+T.en: Precise image editing and splitting into layers
+N.hu: Nano Banana 3 a Gemini alkalmazásban, a Flow-ban vagy API-n át ;; Jó felbontású kiinduló kép ;; Vektoros szerkesztő, ha SVG-rétegekkel dolgozol tovább
+N.en: Nano Banana 3 in the Gemini app, in Flow or via the API ;; A good-resolution source image ;; A vector editor if you continue with SVG layers
+S.hu: Egy módosítás egy lépésben ;; Nevezd meg pontosan a tárgyat, amit változtatsz, és írd oda, mi maradjon érintetlen ;; Logóhoz és matricához átlátszó hátteret kérj
+S.en: One change per step ;; Name the exact object you change and state what must stay untouched ;; Ask for a transparent background for logos and stickers
+P.hu: Töltsd fel a képet, és írd le az egyetlen változtatást ;; Ellenőrizd, hogy a többi rész nem változott ;; Kérd a rétegekre bontást, ha tovább szerkesztenéd ;; A szöveget kérd szerkeszthető rétegként ;; Mentsd el a lépéseket, hogy visszaléphess
+P.en: Upload the image and describe the single change ;; Check that nothing else changed ;; Ask for a split into layers if you will edit further ;; Ask for text as an editable layer ;; Save the steps so you can go back
+Q.hu: A csatolt képen: {x}. Csak ezt változtasd; a kompozíció, a fény és minden más maradjon pontosan ugyanaz. Utána bontsd a képet szerkeszthető rétegekre (háttér, fő tárgy, szöveg), és a szöveget add vissza szerkeszthető formában.
+Q.en: On the attached image: {x}. Change only this; keep composition, light and everything else exactly the same. Then split the image into editable layers (background, main subject, text) and return the text in editable form.
+W.hu: Más személy fotóját ne módosítsd megtévesztő módon ;; Az SVG-szerkesztés a bemutató szerint is csak egyes képtípusokon megbízható
+W.en: Do not alter photos of other people in misleading ways ;; Per the demo itself, SVG editing is reliable only on some image types
+
+@roundup
+T.hu: Hogyan hasznosítsd ezt a körképet?
+T.en: How to get value from this roundup
+N.hu: 20–40 perc a megnézésre ;; Jegyzet arról, mi érinti a saját munkádat ;; A fejezetek közvetlen linkjei (lent)
+N.en: 20–40 minutes to watch ;; Notes on what touches your own work ;; Direct chapter links (below)
+S.hu: Válassz ki legfeljebb hármat, és azokat próbáld ki még a héten ;; Új modellnél nézd meg az eredeti közleményt is
+S.en: Pick at most three items and try them this week ;; For a new model read the original announcement too
+P.hu: Fusd át a fejezetlistát, és jelöld meg, ami érdekel ;; Ugorj a megjelölt részekre a közvetlen linkkel ;; Egy mondatban írd le mindegyikről, mire használnád ;; Keresd meg hozzá a részletes útmutatót a portál Top 100 listájában ;; Próbáld ki a legígéretesebbet
+P.en: Skim the chapter list and mark what interests you ;; Jump to the marked parts with the direct link ;; Write one sentence on what you would use each for ;; Find the detailed guide for it in this portal's Top 100 ;; Try the most promising one
+Q.hu: A következő újdonságok közül melyik három érinti leginkább a munkámat ({x})? Mindegyikhez írd le: mire jó, mi kell a kipróbálásához, és mi az első, egyórás kísérlet, amit elvégezhetek vele.
+Q.en: Which three of the following releases affect my work most ({x})? For each state what it is good for, what I need to try it, and the first one-hour experiment I can run with it.
+W.hu: A körkép felsorol, nem tesztel; ne ebből dönts vásárlásról
+W.en: A roundup lists, it does not test; do not base a purchase on it

@@ -141,3 +141,15 @@ svg.ch{width:100%;height:auto;display:block}
 
 .rad{max-width:300px;margin:0 auto}
 .nar .gal .hud{max-width:62%;line-height:1.5}
+.vw{font-size:12.5px;color:var(--tx)}.up{color:#5FBF8A;font-weight:700;white-space:nowrap}
+.tl{font-size:12px;color:var(--mt);line-height:1.5}.tl a{color:var(--ac)}
+.it .de{display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden}
+.jump{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 14px}.jump .chip{font-size:12px;padding:5px 11px}
+.sec{margin-top:14px;scroll-margin-top:70px}.sec h2{margin-bottom:6px}.sec h3{margin:14px 0 4px;color:var(--ac);font-size:14px;text-transform:uppercase;letter-spacing:.06em}
+.sec p{margin:8px 0;max-width:90ch}.lst{margin:4px 0 0;padding-left:20px}.lst li{margin:4px 0;overflow-wrap:anywhere}
+.pbox{position:relative;margin-top:8px}pre.prompt{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--bg);border:1px solid var(--ln);border-left:4px solid var(--am);border-radius:10px;padding:14px 14px 46px;margin:0;font:13.5px/1.6 ui-monospace,Consolas,monospace;color:var(--tx)}
+.pbox .btn{position:absolute;right:10px;bottom:10px}
+.subs{display:grid;gap:8px;margin-top:8px}.sub{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:start;padding:9px 0;border-top:1px solid var(--ln)}
+.sub .ts{font:600 13px "Saira",sans-serif;background:var(--sf2);padding:4px 9px;border-radius:7px;white-space:nowrap}.sub .sb{min-width:0;overflow-wrap:anywhere}
+.sub details{margin-top:6px}.sub summary{cursor:pointer;color:var(--ac);font-size:13px;font-weight:600}
+.det .rad{max-width:240px}

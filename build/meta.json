@@ -1,3 +1,40 @@
-{"version":"1.0","from":"2026-12-11","to":"2026-12-26","stamp":"",
-"changes":[{"v":"1.0","stamp":"2026-12-26","hu":["Első kiadás: 100 projekt a 2026. december 11–26. közötti időszakból, 11 témában és 4 szinten.","Új: Wow-galaxis (3D · 4D), 30 másodperces nyitófilm magyarul és angolul, jelszóval védett statisztika.","A következő kiadástól itt jelennek meg az új belépők, a kiesők és a helyezésváltozások."],
-"en":["First edition: 100 projects from 11–26 December 2026, in 11 themes and 4 tiers.","New: Wow galaxy (3D · 4D), a 30-second opening film in Hungarian and English, password-protected statistics.","From the next edition, new entries, drop-outs and rank changes will be listed here."]}]}
+{
+ "version": "1.1",
+ "from": "2026-12-11",
+ "to": "2026-12-26",
+ "stamp": "",
+ "changes": [
+  {
+   "v": "1.1",
+   "stamp": "2026-12-26",
+   "hu": [
+    "Új: minden projektnél látszik, milyen eszközöket és rendszereket használ, és hogyan alakul a nézettsége (összes megtekintés, napi átlag, mért ütem).",
+    "Új: a részletoldalon teljes „Így csináld meg” útmutató: mi kell hozzá, specifikáció, lépések, buktatók és másolható mintaprompt.",
+    "Új: a több projektet bemutató videóknál minden rész külön szerepel, közvetlen időbélyeges linkkel és saját mintaprompttal (413 rész 61 videóban).",
+    "Új oldalak: Így csináld meg (19 útmutató-típus), Nézettség, Eszközök; szűrés eszköz és útmutató szerint.",
+    "Bővebb leírások a videók teljes leírása alapján; egy tétel leírása javítva (a GPT Live 1.2 tesztje korábban tévesen Skydive-ként szerepelt)."
+   ],
+   "en": [
+    "New: every project shows which tools and systems it uses and how its views are developing (total, daily average, measured pace).",
+    "New: a full “How to do it” guide on each detail page: what you need, specification, steps, pitfalls and a sample prompt to copy.",
+    "New: for videos presenting several projects each part is listed separately with a direct timestamp link and its own sample prompt (413 parts in 61 videos).",
+    "New pages: How to do it (19 guide types), Views, Tools; filtering by tool and guide.",
+    "Longer descriptions based on the videos’ full descriptions; one entry corrected (the GPT Live 1.2 test was previously mislabelled as Skydive)."
+   ]
+  },
+  {
+   "v": "1.0",
+   "stamp": "2026-12-26",
+   "hu": [
+    "Első kiadás: 100 projekt a 2026. december 11–26. közötti időszakból, 11 témában és 4 szinten.",
+    "Új: Wow-galaxis (3D · 4D), 30 másodperces nyitófilm magyarul és angolul, jelszóval védett statisztika.",
+    "A következő kiadástól itt jelennek meg az új belépők, a kiesők és a helyezésváltozások."
+   ],
+   "en": [
+    "First edition: 100 projects from 11–26 December 2026, in 11 themes and 4 tiers.",
+    "New: Wow galaxy (3D · 4D), a 30-second opening film in Hungarian and English, password-protected statistics.",
+    "From the next edition, new entries, drop-outs and rank changes will be listed here."
+   ]
+  }
+ ]
+}
