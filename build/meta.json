@@ -1,9 +1,19 @@
 {
- "version": "1.5",
+ "version": "1.5.1",
  "from": "2026-12-11",
  "to": "2026-12-26",
  "stamp": "",
  "changes": [
+  {
+   "v": "1.5.1",
+   "stamp": "2026-12-26",
+   "hu": [
+    "Új kapcsoló a lejátszóban: „A YouTube-fiókommal”. Bekapcsolva a beágyazott lejátszó a bejelentkezett YouTube-fiókot használja, így Premium előfizetéssel reklám nélkül megy; alapállapotban a sütik nélküli mód marad."
+   ],
+   "en": [
+    "New switch in the player: “With my YouTube account”. When on, the embedded player uses the signed-in YouTube account, so with Premium it plays without ads; the no-cookie mode remains the default."
+   ]
+  },
   {
    "v": "1.5",
    "stamp": "2026-12-26",

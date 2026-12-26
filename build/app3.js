@@ -26,9 +26,10 @@ const toolLink=k=>`<a href="#/tool/${k}">${esc(TOOL[k].n)}</a>`;
 const mrow=it=>`<a class="mrow" href="#/p/${it.id}"><span class="mth">${thumb(it)}</span><span><b>#${it.rank} · ${esc(it.title)}</b><span class="note">${esc(it.ch)} · ${it.total} ${t('pts')} · ${fmtV(it.views)} ${t('views')}</span></span></a>`;
 
 /* ---------- lejátszó (wow-pillanat) ---------- */
+const ytHost=()=>LS.get('ytacc',false)?'https://www.youtube.com':'https://www.youtube-nocookie.com';
 function xPlay(id,sec){let lb=$('#lb');if(!lb){lb=document.body.appendChild(document.createElement('div'));lb.id='lb'}const it=BY[id],w=xWow(it);if(sec==null)sec=w.sec;
- lb.innerHTML=`<div class="lbi"><div class="lbh"><b>#${it.rank} · ${esc(it.title)}</b><button class="btn sm" id="lbx" aria-label="✕">✕</button></div><div class="lbv"><iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&start=${sec}" title="YouTube" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
- <div class="lbf"><span class="note">${w.heat?tx('A nézők ezt a részt nézték vissza a legtöbbször','The most replayed part of the video')+': '+esc(w.l):sec&&w.l?t('x_wow')+': '+esc(w.l):t('x_wow0')}</span><span class="row"><a class="btn sm" href="#/p/${id}">${t('details')}</a><a class="btn sm" href="${yt(id)}${sec?'&t='+sec+'s':''}" target="_blank" rel="noopener" data-yt="${id}">YouTube</a><button class="btn sm pri" data-lab="${id}">${t('x_make')}</button></span></div></div>`;
+ lb.innerHTML=`<div class="lbi"><div class="lbh"><b>#${it.rank} · ${esc(it.title)}</b><button class="btn sm" id="lbx" aria-label="✕">✕</button></div><div class="lbv"><iframe src="${ytHost()}/embed/${id}?autoplay=1&rel=0&start=${sec}" title="YouTube" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+ <div class="lbf"><label class="kt" title="${tx('Bekapcsolva a lejátszó a YouTube-fiókodat használja: Premium előfizetéssel reklám nélkül megy. Kikapcsolva a YouTube sütik nélküli módja fut.','When on, the player uses your YouTube account: with Premium it plays without ads. When off, YouTube\'s no-cookie mode is used.')}"><input type="checkbox" id="ytacc" data-id="${id}" ${LS.get('ytacc',false)?'checked':''}> <span>${tx('A YouTube-fiókommal (Premium: reklám nélkül)','With my YouTube account (Premium: no ads)')}</span></label><span class="note">${w.heat?tx('A nézők ezt a részt nézték vissza a legtöbbször','The most replayed part of the video')+': '+esc(w.l):sec&&w.l?t('x_wow')+': '+esc(w.l):t('x_wow0')}</span><span class="row"><a class="btn sm" href="#/p/${id}">${t('details')}</a><a class="btn sm" href="${yt(id)}${sec?'&t='+sec+'s':''}" target="_blank" rel="noopener" data-yt="${id}">YouTube</a><button class="btn sm pri" data-lab="${id}">${t('x_make')}</button></span></div></div>`;
  lb.className='on';hit('play');hitOnce('v_'+id)}
 function xClose(){const lb=$('#lb');if(lb){lb.className='';lb.innerHTML=''}}
 
@@ -208,6 +209,7 @@ document.addEventListener('click',e=>{const q=s=>e.target.closest(s);let b;
  if(q('#shgo')){showStart();return}
  if(SH&&q('#showov')){showMove(e.clientX<innerWidth/2?-1:1);return}});
 document.addEventListener('change',e=>{const el=e.target;
+ if(el.id==='ytacc'){LS.set('ytacc',el.checked);xPlay(el.dataset.id);return}
  if(el.dataset.kit){const k=new Set(LS.get('kit',[]));el.checked?k.add(el.dataset.kit):k.delete(el.dataset.kit);LS.set('kit',[...k]);const y=scrollY;render();scrollTo(0,y);return}
  if(el.dataset.pstep){const [k,i]=el.dataset.pstep.split(':'),d=pdone();d[k]=d[k]||[];d[k][+i]=el.checked;LS.set('paths',d);const y=scrollY;render();scrollTo(0,y);return}
  if(el.id==='labsel'){st.labid=el.value;render();return}
