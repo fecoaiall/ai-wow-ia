@@ -1,6 +1,6 @@
 import sys,json
 from playwright.sync_api import sync_playwright
-routes=['home','top/all','top/tier/S','top/cat/w3d','p/suIHOhNhgao','p/NBAoDrQbvq4','p/aa6wJacGy48','how','an/views','an/tools','galaxy','sze','an/overview','an/models','an/creators','an/timeline','score','name','fav','changes','dl','stats']
+routes=['home','flow','show','role/okt','role/fej','ask','kit','paths','path/video','lab','tools','tool/blender','tool/chatgpt','arena','cmp','top/all','top/tier/S','top/cat/w3d','p/suIHOhNhgao','p/NBAoDrQbvq4','p/aa6wJacGy48','how','an/views','an/tools','galaxy','sze','an/overview','an/models','an/creators','an/timeline','score','name','fav','changes','dl','stats']
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox'])
     errs=[]
@@ -13,7 +13,7 @@ with sync_playwright() as p:
             m=pg.evaluate("[document.documentElement.scrollWidth,innerWidth,document.documentElement.scrollHeight,document.querySelector('#nav').scrollWidth,document.querySelector('#nav').clientWidth,document.querySelectorAll('#nav a,#nav button').length]")
             flag='' if m[0]<=m[1] and m[3]<=m[4] else '  <<< OVERFLOW'
             if tag in 'dm' or flag: print(tag,r,m,flag)
-            if tag in 'd' and r in ('sze',): pg.screenshot(path=f'shot_{tag}_{r.replace("/","_")}.png')
+            if tag in 'dm' and r in ('home','flow','role/okt','kit','path/video','lab','tool/blender','arena','cmp','p/suIHOhNhgao','top/all','show','ask'): pg.screenshot(path=f'shot_{tag}_{r.replace("/","_")}.png')
         if tag=='m':
             pg.evaluate("location.hash='#/top/cat/robot'"); pg.wait_for_timeout(200); pg.click('#ham'); pg.wait_for_timeout(400); pg.screenshot(path='shot_m_menu.png')
         if tag=='d':

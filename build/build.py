@@ -84,7 +84,13 @@ now=datetime.datetime.now(zoneinfo.ZoneInfo('Europe/Budapest')); stamp=meta.get(
 d0,d1=datetime.date.fromisoformat(meta['from']),datetime.date.fromisoformat(meta['to'])
 assert all(meta['from']<=i['date']<=meta['to'] for i in items)
 DATA=dict(version=meta['version'],stamp=stamp,**{'from':meta['from'],'to':meta['to']},days=(d1-d0).days,first=prev is None,items=items,changes=meta['changes'],
- cats={k:dict(hu=v[0],en=v[1],c=v[2],dhu=v[3],den=v[4]) for k,v in CATS.items()},models={k:dict(n=v[0],o=v[1],u=v[2],s=v[3]) for k,v in MODELS.items()},recipes=RECIPES,tools=TOOLS,sze=json.loads(R('sze.enc.json')))
+ cats={k:dict(hu=v[0],en=v[1],c=v[2],dhu=v[3],den=v[4]) for k,v in CATS.items()},models={k:dict(n=v[0],o=v[1],u=v[2],s=v[3]) for k,v in MODELS.items()},recipes=RECIPES,tools=TOOLS,sze=json.loads(R('sze.enc.json')),x=json.loads(R('extra.json')))
+DATA['x'].pop('_megj',None)
+assert set(DATA['x']['rx'])==set(RECIPES),'extra.json rx kulcsok'
+assert all(k in TOOLS for g in DATA['x']['tg'].values() for k in g['t']),'extra.json tg'
+_ung=[k for k in TOOLS if not any(k in g['t'] for g in DATA['x']['tg'].values())]
+assert not _ung,'extra.json: csoport nélküli eszköz: '+' '.join(_ung)
+DATA['x']['narr']=os.path.exists(os.path.join(B,'narr_ok'))
 if os.environ.get('AWI_PW'):
     import sze_tool; _s=sze_tool.load(); _miss=[i['id'] for i in items if i['id'] not in _s]
     assert not _miss,'SZE-műhely: hiányzó tételek: '+' '.join(_miss)
@@ -96,15 +102,17 @@ def sze(n):
 feco_d=re.sub(r'<rect width="[\d.]+" height="[\d.]+" fill="#242943"/>','',R('logo/svg/feco-fekvo-inverz.svg'),count=1)
 uri=lambda s:'data:image/svg+xml;base64,'+base64.b64encode(s.encode()).decode()
 logo=R('logo.svg').strip()
-ASSET=dict(logo=logo,sze_d=sze('sze-fekvo-inverz-vektor.svg'),sze_l=sze('sze-fekvo-szines-vektor.svg'),feco_d=uri(feco_d),feco_l=uri(R('logo/svg/feco-fekvo-szines.svg')))
+import segno,io
+_q=io.BytesIO();segno.make('https://fecoaiall.github.io/ai-wow-ia/',error='m').save(_q,kind='svg',xmldecl=False,svgns=True,border=1,dark='#242943',omitsize=True)
+ASSET=dict(qr=_q.getvalue().decode(),logo=logo,sze_d=sze('sze-fekvo-inverz-vektor.svg'),sze_l=sze('sze-fekvo-szines-vektor.svg'),feco_d=uri(feco_d),feco_l=uri(R('logo/svg/feco-fekvo-szines.svg')))
 fonts=''
 for fam,w,stl in [('saira',800,'italic'),('saira',600,'normal'),('saira',700,'normal'),('montserrat',400,'normal'),('montserrat',600,'normal'),('montserrat',700,'normal')]:
     for sub,rng in [('latin-ext','U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF'),('latin','U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD')]:
         p=os.path.join(B,'fonts',f'{fam}-{sub}-{w}-{stl}.woff2')
         fonts+=f'@font-face{{font-family:"{fam.capitalize()}";font-style:{stl};font-weight:{w};font-display:swap;src:url(data:font/woff2;base64,{b64(p)}) format("woff2");unicode-range:{rng}}}\n'
 html=R('index.tpl.html')
-for k,v in [('/*FONTS*/',fonts),('/*CSS*/',R('app.css')),('/*LOGO*/',logo),('/*SZE_D*/',ASSET['sze_d']),('/*SZE_L*/',ASSET['sze_l']),('/*FECO_D*/',ASSET['feco_d']),('/*FECO_L*/',ASSET['feco_l']),
-            ('/*DATA*/',json.dumps(DATA,ensure_ascii=False).replace('</','<\\/')),('/*ASSET*/',json.dumps(ASSET,ensure_ascii=False).replace('</','<\\/')),('/*JS*/',R('app1.js')+'\n'+R('app2.js'))]:
+for k,v in [('/*FONTS*/',fonts),('/*CSS*/',R('app.css')+R('app3.css')),('/*LOGO*/',logo),('/*SZE_D*/',ASSET['sze_d']),('/*SZE_L*/',ASSET['sze_l']),('/*FECO_D*/',ASSET['feco_d']),('/*FECO_L*/',ASSET['feco_l']),
+            ('/*DATA*/',json.dumps(DATA,ensure_ascii=False).replace('</','<\\/')),('/*ASSET*/',json.dumps(ASSET,ensure_ascii=False).replace('</','<\\/')),('/*JS*/',R('app1.js')+'\n'+R('app3.js')+'\n'+R('app2.js'))]:
     assert k in html,k; html=html.replace(k,v)
 os.makedirs(os.path.join(B,'dist','media'),exist_ok=True)
 open(os.path.join(B,'dist','index.html'),'w',encoding='utf8').write(html)

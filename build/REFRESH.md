@@ -53,3 +53,13 @@ Cél: a portál mindig az elmúlt kb. 15 nap 100 legnagyobb wow hatású AI-proj
 Szabályok: Szauter Ferenc civil, a JKK-ban központvezető (soha nem „igazgató”). Sehol ne legyen „powered by” felirat.
 A statisztika-oldal jelszó-ellenőrző kódját és a számlálók névterét ne változtasd meg; a jelszó sehol nem
 szerepelhet olvasható formában a repóban.
+
+
+## 3d. Élményréteg (v1.3) – `build/extra.json`
+
+- `story.hu` / `story.en`: a kezdőlapi „A két hét története” három mondata. **Minden kiadásnál írd újra** az új lista első helyezettjei és fő témái alapján; csak a listán szereplő, igazolt tényeket állíthat.
+- `rx`: útmutató-típusonként nehézség (`d` 1–3), idő percben (`min`), költség (`cost` 0–2), `code`, `now`, szerepsúlyok (`ro`), „Tavaly ehhez még kellett” (`was`), „Mi a csapda?” (`catch`), keresőszavak (`kw`). Ezek szerkesztői becslések; csak akkor módosítsd, ha új útmutató-típus kerül a `recipes.txt`-be (akkor kötelező felvenni, különben a build megáll).
+- `tg`: eszközcsoportok. **Minden új eszközt (`tools.txt`) fel kell venni egy csoportba**, különben a build megáll. A `free` listába csak biztosan ingyenes vagy nyílt eszköz kerüljön; konkrét árat sehol ne írj.
+- `roles`, `paths`: szerepek és tanulási utak; rendszerint nem kell hozzányúlni.
+- A nyitófilm narrált változata (`media/*.mp4`) kézzel készült; a heti frissítés ne renderelje újra. A `build/narr_ok` fájl jelzi, hogy a film narrált (ettől jelenik meg a „kapcsold be a hangot” felirat).
+- Ellenőrzés: `python3 build/test.py` és `python3 build/test2.py` (interakciók); egyikben se legyen OVERFLOW, és az ERRORS lista legyen üres.

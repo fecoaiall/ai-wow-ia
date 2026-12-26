@@ -1,9 +1,31 @@
 {
- "version": "1.2",
+ "version": "1.3",
  "from": "2026-12-11",
  "to": "2026-12-26",
  "stamp": "",
  "changes": [
+  {
+   "v": "1.3",
+   "stamp": "2026-12-26",
+   "hu": [
+    "Új: Wow-pillanat. Minden projekt a portálon belül játszható le, a fejezetjelölt videók a lényegnél indulnak; a Wow-folyam teljes képernyős, lapozható nézetben mutatja a százat.",
+    "Új: minden projekten nehézség-, idő- és költségjelvény (szerkesztői becslés), gyorsszűrőkkel: 30 perc alatt, ingyen is megy, kód nélkül, próbáld ki most.",
+    "Új a részletoldalon: „Tavaly ehhez még kellett…”, „Mi a csapda?”, a pontszám indoklása szempontonként, megosztókártya és összehasonlítás.",
+    "Új, személyre szabó oldalak: szerepek (oktató, kutató, hallgató, vezető, fejlesztő, kreatív alkotó) saját top 10-zel, „Mit szeretnél csinálni?” kereső, Saját eszköztáram, öt tanulási út haladáskövetéssel.",
+    "Új: Promptműhely kitölthető mezőkkel és közvetlen megnyitással, eszközoldalak alternatívákkal, Modellaréna, Összehasonlító.",
+    "Új: Előadás mód QR-kóddal, a Wow-galaxisban vezetett túra és csillagképek a közös eszközök szerint; a kezdőlapon a két hét története.",
+    "Javítva: a kezdőlap bevezetőjében az 1.1-es kiadás óta tévesen az útmutatók leírása szerepelt."
+   ],
+   "en": [
+    "New: Wow moment. Every project plays inside the portal, and videos with chapter marks start at the point; the Wow feed shows the hundred in a full-screen, swipeable view.",
+    "New: difficulty, time and cost badges on every project (editorial estimates), with quick filters: under 30 minutes, works for free, no code, try it now.",
+    "New on the detail page: “Last year this still took…”, “What's the catch?”, a per-criterion explanation of the score, a share card and comparison.",
+    "New personalised pages: roles (teacher, researcher, student, leader, developer, creative) with their own top 10, the “What do you want to make?” search, My toolkit, and five learning paths with progress tracking.",
+    "New: Prompt workshop with fillable fields and direct opening, tool pages with alternatives, Model arena, Compare.",
+    "New: Presentation mode with a QR code, a guided tour and tool constellations in the Wow galaxy; the story of the two weeks on the home page.",
+    "Fixed: since edition 1.1 the home page lead had wrongly shown the description of the guides."
+   ]
+  },
   {
    "v": "1.2",
    "stamp": "2026-12-26",

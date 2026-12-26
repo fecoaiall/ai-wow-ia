@@ -11,7 +11,7 @@ const STARS=IT.map((it,i)=>{const ci=CK.indexOf(it.cat),a=(ci+.12+.76*rnd(i,1))/
 let GAL=null;
 V.galaxy=()=>`<section><div class="lbl">3D · 4D</div><h1>${t('g_t')}</h1><p class="lead">${t('g_p')}</p>
 <div class="gal" id="gal"><canvas></canvas><div class="hud">${t('g_hud')}</div><div class="day"><span id="gday"></span><small>${t('g_day')} · <span id="gcnt"></span></small></div><div class="tip" id="gtip"></div></div>
-<div class="gctl"><button class="btn pri" id="gplay">▶ ${t('g_play')}</button><input type="range" id="gt" min="${D0}" max="${D1+1}" step="0.02" value="${D1+1}" aria-label="${t('at_t')}"><button class="btn sm" id="glab" aria-pressed="true">${t('g_lab')}</button><button class="btn sm" id="greset">${t('g_reset')}</button></div>
+<div class="gctl"><button class="btn pri" id="gplay">▶ ${t('g_play')}</button><input type="range" id="gt" min="${D0}" max="${D1+1}" step="0.02" value="${D1+1}" aria-label="${t('at_t')}"><button class="btn sm" id="glab" aria-pressed="true">${t('g_lab')}</button><button class="btn sm" id="greset">${t('g_reset')}</button><button class="btn am" id="gtour">➤ ${t('x_tour')}</button><select id="gcon" aria-label="${t('x_con')}"><option value="">${t('x_con')}</option>${Object.keys(TOOL).map(k=>[k,IT.filter(i=>i.tools.includes(k)).length]).filter(x=>x[1]>2).sort((x,y)=>y[1]-x[1]).map(([k,n])=>`<option value="${k}">${esc(TOOL[k].n)} (${n})</option>`).join('')}</select></div><div class="card gcap" id="gcap" hidden></div>
 <div class="leg">${CK.map(c=>`<a href="#/top/cat/${c}" style="color:inherit"><i style="background:${CAT[c].c}"></i>${esc(catName(c))}</a>`).join('')}</div>
 <div class="leg">${TIERS.map((x,i)=>`<span><span class="tier t${x}">${x}</span> ${L==='hu'?(i+1)+'. pálya':'orbit '+(i+1)}</span>`).join('')}<span>↕ ${T[L].cr[4]}</span><span>● ${t('s_score')}</span></div>${pn('galaxy')}</section>`;
 function galaxyInit(){const box=$('#gal');if(!box)return;const cv=$('canvas',box),cx=cv.getContext('2d'),tip=$('#gtip');
@@ -39,7 +39,7 @@ function galaxyInit(){const box=$('#gal');if(!box)return;const cv=$('canvas',box
    cx.globalAlpha=al;cx.fillStyle=on?s.c:'#667';cx.beginPath();cx.arc(p[0],p[1],r,0,7);cx.fill();
    if(on&&s.it.tier==='S'){cx.strokeStyle='#F2A230';cx.lineWidth=1.6;cx.beginPath();cx.arc(p[0],p[1],r+3.5,0,7);cx.stroke();if(G.lab&&W>520){cx.fillStyle='#fff';cx.font='600 10.5px Montserrat,sans-serif';cx.fillText('#'+s.it.rank,p[0]+r+6,p[1]+3)}}
    if(G.hover===s){cx.globalAlpha=1;cx.strokeStyle='#fff';cx.lineWidth=2;cx.beginPath();cx.arc(p[0],p[1],r+5,0,7);cx.stroke()}cx.globalAlpha=1;s._p=p;s._r=r});
-  G.pts=pts;$('#gday').textContent=Math.min(D1,Math.floor(G.t))>31?(Math.min(D1,Math.floor(G.t))-31):Math.min(D1,Math.floor(G.t));$('#gcnt').textContent=lit+' / '+IT.length}
+  if(G.con)xCon(cx,G);G.pts=pts;$('#gday').textContent=Math.min(D1,Math.floor(G.t))>31?(Math.min(D1,Math.floor(G.t))-31):Math.min(D1,Math.floor(G.t));$('#gcnt').textContent=lit+' / '+IT.length}
  requestAnimationFrame(frame);
  const pick=e=>{const r=cv.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;let best=null,bd=1e9;for(const {s} of G.pts){if(s.d>G.t||!s._p)continue;const d=Math.hypot(s._p[0]-x,s._p[1]-y)-s._r;if(d<10&&d<bd){bd=d;best=s}}return [best,x,y]};
  cv.addEventListener('pointerdown',e=>{G.drag={x:e.clientX,y:e.clientY,m:0};cv.setPointerCapture(e.pointerId);cv.style.cursor='grabbing'});
@@ -127,7 +127,7 @@ V.sze=()=>{if(!unlocked())return lockView(t('z_t'),t('z_lock'),'sze');const ar=s
   <p class="note">${t('z_from')}: <a href="#/p/${i.id}">#${i.rank} ${esc(i.title)}</a> · ${esc(i.ch)} · ${t('byrec')}: ${esc(REC[z.r].T[L])}</p><p><b>${t('z_why')}</b> ${esc(z.w[L])}</p>${promptBox(z.r,z.x,'z'+i.rank)}
   <details style="margin-top:8px"><summary style="cursor:pointer;color:var(--ac);font-weight:600;font-size:13px">${t('d_need')} · ${t('d_steps')}</summary><div class="grid g2"><div><h3>${t('d_need')}</h3>${ul(REC[z.r].N[L])}</div><div><h3>${t('d_steps')}</h3>${ul(REC[z.r].P[L],1)}</div></div></details></div>`}).join('')}</div>
  ${pages>1?`<div class="pager">${Array.from({length:pages},(_,k)=>`<button class="tb" data-pg="${k+1}" aria-pressed="${st.page===k+1}">${k*per+1}–${Math.min(a.length,(k+1)*per)}</button>`).join('')}</div>`:''}${pn('sze')}</section>`};
-const SK=['open','uniq','lang_hu','lang_en','dev_m','dev_d','yt','intro','det','gal','fav','surp','csv','mob','thl','copy'],SEC=['home','top','galaxy','how','an','score','name','fav','changes','dl','sze'];
+const SK=['open','uniq','lang_hu','lang_en','dev_m','dev_d','yt','intro','det','gal','fav','surp','csv','mob','thl','copy'],SEC=['home','flow','top','galaxy','show','role','ask','kit','paths','path','how','lab','tools','tool','an','arena','cmp','score','name','fav','changes','dl','sze'];
 V.stats=()=>!unlocked()?lockView(t('st_t'),t('st_lock'),'stats'):
  `<section><div class="lbl">${t('m.g3')}</div><h1>${t('st_t')}</h1><div class="tools" style="margin-top:12px"><span class="note" id="stx">${t('st_load')}</span><button class="btn sm" id="stref">↻ ${t('st_ref')}</button><button class="btn sm" id="stcsv">${t('exp')}</button><button class="btn sm" id="stout">${t('st_out')}</button></div>
  <label class="note" style="display:block;margin-bottom:12px"><input type="checkbox" id="stown" ${LS.get('own',false)?'checked':''}> ${t('st_own')}</label>
@@ -149,12 +149,12 @@ async function statsItems(){const el=$('#sti');el.textContent=t('st_load');const
  r.sort((a,b)=>b.v-a.v);STD.items=r;el.innerHTML=r.some(x=>x.v)?bars(r.filter(x=>x.v).slice(0,15).map(x=>({l:'#'+x.it.rank+' '+x.it.title.slice(0,46),v:x.v,href:'#/p/'+x.it.id}))):`<span class="note">0</span>`}
 /* ---------- útválasztás, megjelenítés ---------- */
 function toast(m){const e=$('#toast');e.textContent=m;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),1800)}
-function crumb(){const parts=[`<a href="#/home">AI wow IA</a>`];if(route.startsWith('p/')){const it=BY[route.slice(2)];parts.push(`<a href="#/top/all">Top 100</a>`,`<a href="#/top/cat/${it.cat}">${esc(catName(it.cat))}</a>`,`<b>#${it.rank}</b>`)}else{const lf=leaves.find(x=>x.r===route);if(lf){lf.path.forEach(k=>parts.push(esc(t('m.'+k))));parts.push(`<b>${esc(label(lf))}</b>`)}}$('#crumb').innerHTML=parts.join(' › ')}
-function render(){let r=(location.hash||'#/home').replace(/^#\/?/,'')||'home';if(!r.startsWith('p/')&&!V[r])r='home';const ch=r!==route;route=r;if(GAL)GAL.alive=false;
- if(!r.startsWith('p/'))SS.set('from',r);if(ch||!render.done){openKeys=new Set(activePath());st.page=1;st.area='';if(!st.keep){st.model='';st.tool='';st.rec=''}st.keep=false;if(r!=='top/all'&&st.q){st.q='';$('#q').value=''}}render.done=true;
+function crumb(){const parts=[`<a href="#/home">AI wow IA</a>`];if(route.startsWith('p/')){const it=BY[route.slice(2)];parts.push(`<a href="#/top/all">Top 100</a>`,`<a href="#/top/cat/${it.cat}">${esc(catName(it.cat))}</a>`,`<b>#${it.rank}</b>`)}else{const lf=leaves.find(x=>x.r===route);if(lf){lf.path.forEach(k=>parts.push(esc(t('m.'+k))));parts.push(`<b>${esc(label(lf))}</b>`)}else parts.push(`<b>${esc(xTitle(route))}</b>`)}$('#crumb').innerHTML=parts.join(' › ')}
+function render(){let r=(location.hash||'#/home').replace(/^#\/?/,'')||'home';if(!r.startsWith('p/')&&!V[r])r='home';const lf0=leaves.find(x=>x.r===r);const ch=r!==route;route=r;if(GAL)GAL.alive=false;
+ if(!r.startsWith('p/'))SS.set('from',r);if(ch||!render.done){openKeys=new Set(activePath());st.page=1;st.area='';if(!st.keep){st.model='';st.tool='';st.rec='';st.quick=''}st.keep=false;if(r!=='top/all'&&st.q){st.q='';$('#q').value=''}}render.done=true;
  document.documentElement.lang=L;$('#view').innerHTML=r.startsWith('p/')?V.p(r.slice(2)):V[r]();drawNav();crumb();
  if(location.hostname.slice(-10)!=='.github.io')$$('a[href^="media/"]').forEach(a=>{a.href='https://fecoaiall.github.io/ai-wow-ia/'+a.getAttribute('href');a.target='_blank'});
- document.title=(r.startsWith('p/')?BY[r.slice(2)].title:label(leaves.find(x=>x.r===r)))+' – AI wow IA';
+ document.title=(r.startsWith('p/')?BY[r.slice(2)].title:(lf0?label(lf0):xTitle(r)))+' – AI wow IA';xAfter(r,ch);
  if(ch)window.scrollTo(0,0);if(r==='home'){heroBg();introInit()}if(r==='galaxy')galaxyInit();if(r==='stats'&&unlocked())statsLoad();
  if(ch){hitOnce('sec_'+(r.startsWith('p/')?'top':r.split('/')[0]));if(r.startsWith('p/')){hit('det');hitOnce('v_'+r.slice(2))}}}
 function chrome(){$('#q').placeholder=t('search');$('#tag').textContent=t('tag');$('#foot').textContent=t('foot')+' · v'+DATA.version+' · '+DATA.stamp;
@@ -169,7 +169,7 @@ document.addEventListener('click',e=>{const q=s=>e.target.closest(s);let b;
  if(q('#bpr')){print();return}
  if(b=q('[data-fav]')){const id=b.dataset.fav;fav.has(id)?fav.delete(id):fav.add(id);LS.set('fav',[...fav]);toast(fav.has(id)?t('favadd'):t('favdel'));if(fav.has(id))hit('fav');render();return}
  if(b=q('[data-yt]')){hit('yt');hitOnce('v_'+b.dataset.yt);return}
- if(b=q('[data-embed]')){const id=b.dataset.embed;$('#player').innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0" title="YouTube" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;hit('yt');return}
+ if(b=q('[data-embed]')){const id=b.dataset.embed;$('#player').innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&start=${b.dataset.start||0}" title="YouTube" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;hit('yt');return}
  if(b=q('[data-model]')){st.model=b.dataset.model;st.q='';$('#q').value='';st.page=1;if(route==='top/all'){e.preventDefault();render();window.scrollTo(0,0)}else st.keep=true;return}
  if(b=q('[data-tool]')||q('[data-rec]')){st.tool=b.dataset.tool||'';st.rec=b.dataset.rec||'';st.model='';st.q='';$('#q').value='';st.page=1;if(route==='top/all'){e.preventDefault();render();window.scrollTo(0,0)}else st.keep=true;return}
  if(q('#suball')){const d=$$('.sub details'),o=!d.every(x=>x.open);d.forEach(x=>x.open=o);return}
