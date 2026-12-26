@@ -179,7 +179,7 @@ document.addEventListener('click',e=>{const q=s=>e.target.closest(s);let b;
  if(b=q('[data-pg]')){st.page=+b.dataset.pg;render();window.scrollTo(0,0);return}
  if(q('#fq')){st.q='';$('#q').value='';render();return}
  if(q('#surp')){hit('surp');location.hash='#/p/'+IT[Math.floor(Math.random()*IT.length)].id;return}
- if(q('#share')){const u=location.href;(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>toast(t('copied'))).catch(()=>prompt('URL',u));return}
+ if(q('#share')){const u=route.startsWith('p/')?DATA.base+'p/'+route.slice(2)+'/':location.href;(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>toast(t('copied'))).catch(()=>prompt('URL',u));return}
  if(q('#fcsv')||q('#allcsv')){csv(IT);return}if(q('#favcsv')){csv(IT.filter(i=>fav.has(i.id)));return}
  if(q('#favclr')){fav.clear();LS.set('fav',[]);render();return}
  if(q('#stref')){statsLoad();return}if(q('#stib')){statsItems();return}

@@ -1,9 +1,23 @@
 {
- "version": "1.4",
+ "version": "1.5",
  "from": "2026-12-11",
  "to": "2026-12-26",
  "stamp": "",
  "changes": [
+  {
+   "v": "1.5",
+   "stamp": "2026-12-26",
+   "hu": [
+    "Új: minden projektnek saját, megosztható címe van, saját előnézeti képpel; a közösségi oldalak és a keresők így külön oldalként látják. A „Link másolása” ezt a címet adja.",
+    "Új: jelvény a készítőknek beágyazókóddal, beágyazható „heti top 5” doboz, és a korábbi kiadások archívuma a Letöltések oldalon.",
+    "Új: a portál telepíthető a telefon kezdőképernyőjére; oldaltérkép a keresőknek; jelzés, ha a legutóbbi látogatás óta új kiadás jelent meg."
+   ],
+   "en": [
+    "New: every project has its own shareable address with its own preview image, so social sites and search engines see it as a separate page. “Copy link” now gives this address.",
+    "New: a badge for creators with embed code, an embeddable “weekly top 5” box, and an archive of past editions on the Downloads page.",
+    "New: the portal can be installed to the phone home screen; a sitemap for search engines; a notice when a new edition has appeared since your last visit."
+   ]
+  },
   {
    "v": "1.4",
    "stamp": "2026-12-26",

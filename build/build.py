@@ -94,6 +94,7 @@ _deep=json.loads(R('deep.json')) if os.path.exists(os.path.join(B,'deep.json')) 
 for _i in items:
     if _i['id'] in _deep: _i['deep']=_deep[_i['id']]
 print('videóból vett adatok:',sum(1 for _i in items if 'deep' in _i),'tétel')
+DATA['base']=open(os.path.join(B,'BASE_URL')).read().strip() if os.path.exists(os.path.join(B,'BASE_URL')) else 'https://fecoaiall.github.io/ai-wow-ia/'
 DATA['x']['narr']=os.path.exists(os.path.join(B,'narr_ok'))
 if os.environ.get('AWI_PW'):
     import sze_tool; _s=sze_tool.load(); _miss=[i['id'] for i in items if i['id'] not in _s]
@@ -124,3 +125,37 @@ name='AI_wow_IA_'+stamp.replace(' ','_').replace(':','')+'.html'; shutil.copy(os
 open(os.path.join(B,'dist','media','ai-wow-ia-logo.svg'),'w').write(logo.replace('currentColor','#242943'))
 json.dump(DATA,open(os.path.join(B,'dist','data.json'),'w',encoding='utf8'),ensure_ascii=False)
 print(name,len(html)//1024,'KB',{t:sum(i['tier']==t for i in items) for t in 'SABC'})
+
+# ---------- v1.5: megosztható projektoldalak, oldaltérkép, jelvények, beágyazható top 5, archívum, telepíthetőség ----------
+BASE=open(os.path.join(B,'BASE_URL')).read().strip() if os.path.exists(os.path.join(B,'BASE_URL')) else 'https://fecoaiall.github.io/ai-wow-ia/'
+import html as _h
+E=lambda s:_h.escape(str(s),quote=True)
+D=os.path.join(B,'dist')
+def W(rel,txt):
+    p=os.path.join(D,rel); os.makedirs(os.path.dirname(p),exist_ok=True); open(p,'w',encoding='utf8').write(txt)
+TIERN={'S':'Állkapocs-leejtő','A':'Kiemelkedő','B':'Erős','C':'Érdekes'}
+for it in items:
+    u=BASE+'p/'+it['id']+'/'; img='https://i.ytimg.com/vi/'+it['id']+'/hqdefault.jpg'; t='#%d %s – AI wow IA'%(it['rank'],it['title']); d='%d pont · %s. %s'%(it['total'],TIERN[it['tier']],it['hu'])
+    W('p/'+it['id']+'/index.html',f"""<!DOCTYPE html><html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(t)}</title>
+<meta name="description" content="{E(d)}"><link rel="canonical" href="{u}"><meta property="og:type" content="article"><meta property="og:site_name" content="AI wow IA"><meta property="og:title" content="{E(t)}"><meta property="og:description" content="{E(d)}"><meta property="og:image" content="{img}"><meta property="og:url" content="{u}"><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{json.dumps({"@context":"https://schema.org","@type":"Article","headline":it['title'],"description":it['hu'],"image":img,"datePublished":it['date'],"url":u,"publisher":{"@type":"Organization","name":"AI wow IA"}},ensure_ascii=False)}</script>
+<style>body{{font:16px/1.6 system-ui,sans-serif;background:#161A2C;color:#EEF2F7;max-width:720px;margin:0 auto;padding:24px}}a{{color:#6CC3DD}}img{{max-width:100%;border-radius:12px}}.b{{display:inline-block;background:#F2A230;color:#2a1c05;padding:10px 18px;border-radius:10px;font-weight:700;text-decoration:none}}</style></head>
+<body><p><a href="{BASE}">AI wow IA</a> · #{it['rank']} / {len(items)} · {it['total']} pont · {E(TIERN[it['tier']])}</p><h1>{E(it['title'])}</h1><img src="{img}" alt=""><p>{E(it['hu'])}</p><p lang="en">{E(it['en'])}</p><p>{E(it['ch'])} · {it['date']}</p>
+<p><a class="b" href="{BASE}#/p/{it['id']}">Megnyitás a portálon: útmutató, mintaprompt, eszközök →</a></p><script>location.replace({json.dumps(BASE+'#/p/'+it['id'])})</script></body></html>""")
+    col={'S':'#F2A230','A':'#50ADC9','B':'#7C8CF8','C':'#9AA6C4'}[it['tier']]
+    W('badge/'+it['id']+'.svg',f"""<svg xmlns="http://www.w3.org/2000/svg" width="260" height="64" viewBox="0 0 260 64" role="img" aria-label="AI wow IA Top 100 #{it['rank']}"><rect width="260" height="64" rx="12" fill="#242943"/><rect x="1" y="1" width="258" height="62" rx="11" fill="none" stroke="{col}" stroke-width="2"/><circle cx="34" cy="32" r="21" fill="none" stroke="{col}" stroke-width="4"/><text x="34" y="38" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="17" fill="#fff">{it['total']}</text><text x="66" y="27" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="17" fill="#fff">AI wow IA · #{it['rank']}</text><text x="66" y="46" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#AEB6C8">Top 100 · {meta['from'][5:].replace('-','.')}–{meta['to'][5:].replace('-','.')} · {it['tier']}</text></svg>""")
+arc=meta['to']
+W('archive/'+arc+'/index.html',html.replace('<head>','<head><base href="../../">',1))
+arcs=sorted(set([d for d in os.listdir(os.path.join(B,'..','archive')) if re.match(r'\d{4}-\d\d-\d\d$',d)] if os.path.isdir(os.path.join(B,'..','archive')) else [])|{arc},reverse=True)
+W('archive/index.json',json.dumps(arcs))
+top=items[:5]
+W('embed.html',f"""<!DOCTYPE html><html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI wow IA – a hét öt csúcsa</title><base target="_blank">
+<style>body{{margin:0;font:14px/1.4 system-ui,sans-serif;background:#1E2338;color:#EEF2F7}}a{{color:inherit;text-decoration:none}}.h{{padding:10px 12px;font-weight:800;color:#F2A230;border-bottom:1px solid #323952}}.r{{display:flex;gap:10px;align-items:center;padding:8px 12px;border-bottom:1px solid #323952}}.r img{{width:88px;aspect-ratio:16/9;object-fit:cover;border-radius:6px}}.n{{font-weight:800;color:#F2A230;width:26px}}.s{{color:#AEB6C8;font-size:12px}}.f{{padding:8px 12px;font-size:12px;color:#6CC3DD}}</style></head><body>
+<a class="h" href="{BASE}" style="display:block">AI wow IA · a hét öt csúcsa</a>{''.join(f'<a class="r" href="{BASE}p/{i["id"]}/"><span class="n">#{i["rank"]}</span><img loading="lazy" src="https://i.ytimg.com/vi/{i["id"]}/mqdefault.jpg" alt=""><span><b>{E(i["title"])}</b><br><span class="s">{E(i["ch"])} · {i["total"]} pont</span></span></a>' for i in top)}<a class="f" href="{BASE}" style="display:block">Mind a 100 projekt, útmutatóval →</a></body></html>""")
+urls=[BASE]+[BASE+'p/'+i['id']+'/' for i in items]+[BASE+'archive/'+x+'/' for x in arcs]
+W('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{u}</loc><lastmod>{stamp[:10]}</lastmod></url>\n' for u in urls)+'</urlset>\n')
+W('robots.txt','User-agent: *\nAllow: /\nSitemap: '+BASE+'sitemap.xml\n')
+ico="<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='112' fill='#242943'/><path d='M256 96a160 160 0 0 0 0 320z' fill='#F2A230'/><path d='M256 96a160 160 0 0 1 0 320' fill='none' stroke='#50ADC9' stroke-width='40' stroke-dasharray='40 32'/><circle cx='256' cy='256' r='48' fill='#242943'/></svg>"
+W('icon.svg',ico)
+W('manifest.webmanifest',json.dumps({"name":"AI wow IA","short_name":"AI wow IA","description":"A 15 nap 100 legnagyobb wow hatású AI-projektje","start_url":"./","scope":"./","display":"standalone","background_color":"#161A2C","theme_color":"#242943","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]},ensure_ascii=False))
+print('megosztható oldalak:',len(items),'· archívum:',arcs)

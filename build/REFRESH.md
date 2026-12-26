@@ -71,3 +71,8 @@ szerepelhet olvasható formában a repóban.
 - `WL`, `C`, `F`: címke, a videóban elhangzott buktató, illetve idő- és költségadat. **Csak az átiratban ténylegesen szereplő állítás** kerülhet be, a készítő közléseként megfogalmazva.
 - Gyűjtés (csak ha a Claude in Chrome elérhető): a YouTube-on egyesével, lassan nyisd meg a videókat, a leírás alatti „Átirat megjelenítése” gombbal olvasd be a feliratot, a csúcsot a `/youtubei/v1/next` válasz `MARKER_TYPE_HEATMAP` listájából vedd. Párhuzamos kérés tilos. Ha a Chrome nem érhető el, az új videók bejegyzés nélkül maradnak (ilyenkor a fejezetjelölés és az általános buktató látszik); a kieső videók sorait töröld.
 - Futtatás: `python3 build/deep_src.py` (a build előtt).
+
+## 3f. Megosztható oldalak és archívum (v1.5)
+
+- A build minden kiadásnál újraírja a `p/<videóazonosító>/` megosztható oldalakat, a `badge/` jelvényeket, az `embed.html` dobozt, a `sitemap.xml`-t és az `archive/<kiadás napja>/` másolatot; a `publish.sh` ezeket a repó gyökerébe másolja. A kiesett videók `p/` és `badge/` mappáit ne töröld (a régi megosztott linkek működjenek tovább).
+- Ha a portál saját domainre költözik, a teljes címet (perjellel a végén) a `build/BASE_URL` fájlba kell írni; minden megosztható cím ebből készül.
