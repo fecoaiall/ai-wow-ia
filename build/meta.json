@@ -1,9 +1,23 @@
 {
- "version": "1.3",
+ "version": "1.4",
  "from": "2026-12-11",
  "to": "2026-12-26",
  "stamp": "",
  "changes": [
+  {
+   "v": "1.4",
+   "stamp": "2026-12-26",
+   "hu": [
+    "Új: a Wow-pillanat 63 videónál a YouTube „legtöbbször visszanézett” adatából jön: a lejátszás ott indul, ahol a nézők a legtöbbször visszatekertek; 41-nél felirat is jelzi, mi látható ott.",
+    "Új: 99 videó automatikus feliratát dolgoztuk fel. A kulcsrészletek alapján 17 videónál a részletoldal a videóban elhangzott buktatót, 24-nél a készítő által közölt idő- vagy költségadatot is mutatja.",
+    "A videóból vett megállapítások a feliratok kiemelt részleteire épülnek, nem a teljes videó megnézésére; ahol nincs ilyen, az útmutató-típus általános buktatója látszik."
+   ],
+   "en": [
+    "New: for 63 videos the Wow moment now comes from YouTube's “most replayed” data: playback starts where viewers rewound the most; for 41 a label says what is shown there.",
+    "New: we processed the automatic captions of 99 videos. Based on key passages, 17 detail pages now show a catch stated in the video and 24 show time or cost figures given by the creator.",
+    "Findings from the video rest on highlighted caption passages, not on watching the full video; where there are none, the general catch of the guide type is shown."
+   ]
+  },
   {
    "v": "1.3",
    "stamp": "2026-12-26",

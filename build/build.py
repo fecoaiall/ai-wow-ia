@@ -90,6 +90,10 @@ assert set(DATA['x']['rx'])==set(RECIPES),'extra.json rx kulcsok'
 assert all(k in TOOLS for g in DATA['x']['tg'].values() for k in g['t']),'extra.json tg'
 _ung=[k for k in TOOLS if not any(k in g['t'] for g in DATA['x']['tg'].values())]
 assert not _ung,'extra.json: csoport nélküli eszköz: '+' '.join(_ung)
+_deep=json.loads(R('deep.json')) if os.path.exists(os.path.join(B,'deep.json')) else {}
+for _i in items:
+    if _i['id'] in _deep: _i['deep']=_deep[_i['id']]
+print('videóból vett adatok:',sum(1 for _i in items if 'deep' in _i),'tétel')
 DATA['x']['narr']=os.path.exists(os.path.join(B,'narr_ok'))
 if os.environ.get('AWI_PW'):
     import sze_tool; _s=sze_tool.load(); _miss=[i['id'] for i in items if i['id'] not in _s]

@@ -63,3 +63,11 @@ szerepelhet olvasható formában a repóban.
 - `roles`, `paths`: szerepek és tanulási utak; rendszerint nem kell hozzányúlni.
 - A nyitófilm narrált változata (`media/*.mp4`) kézzel készült; a heti frissítés ne renderelje újra. A `build/narr_ok` fájl jelzi, hogy a film narrált (ettől jelenik meg a „kapcsold be a hangot” felirat).
 - Ellenőrzés: `python3 build/test.py` és `python3 build/test2.py` (interakciók); egyikben se legyen OVERFLOW, és az ERRORS lista legyen üres.
+
+
+## 3e. Videóból vett adatok (v1.4) – `build/deep_src.py` → `build/deep.json`
+
+- `W`: a YouTube „legtöbbször visszanézett” csúcsának másodperce (a csúcs kezdete mínusz 3 mp). Csak akkor vedd fel, ha a csúcs a videó 4%-a után és 92%-a előtt van, az intenzitása legalább 0,5, és nem szponzori vagy elköszönő rész.
+- `WL`, `C`, `F`: címke, a videóban elhangzott buktató, illetve idő- és költségadat. **Csak az átiratban ténylegesen szereplő állítás** kerülhet be, a készítő közléseként megfogalmazva.
+- Gyűjtés (csak ha a Claude in Chrome elérhető): a YouTube-on egyesével, lassan nyisd meg a videókat, a leírás alatti „Átirat megjelenítése” gombbal olvasd be a feliratot, a csúcsot a `/youtubei/v1/next` válasz `MARKER_TYPE_HEATMAP` listájából vedd. Párhuzamos kérés tilos. Ha a Chrome nem érhető el, az új videók bejegyzés nélkül maradnak (ilyenkor a fejezetjelölés és az általános buktató látszik); a kieső videók sorait töröld.
+- Futtatás: `python3 build/deep_src.py` (a build előtt).
