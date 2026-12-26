@@ -1,0 +1,25 @@
+import sys,json
+from playwright.sync_api import sync_playwright
+routes=['home','top/all','top/tier/S','top/cat/w3d','p/suIHOhNhgao','galaxy','an/overview','an/models','an/creators','an/timeline','score','name','fav','changes','dl','stats']
+with sync_playwright() as p:
+    b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox'])
+    errs=[]
+    for W,H,tag in [(1440,900,'d'),(412,915,'m'),(340,700,'s'),(1600,900,'w')]:
+        pg=b.new_page(viewport={'width':W,'height':H}); pg.add_init_script('window.__NOHIT=1')
+        pg.on('console',lambda m:errs.append(m.text) if m.type=='error' and 'ERR_' not in m.text and 'Failed to load resource' not in m.text else None); pg.on('pageerror',lambda e:errs.append('PAGEERR '+str(e)))
+        pg.goto('file://'+__import__('os').path.dirname(__import__('os').path.abspath(__file__))+'/dist/index.html'); pg.wait_for_timeout(600)
+        for r in routes:
+            pg.evaluate(f"location.hash='#/{r}'"); pg.wait_for_timeout(350)
+            m=pg.evaluate("[document.documentElement.scrollWidth,innerWidth,document.documentElement.scrollHeight,document.querySelector('#nav').scrollWidth,document.querySelector('#nav').clientWidth,document.querySelectorAll('#nav a,#nav button').length]")
+            flag='' if m[0]<=m[1] and m[3]<=m[4] else '  <<< OVERFLOW'
+            if tag in 'dm' or flag: print(tag,r,m,flag)
+            if tag in 'dm' and r in ('home','top/all','p/suIHOhNhgao','galaxy','an/overview','name','stats'): pg.screenshot(path=f'shot_{tag}_{r.replace("/","_")}.png')
+        if tag=='m':
+            pg.evaluate("location.hash='#/top/cat/robot'"); pg.wait_for_timeout(200); pg.click('#ham'); pg.wait_for_timeout(400); pg.screenshot(path='shot_m_menu.png')
+        if tag=='d':
+            pg.evaluate("location.hash='#/stats'"); pg.wait_for_timeout(200); pw=__import__('os').environ.get('AWI_PW')
+            if pw: pg.fill('#pw',pw); pg.click('#pwf button'); pg.wait_for_timeout(2500); print('unlocked',pg.evaluate("!!document.querySelector('#stk')"))
+            pg.evaluate("location.hash='#/home'"); pg.wait_for_timeout(300); pg.click('#bmob'); pg.wait_for_timeout(400); pg.screenshot(path='shot_d_mobf.png'); print('mobf sw',pg.evaluate("[document.documentElement.scrollWidth,innerWidth,document.querySelector('#app').offsetWidth]"))
+            import hashlib; print('sha',pg.evaluate("sha256('abc')")==hashlib.sha256(b'abc').hexdigest())
+        pg.close()
+    print('ERRORS',errs[:10])

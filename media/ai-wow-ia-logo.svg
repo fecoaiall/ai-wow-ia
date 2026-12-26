@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 150" role="img" aria-label="AI wow IA">
+<defs>
+<linearGradient id="lgAx" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2A230" stop-opacity="0"/><stop offset=".5" stop-color="#F2A230"/><stop offset="1" stop-color="#50ADC9" stop-opacity="0"/></linearGradient>
+<linearGradient id="lgWarm" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="260" y2="0"><stop offset="0" stop-color="#242943"/><stop offset=".6" stop-color="#242943"/><stop offset="1" stop-color="#F2A230"/></linearGradient>
+<clipPath id="cpL"><rect x="0" y="0" width="260" height="150"/></clipPath>
+<clipPath id="cpR"><rect x="260" y="0" width="260" height="150"/></clipPath>
+<g id="half" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 122 44 26 76 122M26 90H62"/><path d="M100 26V122"/><path d="M146 62 161 122 178 78 195 122 210 62"/></g>
+<g id="nodes"><circle cx="12" cy="122" r="4.2"/><circle cx="44" cy="26" r="4.2"/><circle cx="76" cy="122" r="4.2"/><circle cx="26" cy="90" r="3"/><circle cx="62" cy="90" r="3"/><circle cx="100" cy="26" r="4.2"/><circle cx="100" cy="122" r="4.2"/><circle cx="146" cy="62" r="4.2"/><circle cx="161" cy="122" r="4.2"/><circle cx="178" cy="78" r="4.2"/><circle cx="195" cy="122" r="4.2"/><circle cx="210" cy="62" r="4.2"/></g>
+</defs>
+<g clip-path="url(#cpL)"><use href="#half" stroke="url(#lgWarm)" stroke-width="13"/><circle cx="260" cy="92" r="30" fill="none" stroke="#F2A230" stroke-width="13"/><circle cx="260" cy="92" r="9" fill="#F2A230"/></g>
+<g clip-path="url(#cpR)"><g transform="translate(520 0) scale(-1 1)"><use href="#half" stroke="#50ADC9" stroke-opacity=".2" stroke-width="13"/><use class="flow" href="#half" stroke="#50ADC9" stroke-width="2.2" stroke-dasharray="7 5"/><use href="#nodes" fill="#50ADC9"/></g>
+<circle cx="260" cy="92" r="30" fill="none" stroke="#50ADC9" stroke-opacity=".2" stroke-width="13"/><circle class="flow" cx="260" cy="92" r="30" fill="none" stroke="#50ADC9" stroke-width="2.2" stroke-dasharray="7 5"/><circle cx="260" cy="92" r="19" fill="none" stroke="#50ADC9" stroke-width="1.4"/>
+<g fill="#50ADC9"><rect x="262" y="86" width="5" height="5"/><rect x="269" y="93" width="5" height="5"/><rect x="262" y="93" width="5" height="5" opacity=".5"/><circle cx="290" cy="92" r="4.2"/></g></g>
+<rect x="259" y="8" width="2" height="136" fill="url(#lgAx)"/><path d="M260 10l5 6-5 6-5-6z" fill="#F2A230"/><path d="M260 128l5 6-5 6-5-6z" fill="#50ADC9"/>
+</svg>
