@@ -84,7 +84,11 @@ now=datetime.datetime.now(zoneinfo.ZoneInfo('Europe/Budapest')); stamp=meta.get(
 d0,d1=datetime.date.fromisoformat(meta['from']),datetime.date.fromisoformat(meta['to'])
 assert all(meta['from']<=i['date']<=meta['to'] for i in items)
 DATA=dict(version=meta['version'],stamp=stamp,**{'from':meta['from'],'to':meta['to']},days=(d1-d0).days,first=prev is None,items=items,changes=meta['changes'],
- cats={k:dict(hu=v[0],en=v[1],c=v[2],dhu=v[3],den=v[4]) for k,v in CATS.items()},models={k:dict(n=v[0],o=v[1],u=v[2],s=v[3]) for k,v in MODELS.items()},recipes=RECIPES,tools=TOOLS,pw='5ad5a6a232cbab8f4deafea56847f4a71dcf32164c4cfc70cd822e43b0d25909')
+ cats={k:dict(hu=v[0],en=v[1],c=v[2],dhu=v[3],den=v[4]) for k,v in CATS.items()},models={k:dict(n=v[0],o=v[1],u=v[2],s=v[3]) for k,v in MODELS.items()},recipes=RECIPES,tools=TOOLS,sze=json.loads(R('sze.enc.json')))
+if os.environ.get('AWI_PW'):
+    import sze_tool; _s=sze_tool.load(); _miss=[i['id'] for i in items if i['id'] not in _s]
+    assert not _miss,'SZE-műhely: hiányzó tételek: '+' '.join(_miss)
+    assert all(v['r'] in RECIPES for v in _s.values()); print('SZE-műhely rendben:',len(_s),'tétel')
 b64=lambda p:base64.b64encode(open(p,'rb').read()).decode()
 SZE=os.path.join(B,'logo')
 def sze(n):

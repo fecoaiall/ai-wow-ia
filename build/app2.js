@@ -112,10 +112,23 @@ function hit(k){if(LOCAL||LS.get('own',false))return;try{fetch(AB+'hit/'+NS+'/'+
 function hitOnce(k){if(SS.get('h_'+k))return;SS.set('h_'+k,'1');hit(k)}
 function hitStart(){if(SS.get('h_open'))return;hitOnce('open');hit('day_'+today());hit('lang_'+L);hit(innerWidth<860?'dev_m':'dev_d');if(!LS.get('seen',false)){LS.set('seen',true);hit('uniq')}}
 async function abGet(k){try{const r=await fetch(AB+'get/'+NS+'/'+k+'?t='+Date.now(),{cache:'no-store'});if(r.status===404)return 0;if(!r.ok)throw 0;return (await r.json()).value||0}catch(e){return null}}
-function sha256(ascii){function rr(v,a){return(v>>>a)|(v<<(32-a))}var mp=Math.pow,mw=mp(2,32),i,j,res='',words=[],abl=ascii.length*8,hash=sha256.h=sha256.h||[],k=sha256.k=sha256.k||[],pc=k.length,isC={};for(var c=2;pc<64;c++){if(!isC[c]){for(i=0;i<313;i+=c)isC[i]=c;hash[pc]=(mp(c,.5)*mw)|0;k[pc++]=(mp(c,1/3)*mw)|0}}ascii+='\x80';while(ascii.length%64-56)ascii+='\x00';for(i=0;i<ascii.length;i++){j=ascii.charCodeAt(i);if(j>>8)return '';words[i>>2]|=j<<((3-i)%4)*8}words[words.length]=((abl/mw)|0);words[words.length]=(abl);for(j=0;j<words.length;){var w=words.slice(j,j+=16),old=hash;hash=hash.slice(0,8);for(i=0;i<64;i++){var w15=w[i-15],w2=w[i-2],a=hash[0],e=hash[4];var t1=hash[7]+(rr(e,6)^rr(e,11)^rr(e,25))+((e&hash[5])^((~e)&hash[6]))+k[i]+(w[i]=(i<16)?w[i]:(w[i-16]+(rr(w15,7)^rr(w15,18)^(w15>>>3))+w[i-7]+(rr(w2,17)^rr(w2,19)^(w2>>>10)))|0);var t2=(rr(a,2)^rr(a,13)^rr(a,22))+((a&hash[1])^(a&hash[2])^(hash[1]&hash[2]));hash=[(t1+t2)|0].concat(hash);hash[4]=(hash[4]+t1)|0}for(i=0;i<8;i++)hash[i]=(hash[i]+old[i])|0}for(i=0;i<8;i++){for(j=3;j+1;j--){var b=(hash[i]>>(j*8))&255;res+=((b<16)?0:'')+b.toString(16)}}return res}
-const unlocked=()=>SS.get('st')===DATA.pw;
-const SK=['open','uniq','lang_hu','lang_en','dev_m','dev_d','yt','intro','det','gal','fav','surp','csv','mob','thl','copy'],SEC=['home','top','galaxy','how','an','score','name','fav','changes','dl'];
-V.stats=()=>!unlocked()?`<section><div class="card lock"><div style="font-size:40px">🔒</div><h2>${t('st_t')}</h2><p class="note">${t('st_lock')}</p><form id="pwf"><input type="password" id="pw" placeholder="${t('st_pw')}" autocomplete="off" aria-label="${t('st_pw')}"><button class="btn pri" style="width:100%;justify-content:center">${t('st_go')}</button><p class="note" id="pwm" style="color:#E86A8E;min-height:1.4em"></p></form></div>${pn('stats')}</section>`:
+const b64d=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+async function unlock(pw){if(!(window.crypto&&crypto.subtle))throw 'nocrypto';const z=DATA.sze,km=await crypto.subtle.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveKey']);
+ const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:b64d(z.salt),iterations:z.it,hash:'SHA-256'},km,{name:'AES-GCM',length:256},false,['decrypt']);
+ SZE=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:b64d(z.iv)},key,b64d(z.ct))));SS.set('pw',pw)}
+const unlocked=()=>!!SZE;
+const lockView=(title,msg,rt)=>`<section><div class="card lock"><div style="font-size:40px">🔒</div><h2>${title}</h2><p class="note">${msg}</p><form id="pwf"><input type="password" id="pw" placeholder="${t('st_pw')}" autocomplete="off" aria-label="${t('st_pw')}"><button class="btn pri" style="width:100%;justify-content:center">${t('st_go')}</button><p class="note" id="pwm" style="color:#E86A8E;min-height:1.4em"></p></form></div>${pn(rt)}</section>`;
+const ZA=['jkk','ved','mot','okt','kut','lab','kom','vez'];
+V.sze=()=>{if(!unlocked())return lockView(t('z_t'),t('z_lock'),'sze');const ar=st.area||ZA[0],all=IT.filter(i=>SZE[i.id]),a=all.filter(i=>SZE[i.id].a===ar),per=6,pages=Math.max(1,Math.ceil(a.length/per));if(st.page>pages)st.page=1;
+ return `<section><div class="lbl">${t('m.g3')} · ${all.length} ${t('h_n')}</div><h1>${t('z_t')}</h1><p class="lead">${t('z_p')}</p>
+ <div class="tools">${ZA.map(z=>`<button class="chip ${z===ar?'on':''}" data-area="${z}">${esc(T[L].zarea[z])} · ${all.filter(i=>SZE[i.id].a===z).length}</button>`).join('')}</div>
+ <div class="tools"><button class="btn sm" id="zcsv">${t('exp')}</button><button class="btn sm" id="stout">${t('st_out')}</button></div>
+ <div class="grid">${a.slice((st.page-1)*per,st.page*per).map(i=>{const z=SZE[i.id];return `<div class="card sec" style="margin-top:0"><div class="row" style="justify-content:space-between"><h2>${esc(z.t[L])}</h2><span class="tier t${i.tier}">${i.tier}</span></div>
+  <p class="note">${t('z_from')}: <a href="#/p/${i.id}">#${i.rank} ${esc(i.title)}</a> · ${esc(i.ch)} · ${t('byrec')}: ${esc(REC[z.r].T[L])}</p><p><b>${t('z_why')}</b> ${esc(z.w[L])}</p>${promptBox(z.r,z.x,'z'+i.rank)}
+  <details style="margin-top:8px"><summary style="cursor:pointer;color:var(--ac);font-weight:600;font-size:13px">${t('d_need')} · ${t('d_steps')}</summary><div class="grid g2"><div><h3>${t('d_need')}</h3>${ul(REC[z.r].N[L])}</div><div><h3>${t('d_steps')}</h3>${ul(REC[z.r].P[L],1)}</div></div></details></div>`}).join('')}</div>
+ ${pages>1?`<div class="pager">${Array.from({length:pages},(_,k)=>`<button class="tb" data-pg="${k+1}" aria-pressed="${st.page===k+1}">${k*per+1}–${Math.min(a.length,(k+1)*per)}</button>`).join('')}</div>`:''}${pn('sze')}</section>`};
+const SK=['open','uniq','lang_hu','lang_en','dev_m','dev_d','yt','intro','det','gal','fav','surp','csv','mob','thl','copy'],SEC=['home','top','galaxy','how','an','score','name','fav','changes','dl','sze'];
+V.stats=()=>!unlocked()?lockView(t('st_t'),t('st_lock'),'stats'):
  `<section><div class="lbl">${t('m.g3')}</div><h1>${t('st_t')}</h1><div class="tools" style="margin-top:12px"><span class="note" id="stx">${t('st_load')}</span><button class="btn sm" id="stref">↻ ${t('st_ref')}</button><button class="btn sm" id="stcsv">${t('exp')}</button><button class="btn sm" id="stout">${t('st_out')}</button></div>
  <label class="note" style="display:block;margin-bottom:12px"><input type="checkbox" id="stown" ${LS.get('own',false)?'checked':''}> ${t('st_own')}</label>
  <div class="grid g4" id="stk"></div><div class="grid g2" style="margin-top:14px"><div class="card"><h3>${t('st_days')}</h3><div id="std"></div></div><div class="card"><h3>${t('st_sec')}</h3><br><div id="sts"></div></div>
@@ -138,7 +151,7 @@ async function statsItems(){const el=$('#sti');el.textContent=t('st_load');const
 function toast(m){const e=$('#toast');e.textContent=m;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),1800)}
 function crumb(){const parts=[`<a href="#/home">AI wow IA</a>`];if(route.startsWith('p/')){const it=BY[route.slice(2)];parts.push(`<a href="#/top/all">Top 100</a>`,`<a href="#/top/cat/${it.cat}">${esc(catName(it.cat))}</a>`,`<b>#${it.rank}</b>`)}else{const lf=leaves.find(x=>x.r===route);if(lf){lf.path.forEach(k=>parts.push(esc(t('m.'+k))));parts.push(`<b>${esc(label(lf))}</b>`)}}$('#crumb').innerHTML=parts.join(' › ')}
 function render(){let r=(location.hash||'#/home').replace(/^#\/?/,'')||'home';if(!r.startsWith('p/')&&!V[r])r='home';const ch=r!==route;route=r;if(GAL)GAL.alive=false;
- if(!r.startsWith('p/'))SS.set('from',r);if(ch||!render.done){openKeys=new Set(activePath());st.page=1;if(!st.keep){st.model='';st.tool='';st.rec=''}st.keep=false;if(r!=='top/all'&&st.q){st.q='';$('#q').value=''}}render.done=true;
+ if(!r.startsWith('p/'))SS.set('from',r);if(ch||!render.done){openKeys=new Set(activePath());st.page=1;st.area='';if(!st.keep){st.model='';st.tool='';st.rec=''}st.keep=false;if(r!=='top/all'&&st.q){st.q='';$('#q').value=''}}render.done=true;
  document.documentElement.lang=L;$('#view').innerHTML=r.startsWith('p/')?V.p(r.slice(2)):V[r]();drawNav();crumb();
  if(location.hostname.slice(-10)!=='.github.io')$$('a[href^="media/"]').forEach(a=>{a.href='https://fecoaiall.github.io/ai-wow-ia/'+a.getAttribute('href');a.target='_blank'});
  document.title=(r.startsWith('p/')?BY[r.slice(2)].title:label(leaves.find(x=>x.r===r)))+' – AI wow IA';
@@ -170,11 +183,14 @@ document.addEventListener('click',e=>{const q=s=>e.target.closest(s);let b;
  if(q('#fcsv')||q('#allcsv')){csv(IT);return}if(q('#favcsv')){csv(IT.filter(i=>fav.has(i.id)));return}
  if(q('#favclr')){fav.clear();LS.set('fav',[]);render();return}
  if(q('#stref')){statsLoad();return}if(q('#stib')){statsItems();return}
- if(q('#stout')){SS.set('st','');render();return}
+ if(q('#stout')){SZE=null;SS.set('pw','');render();return}
+ if(b=q('[data-area]')){st.area=b.dataset.area;st.page=1;render();return}
+ if(q('#zcsv')){const rows=[['rank','project','area','idea','why','guide','prompt','url']].concat(IT.filter(i=>SZE[i.id]).map(i=>{const z=SZE[i.id];return [i.rank,i.title,T[L].zarea[z.a],z.t[L],z.w[L],REC[z.r].T[L],REC[z.r].Q[L].replace('{x}',z.x[L]),yt(i.id)]}));const u=URL.createObjectURL(new Blob(['\ufeff'+rows.map(r=>r.map(c=>'"'+String(c).replace(/"/g,'""')+'"').join(';')).join('\r\n')],{type:'text/csv'})),l=document.createElement('a');l.href=u;l.download='AI_wow_IA_SZE_muhely_'+today()+'.csv';l.click();return}
  if(q('#stcsv')){const rows=Object.entries(STD).filter(([k])=>k!=='items').map(([k,v])=>k+';'+v).concat((STD.items||[]).map(x=>'v_'+x.it.id+';'+x.v));const u=URL.createObjectURL(new Blob(['key;value\r\n'+rows.join('\r\n')],{type:'text/csv'})),l=document.createElement('a');l.href=u;l.download='AI_wow_IA_statisztika_'+today()+'.csv';l.click();return}});
 document.addEventListener('change',e=>{if(e.target.id==='fsort'){st.sort=e.target.value;st.page=1;render()}if(e.target.id==='fmodel'){st.model=e.target.value;st.page=1;render()}if(e.target.id==='stown'){LS.set('own',e.target.checked)}});
-document.addEventListener('submit',e=>{if(e.target.id==='pwf'){e.preventDefault();if(sha256($('#pw').value.trim())===DATA.pw){SS.set('st',DATA.pw);render()}else $('#pwm').textContent=t('st_bad')}});
+document.addEventListener('submit',e=>{if(e.target.id==='pwf'){e.preventDefault();unlock($('#pw').value.trim()).then(render).catch(x=>{const m=$('#pwm');if(m)m.textContent=x==='nocrypto'?t('z_nocrypto'):t('st_bad')})}});
 let qT;document.addEventListener('input',e=>{if(e.target.id==='q'){clearTimeout(qT);qT=setTimeout(()=>{st.q=e.target.value.trim();st.model='';st.tool='';st.rec='';st.page=1;if(route!=='top/all')location.hash='#/top/all';else{render();}},250)}});
 document.addEventListener('keydown',e=>{if(e.key==='/'&&!/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)){e.preventDefault();$('#q').focus()}if(e.key==='Escape')document.documentElement.classList.remove('menu')});
 addEventListener('hashchange',render);addEventListener('resize',narrow);
 setTheme(LS.get('theme','dark'));narrow();chrome();render();hitStart();
+if(SS.get('pw'))unlock(SS.get('pw')).then(render).catch(()=>SS.set('pw',''));

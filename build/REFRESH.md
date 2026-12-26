@@ -33,6 +33,16 @@ Cél: a portál mindig az elmúlt kb. 15 nap 100 legnagyobb wow hatású AI-proj
    - Nézettség: a friss megtekintésszámokat add hozzá a történethez: `python3 build/addviews.py "ID:szám ID:szám ..."`.
      A build ebből számolja a napi átlagot és a mért ütemet; a kiesett videók története maradhat.
    - Az útmutató csak azt állíthatja a videóról, ami a leírásában vagy a fejezeteiben szerepel; a mintaprompt saját szöveg.
+3c. SZE-műhely (jelszóval védett, titkosított rész): minden videóhoz egy, a Széchenyi István Egyetemnek hasznos kipróbálási
+   ötlet tartozik. A jelszót az ütemezett feladat utasítása adja meg; a tárolóba és semmilyen fájlba nem kerülhet.
+   - `AWI_PW=<jelszó> python3 build/sze_tool.py dec` → `build/sze.txt` (a .gitignore kizárja, SOHA ne commitold).
+   - Az új videókhoz írj sort: `ID|terület|recept|cím hu|cím en|miért hasznos hu|en|x hu|x en`. Területek: jkk, ved, mot, okt, kut,
+     lab, kom, vez. Az ötlet Feco munkairányaihoz igazodjon (járműipar és önvezetés, védelmi innováció és kritikus infrastruktúra,
+     drón és földi robot, motorsport és hallgatói csapatok, tananyagfejlesztés, laborok, pályázat, egyetemi kommunikáció, vezetés),
+     de csak általános, nyilvánosan is vállalható formában: személynév, belső ügy, szerződés, partner nem szerepelhet benne.
+     A kiesett videók sorai törölhetők.
+   - `AWI_PW=<jelszó> python3 build/sze_tool.py enc build/sze.txt`, majd a buildet is `AWI_PW` beállításával futtasd
+     (így ellenőrzi, hogy mind a 100 videóhoz van ötlet). A végén töröld a `build/sze.txt` fájlt.
 4. `build/meta.json`: `version` növelése, `from` = mai nap − 15, `to` = mai nap, a `changes` lista ELEJÉRE új
    bejegyzés (hu + en): hány új belépő, kik estek ki, a legnagyobb emelkedők, új modellek.
 5. `sh build/publish.sh`, majd `python3 build/test.py` (ERRORS [] és OVERFLOW nélkül).

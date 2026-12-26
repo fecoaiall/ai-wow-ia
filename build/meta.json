@@ -1,9 +1,23 @@
 {
- "version": "1.1",
+ "version": "1.2",
  "from": "2026-12-11",
  "to": "2026-12-26",
  "stamp": "",
  "changes": [
+  {
+   "v": "1.2",
+   "stamp": "2026-12-26",
+   "hu": [
+    "Új, jelszóval védett rész: SZE-műhely. Mind a 100 projekthez egy, a Széchenyi István Egyetemnek hasznos kipróbálási ötlet, indoklással és másolható mintaprompttal, nyolc terület szerint.",
+    "A védett tartalom mostantól titkosítva van az oldalban: jelszó nélkül nem olvasható. A statisztika ugyanazzal a jelszóval nyílik.",
+    "A jelszó megváltozott."
+   ],
+   "en": [
+    "New password-protected section: SZE workshop. For each of the 100 projects one idea to try that is useful for Széchenyi István University, with a rationale and a sample prompt to copy, in eight areas.",
+    "The protected content is now encrypted inside the page: it cannot be read without the password. Statistics open with the same password.",
+    "The password has changed."
+   ]
+  },
   {
    "v": "1.1",
    "stamp": "2026-12-26",
