@@ -42,7 +42,8 @@ Cél: a portál mindig az elmúlt kb. 15 nap 100 legnagyobb wow hatású AI-proj
      lab, kom, vez. Az ötlet Feco munkairányaihoz igazodjon (járműipar és önvezetés, védelmi innováció és kritikus infrastruktúra,
      drón és földi robot, motorsport és hallgatói csapatok, tananyagfejlesztés, laborok, pályázat, egyetemi kommunikáció, vezetés),
      de csak általános, nyilvánosan is vállalható formában: személynév, belső ügy, szerződés, partner nem szerepelhet benne.
-A kiesett videók ötletei megmaradnak: az `enc` összefésül, így elég csak az új sorokat megírni.   - `AWI_PW=<jelszó> python3 build/sze_tool.py enc build/sze.txt`, majd a buildet is `AWI_PW` beállításával futtasd
+A kiesett videók ötletei megmaradnak: az `enc` összefésül, így elég csak az új sorokat megírni.
+   - `AWI_PW=<jelszó> python3 build/sze_tool.py enc build/sze.txt`, majd a buildet is `AWI_PW` beállításával futtasd
      (így ellenőrzi, hogy mind a 100 és minden archív videóhoz van ötlet). A végén töröld a `build/sze.txt` fájlt.
 4. `build/meta.json`: `version` növelése, `from` = mai nap − 15, `to` = mai nap, a `changes` lista ELEJÉRE új
    bejegyzés (hu + en): hány új belépő, kik estek ki, a legnagyobb emelkedők, új modellek.
@@ -85,6 +86,7 @@ szerepelhet olvasható formában a repóban.
 - **Kiesés:** a videó sorát egyszerűen vedd ki az `items.txt`-ből. A `how.txt` és a `deep_src.py` sorai maradhatnak vagy törölhetők, a tár megőrzi a tartalmukat.
 - **Amit nem szabad törölni:** modell (`MODELS`), téma (`CATS`), eszköz (`tools.txt`), útmutató-típus (`recipes.txt`, `extra.json`), mert archív tétel hivatkozhat rá. A build jelzi, ha hiányzik.
 - **Pontszám frissítése (minden kiadásnál kötelező, ha a Chrome elérhető):** az archív tételek friss megtekintésszámát is kérd le (egyesével, legalább 0,7 mp szünettel), és add át az `addviews.py`-nak. Ebből a build újraszámolja az Elérést és az összpontszámot; a négy szerkesztői szempont nem változik. Ha az archívum 300 tételnél nagyobb, futásonként a 300 legrégebben frissített elég. Ha a Chrome nem érhető el, az utolsó ismert szám marad.
+- **Ha nincs elég új tétel:** a százat mindig ki kell tölteni. Ilyenkor az időszakból kicsúszó legerősebb tételek maradnak (a `meta.json` `from` dátumát ennyivel hozd korábbra), és ezt a változásnapló mondja ki.
 - **Visszatérés:** ha egy archív tétel megjelenési dátuma még az időszakba esik, és a frissített pontszáma nagyobb a 100. helyezettnél, tedd vissza az `items.txt`-be a leggyengébb helyére (a `how.txt`-ben is legyen meg a bejegyzése).
 - **Sorrend:** az Archívum 101-től, pontszám szerint. Mivel a top 100 az elmúlt kb. 15 napot mutatja, egy archív tétel pontszáma lehet magasabb, mint a 100. helyezetté; az összevetést az „Örökranglista” rendezés adja.
 - **Felület:** „Archívum” oldal, „Archívummal együtt” kapcsoló a témákban, szinteknél, elemzésekben, eszköz- és szerepoldalakon; a kezdőlap, a Wow-folyam, a galaxis és az Előadás mód mindig a top 100-at mutatja.
