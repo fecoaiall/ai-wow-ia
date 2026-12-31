@@ -1,113 +1,821 @@
 {
  "_megj": "Szerkesztői becslések és kiegészítők (v1.3). rx: útmutató-típusonként d=nehézség 1-3, min=perc az első eredményig, cost=0 ingyen is megy / 1 előfizetés kell / 2 előfizetés + használati díj vagy hardver, code=1 ha telepítés vagy parancssor kell, now=1 ha böngészőben azonnal kipróbálható, ro=szerepsúlyok [okt,kut,hal,vez,fej,kre] 0-3.",
  "story": {
-  "hu": ["A gép már nemcsak válaszol, hanem dolgozik: az OpenAI Skydive szóbeli utasításra maga kezeli a számítógépet, és ez lett a két hét első helyezettje.", "Kódból filmminőségű jelenet és nyomtatható alkatrész készül: a GPT-6.3 Astra és a Claude 3D Builds bemutatói a 3D-ben és a mérnöki tervezésben hozták a legtöbb meglepetést.", "A fizikai világ is felzárkózik: autonóm drónok világbajnoki futamon, humanoid robotok nyílt forráskódú képességtárral."],
-  "en": ["The machine no longer just answers, it works: OpenAI's Skydive operates the computer from spoken instructions, and it tops these two weeks.", "Film-quality scenes and printable parts now come from code: the GPT-6.3 Astra and Claude 3D Builds demos brought the biggest surprises in 3D and engineering design.", "The physical world is catching up: autonomous drones in a world-championship race, humanoid robots with an open-source skill library."]
+  "hu": [
+   "A gép már nemcsak válaszol, hanem dolgozik: az OpenAI Skydive szóbeli utasításra maga kezeli a számítógépet, és ez lett a két hét első helyezettje.",
+   "Kódból filmminőségű jelenet és nyomtatható alkatrész készül: a GPT-6.3 Astra és a Claude 3D Builds bemutatói a 3D-ben és a mérnöki tervezésben hozták a legtöbb meglepetést.",
+   "A fizikai világ is felzárkózik: autonóm drónok világbajnoki futamon, humanoid robotok nyílt forráskódú képességtárral."
+  ],
+  "en": [
+   "The machine no longer just answers, it works: OpenAI's Skydive operates the computer from spoken instructions, and it tops these two weeks.",
+   "Film-quality scenes and printable parts now come from code: the GPT-6.3 Astra and Claude 3D Builds demos brought the biggest surprises in 3D and engineering design.",
+   "The physical world is catching up: autonomous drones in a world-championship race, humanoid robots with an open-source skill library."
+  ]
  },
  "roles": {
-  "okt": {"ico": "✎", "hu": "Oktató", "en": "Teacher", "dhu": "Ami holnap bevihető az órára: szemléltetés, feladat, tananyag.", "den": "What you can take into class tomorrow: demonstrations, exercises, course material.", "cats": ["sci", "w3d", "lab"]},
-  "kut": {"ico": "⚗", "hu": "Kutató", "en": "Researcher", "dhu": "Módszerek, mérések és eredmények, amelyeket érdemes követni és ellenőrizni.", "den": "Methods, measurements and results worth following and checking.", "cats": ["sci", "open", "robot", "test"]},
-  "hal": {"ico": "☺", "hu": "Hallgató", "en": "Student", "dhu": "Amit egy hétvégén magad is megépíthetsz, és amiből a legtöbbet tanulsz.", "den": "What you can build yourself over a weekend and learn the most from.", "cats": ["game", "build", "w3d"]},
-  "vez": {"ico": "◎", "hu": "Vezető", "en": "Leader", "dhu": "Mi változik a munkában, mennyi időt és pénzt vált ki, mire kell felkészülni.", "den": "What changes at work, how much time and money it replaces, what to prepare for.", "cats": ["lab", "agent", "test"]},
-  "fej": {"ico": "⌨", "hu": "Fejlesztő", "en": "Developer", "dhu": "Ügynökök, hosszú önálló futások, helyi modellek és munkamódszerek.", "den": "Agents, long autonomous runs, local models and working methods.", "cats": ["agent", "open", "game", "build"]},
-  "kre": {"ico": "✦", "hu": "Kreatív alkotó", "en": "Creative", "dhu": "Film, kép, zene és 3D: ahol a látvány a lényeg.", "den": "Film, image, music and 3D: where the visuals are the point.", "cats": ["film", "media", "w3d"]}
+  "okt": {
+   "ico": "✎",
+   "hu": "Oktató",
+   "en": "Teacher",
+   "dhu": "Ami holnap bevihető az órára: szemléltetés, feladat, tananyag.",
+   "den": "What you can take into class tomorrow: demonstrations, exercises, course material.",
+   "cats": [
+    "sci",
+    "w3d",
+    "lab"
+   ]
+  },
+  "kut": {
+   "ico": "⚗",
+   "hu": "Kutató",
+   "en": "Researcher",
+   "dhu": "Módszerek, mérések és eredmények, amelyeket érdemes követni és ellenőrizni.",
+   "den": "Methods, measurements and results worth following and checking.",
+   "cats": [
+    "sci",
+    "open",
+    "robot",
+    "test"
+   ]
+  },
+  "hal": {
+   "ico": "☺",
+   "hu": "Hallgató",
+   "en": "Student",
+   "dhu": "Amit egy hétvégén magad is megépíthetsz, és amiből a legtöbbet tanulsz.",
+   "den": "What you can build yourself over a weekend and learn the most from.",
+   "cats": [
+    "game",
+    "build",
+    "w3d"
+   ]
+  },
+  "vez": {
+   "ico": "◎",
+   "hu": "Vezető",
+   "en": "Leader",
+   "dhu": "Mi változik a munkában, mennyi időt és pénzt vált ki, mire kell felkészülni.",
+   "den": "What changes at work, how much time and money it replaces, what to prepare for.",
+   "cats": [
+    "lab",
+    "agent",
+    "test"
+   ]
+  },
+  "fej": {
+   "ico": "⌨",
+   "hu": "Fejlesztő",
+   "en": "Developer",
+   "dhu": "Ügynökök, hosszú önálló futások, helyi modellek és munkamódszerek.",
+   "den": "Agents, long autonomous runs, local models and working methods.",
+   "cats": [
+    "agent",
+    "open",
+    "game",
+    "build"
+   ]
+  },
+  "kre": {
+   "ico": "✦",
+   "hu": "Kreatív alkotó",
+   "en": "Creative",
+   "dhu": "Film, kép, zene és 3D: ahol a látvány a lényeg.",
+   "den": "Film, image, music and 3D: where the visuals are the point.",
+   "cats": [
+    "film",
+    "media",
+    "w3d"
+   ]
+  }
  },
  "rx": {
-  "try": {"d": 1, "min": 15, "cost": 1, "code": 0, "now": 1, "ro": [2, 2, 3, 3, 2, 2],
-   "was": {"hu": "Egy új modell kipróbálásához korábban kutatói hozzáférés vagy saját infrastruktúra kellett.", "en": "Trying a new model used to take research access or your own infrastructure."},
-   "catch": {"hu": "A bemutató a legjobb pillanatokat mutatja. A saját feladatodon az eredmény szerényebb lehet, és a legújabb modell gyakran csak fizetős csomagban, korlátozott kerettel érhető el.", "en": "The demo shows the best moments. On your own task the result may be more modest, and the newest model is often only in a paid plan with limited quota."},
-   "kw": {"hu": "új modell kipróbál teszt chatgpt claude gemini első lépés kezdő beszélgetés kérdez", "en": "new model try test chatgpt claude gemini first step beginner chat ask"}},
-  "game": {"d": 3, "min": 240, "cost": 2, "code": 1, "now": 0, "ro": [1, 0, 3, 1, 3, 3],
-   "was": {"hu": "Egy játszható prototípushoz fejlesztő, grafikus és hetek munkája kellett.", "en": "A playable prototype took a developer, an artist and weeks of work."},
-   "catch": {"hu": "Az egy promptból készült játék látványos, de törékeny: hibák és kiegyensúlyozatlan játékmenet marad benne. A többórás futás sok kreditet fogyaszt, és a videók a legjobb próbálkozást mutatják.", "en": "A game from one prompt looks great but is fragile: bugs and unbalanced gameplay remain. Multi-hour runs burn a lot of credit, and the videos show the best attempt."},
-   "kw": {"hu": "játék játszható unreal godot unity prototípus szimulátor pálya", "en": "game playable unreal godot unity prototype simulator level"}},
-  "scene3d": {"d": 3, "min": 180, "cost": 1, "code": 1, "now": 0, "ro": [2, 1, 2, 1, 2, 3],
-   "was": {"hu": "Egy 3D-jelenethez modellező, világosító és animátor kellett, napokon át.", "en": "A 3D scene took a modeller, a lighter and an animator for days."},
-   "catch": {"hu": "A kódból épített jelenet közelről gyakran pontatlan. A motor és a kapcsolat beállítása több időt visz el, mint maga a generálás.", "en": "A scene built from code is often imprecise up close. Setting up the engine and the connection takes longer than the generation itself."},
-   "kw": {"hu": "3d jelenet blender unreal látványterv bejárható épület modell animáció", "en": "3d scene blender unreal visualisation walkable building model animation"}},
-  "codevid": {"d": 3, "min": 180, "cost": 2, "code": 1, "now": 0, "ro": [1, 0, 2, 1, 3, 3],
-   "was": {"hu": "Filmminőségű animációhoz VFX-csapat és renderfarm kellett.", "en": "Film-quality animation took a VFX team and a render farm."},
-   "catch": {"hu": "Erős gép és hosszú renderidő kell. A látványos képek mögött sok iteráció áll, amit a videó nem mutat.", "en": "You need a strong machine and long render times. Behind the impressive shots are many iterations the video does not show."},
-   "kw": {"hu": "videó kódból animáció render film effekt c++ ffmpeg mozgókép", "en": "video from code animation render film effects c++ ffmpeg motion"}},
-  "cad": {"d": 2, "min": 60, "cost": 1, "code": 0, "now": 1, "ro": [3, 2, 3, 2, 2, 2],
-   "was": {"hu": "Egy egyedi alkatrészhez CAD-ben jártas mérnök és órák kellettek.", "en": "A custom part took a CAD-trained engineer and hours."},
-   "catch": {"hu": "A méretek és tűrések ellenőrzése a te feladatod: a modell szép, de nem garantáltan gyártható vagy teherbíró. Terhelt alkatrészt mérnöki ellenőrzés nélkül ne használj.", "en": "Checking dimensions and tolerances is your job: the model looks good but is not guaranteed to be manufacturable or load-bearing. Do not use a loaded part without an engineering check."},
-   "kw": {"hu": "alkatrész tervezés cad 3d nyomtatás konzol tartó gyártás mérnök step stl", "en": "part design cad 3d printing bracket mount manufacturing engineer step stl"}},
-  "vidfilm": {"d": 2, "min": 120, "cost": 2, "code": 0, "now": 1, "ro": [2, 0, 2, 2, 0, 3],
-   "was": {"hu": "Egy rövidfilmhez stáb, szereplők, helyszín és utómunka kellett.", "en": "A short film took a crew, actors, a location and post-production."},
-   "catch": {"hu": "A szereplők következetessége sok újragenerálást kíván, a kreditköltség gyorsan nő. A kész filmhez így is vágás, hang és zene kell.", "en": "Keeping characters consistent takes many regenerations and credit costs rise quickly. A finished film still needs editing, sound and music."},
-   "kw": {"hu": "film rövidfilm anime videó tanszék bemutató imázsfilm toborzó szereplő jelenet", "en": "film short anime video department showcase promo recruiting character scene"}},
-  "ad": {"d": 2, "min": 60, "cost": 2, "code": 0, "now": 1, "ro": [0, 0, 1, 3, 0, 3],
-   "was": {"hu": "Egy termékreklámhoz ügynökség, fotós és forgatás kellett.", "en": "A product ad took an agency, a photographer and a shoot."},
-   "catch": {"hu": "A termék részletei (logó, felirat) torzulhatnak. Márkás anyagnál minden képkockát ellenőrizni kell, és a felhasználási jogokat is tisztázni.", "en": "Product details (logo, lettering) can distort. For branded material every frame needs checking, and usage rights need clearing."},
-   "kw": {"hu": "reklám hirdetés termék marketing plakát kampány közösségi média", "en": "ad advert product marketing poster campaign social media"}},
-  "computer": {"d": 1, "min": 20, "cost": 1, "code": 0, "now": 0, "ro": [2, 2, 2, 3, 2, 1],
-   "was": {"hu": "Az ismétlődő gépi munkához makró, szkript vagy asszisztens kellett.", "en": "Repetitive computer work took macros, scripts or an assistant."},
-   "catch": {"hu": "A gépkezelő ügynök mindent lát, amit te: érzékeny adatoknál légy óvatos. Hibázhat, ezért a visszafordíthatatlan lépéseket magad hagyd jóvá. Elérhetősége platform- és csomagfüggő.", "en": "A computer-use agent sees everything you see: be careful with sensitive data. It can make mistakes, so approve irreversible steps yourself. Availability depends on platform and plan."},
-   "kw": {"hu": "számítógép vezérlés automatizál adminisztráció táblázat e-mail űrlap rutin ügynök", "en": "computer control automate admin spreadsheet email form routine agent"}},
-  "live": {"d": 1, "min": 10, "cost": 1, "code": 0, "now": 1, "ro": [3, 1, 3, 2, 1, 1],
-   "was": {"hu": "Valós idejű, látó és halló segítő nem létezett: szakértőnek vagy tolmácsnak kellett a helyszínen lennie.", "en": "A real-time helper that sees and hears did not exist: an expert or interpreter had to be on site."},
-   "catch": {"hu": "Zajban és gyenge hálózaton romlik. Amit a kamera lát, az a szolgáltatóhoz kerül, és a modell tévedhet abban, amit lát.", "en": "It degrades in noise and on weak networks. What the camera sees goes to the provider, and the model can be wrong about what it sees."},
-   "kw": {"hu": "élő hang kamera beszélgetés tolmács nyelvtanulás labor segítő korrepetál", "en": "live voice camera conversation interpreter language learning lab helper tutor"}},
-  "bench": {"d": 1, "min": 45, "cost": 1, "code": 0, "now": 1, "ro": [1, 3, 1, 2, 3, 0],
-   "was": {"hu": "Modellek összehasonlításához kutatócsoport és mérőkészlet kellett.", "en": "Comparing models took a research group and a benchmark suite."},
-   "catch": {"hu": "Egy-két feladat nem mérés: a tesztelő ízlése és a szerencse is benne van. A saját feladatodon mérj, többször.", "en": "One or two tasks are not a measurement: the tester's taste and luck are in it. Measure on your own task, several times."},
-   "kw": {"hu": "összehasonlít melyik modell jobb teszt mérés választás beszerzés", "en": "compare which model better test measure choose procurement"}},
-  "local": {"d": 2, "min": 60, "cost": 0, "code": 1, "now": 0, "ro": [1, 3, 2, 2, 3, 0],
-   "was": {"hu": "Saját nyelvi modellhez szerverterem és gépi tanulási csapat kellett.", "en": "Your own language model took a server room and a machine-learning team."},
-   "catch": {"hu": "A helyi modell gyengébb a csúcsmodelleknél, és erős gép kell hozzá (memória, videokártya). A kis modellek magyarul bizonytalanabbak.", "en": "A local model is weaker than the frontier ones and needs a strong machine (memory, GPU). Small models are less reliable in Hungarian."},
-   "kw": {"hu": "helyi saját gép offline érzékeny adat nyílt modell bizalmas adatvédelem", "en": "local own machine offline sensitive data open model confidential privacy"}},
-  "agentdev": {"d": 2, "min": 90, "cost": 1, "code": 1, "now": 0, "ro": [0, 2, 2, 1, 3, 0],
-   "was": {"hu": "Egy fejlesztő egy feladaton dolgozott; a párhuzamos munkához csapat kellett.", "en": "One developer worked on one task; parallel work took a team."},
-   "catch": {"hu": "Az ügynök gyorsan ír sok kódot, de felülvizsgálat nélkül hibát és biztonsági rést is. A módszer fegyelmet kíván: teszt, átnézés, kis lépések.", "en": "The agent writes a lot of code fast, but without review also bugs and security holes. The method needs discipline: tests, review, small steps."},
-   "kw": {"hu": "fejlesztés kód ügynök programozás munkafolyamat claude code codex github", "en": "development code agent programming workflow claude code codex github"}},
-  "app": {"d": 1, "min": 30, "cost": 0, "code": 0, "now": 1, "ro": [2, 1, 3, 2, 3, 2],
-   "was": {"hu": "Egy működő weboldalhoz fejlesztő és napok kellettek.", "en": "A working website took a developer and days."},
-   "catch": {"hu": "A demó hamar kész, az éles üzem nem: belépés, adatvédelem és karbantartás külön munka.", "en": "The demo is quick, production is not: sign-in, data protection and maintenance are separate work."},
-   "kw": {"hu": "weboldal alkalmazás app dashboard kalkulátor honlap űrlap eszköz", "en": "website application app dashboard calculator homepage form tool"}},
-  "see": {"d": 1, "min": 15, "cost": 0, "code": 0, "now": 1, "ro": [3, 3, 2, 1, 1, 1],
-   "was": {"hu": "Kép-, hang- és videóelemzéshez külön célszoftver és szakember kellett.", "en": "Image, audio and video analysis took dedicated software and a specialist."},
-   "catch": {"hu": "Apró részletekben (számok, kis betűk) magabiztosan tévedhet. Fontos adatot mindig ellenőrizz az eredetiben.", "en": "It can be confidently wrong on small details (numbers, fine print). Always check important data in the original."},
-   "kw": {"hu": "kép videó hang elemzés felismerés ábra mérési jegyzőkönyv leírás átirat", "en": "image video audio analysis recognition figure lab report description transcript"}},
-  "robot": {"d": 3, "min": 240, "cost": 2, "code": 1, "now": 0, "ro": [2, 3, 2, 2, 2, 0],
-   "was": {"hu": "Robotos kísérlethez labor és drága hardver kellett.", "en": "A robotics experiment took a lab and expensive hardware."},
-   "catch": {"hu": "A videók válogatott felvételek. A valódi robothoz hardver, biztonságos terület és sok hangolás kell; szimulátorban érdemes kezdeni.", "en": "The videos are selected takes. A real robot needs hardware, a safe area and a lot of tuning; start in a simulator."},
-   "kw": {"hu": "robot drón humanoid szimulátor önvezető autonóm isaac ros", "en": "robot drone humanoid simulator self-driving autonomous isaac ros"}},
-  "sci": {"d": 2, "min": 60, "cost": 0, "code": 0, "now": 1, "ro": [2, 3, 2, 1, 0, 0],
-   "was": {"hu": "Egy friss eredmény megértéséhez a szakterület ismerete és hetek olvasása kellett.", "en": "Understanding a fresh result took domain knowledge and weeks of reading."},
-   "catch": {"hu": "A címek többet ígérnek, mint a cikk. Nézd meg, mit bizonyítottak valójában, és ki ellenőrizte függetlenül.", "en": "Headlines promise more than the paper. Check what was actually proved and who verified it independently."},
-   "kw": {"hu": "tudomány kutatás cikk bizonyítás matematika eredmény publikáció szakirodalom", "en": "science research paper proof mathematics result publication literature"}},
-  "music": {"d": 1, "min": 15, "cost": 0, "code": 0, "now": 1, "ro": [0, 0, 1, 0, 0, 3],
-   "was": {"hu": "Egy zeneszámhoz zeneszerző, zenészek és stúdió kellett.", "en": "A track took a composer, musicians and a studio."},
-   "catch": {"hu": "A felhasználási jogok csomagfüggők, a számok hamar sablonossá válnak, és ismert előadók utánzása jogi kockázat.", "en": "Usage rights depend on the plan, tracks soon sound formulaic, and imitating known artists is a legal risk."},
-   "kw": {"hu": "zene dal szignál aláfestés induló hang", "en": "music song jingle soundtrack anthem audio"}},
-  "imgedit": {"d": 1, "min": 15, "cost": 0, "code": 0, "now": 1, "ro": [1, 0, 1, 1, 0, 3],
-   "was": {"hu": "A pontos retushoz Photoshop-tudás és órák kellettek.", "en": "Precise retouching took Photoshop skills and hours."},
-   "catch": {"hu": "Arcoknál és szövegnél finoman torzíthat. Valós személy képét csak a beleegyezésével szerkeszd.", "en": "It can subtly distort faces and text. Edit a real person's picture only with their consent."},
-   "kw": {"hu": "kép szerkesztés fotó retus háttér plakát illusztráció réteg", "en": "image editing photo retouch background poster illustration layer"}},
-  "roundup": {"d": 1, "min": 20, "cost": 0, "code": 0, "now": 1, "ro": [1, 1, 1, 3, 1, 1],
-   "was": {"hu": "A hét újdonságainak követése napi több óra olvasás volt.", "en": "Keeping up with the week's news meant hours of reading a day."},
-   "catch": {"hu": "A körkép felszínes és hajlik a túlzásra. Amit hasznosnak látsz, azt az eredeti forrásban ellenőrizd.", "en": "A roundup is shallow and leans towards hype. Verify what looks useful in the original source."},
-   "kw": {"hu": "hírek összefoglaló körkép heti újdonság tájékozódás", "en": "news summary roundup weekly what's new overview"}}
+  "try": {
+   "d": 1,
+   "min": 15,
+   "cost": 1,
+   "code": 0,
+   "now": 1,
+   "ro": [
+    2,
+    2,
+    3,
+    3,
+    2,
+    2
+   ],
+   "was": {
+    "hu": "Egy új modell kipróbálásához korábban kutatói hozzáférés vagy saját infrastruktúra kellett.",
+    "en": "Trying a new model used to take research access or your own infrastructure."
+   },
+   "catch": {
+    "hu": "A bemutató a legjobb pillanatokat mutatja. A saját feladatodon az eredmény szerényebb lehet, és a legújabb modell gyakran csak fizetős csomagban, korlátozott kerettel érhető el.",
+    "en": "The demo shows the best moments. On your own task the result may be more modest, and the newest model is often only in a paid plan with limited quota."
+   },
+   "kw": {
+    "hu": "új modell kipróbál teszt chatgpt claude gemini első lépés kezdő beszélgetés kérdez",
+    "en": "new model try test chatgpt claude gemini first step beginner chat ask"
+   }
+  },
+  "game": {
+   "d": 3,
+   "min": 240,
+   "cost": 2,
+   "code": 1,
+   "now": 0,
+   "ro": [
+    1,
+    0,
+    3,
+    1,
+    3,
+    3
+   ],
+   "was": {
+    "hu": "Egy játszható prototípushoz fejlesztő, grafikus és hetek munkája kellett.",
+    "en": "A playable prototype took a developer, an artist and weeks of work."
+   },
+   "catch": {
+    "hu": "Az egy promptból készült játék látványos, de törékeny: hibák és kiegyensúlyozatlan játékmenet marad benne. A többórás futás sok kreditet fogyaszt, és a videók a legjobb próbálkozást mutatják.",
+    "en": "A game from one prompt looks great but is fragile: bugs and unbalanced gameplay remain. Multi-hour runs burn a lot of credit, and the videos show the best attempt."
+   },
+   "kw": {
+    "hu": "játék játszható unreal godot unity prototípus szimulátor pálya",
+    "en": "game playable unreal godot unity prototype simulator level"
+   }
+  },
+  "scene3d": {
+   "d": 3,
+   "min": 180,
+   "cost": 1,
+   "code": 1,
+   "now": 0,
+   "ro": [
+    2,
+    1,
+    2,
+    1,
+    2,
+    3
+   ],
+   "was": {
+    "hu": "Egy 3D-jelenethez modellező, világosító és animátor kellett, napokon át.",
+    "en": "A 3D scene took a modeller, a lighter and an animator for days."
+   },
+   "catch": {
+    "hu": "A kódból épített jelenet közelről gyakran pontatlan. A motor és a kapcsolat beállítása több időt visz el, mint maga a generálás.",
+    "en": "A scene built from code is often imprecise up close. Setting up the engine and the connection takes longer than the generation itself."
+   },
+   "kw": {
+    "hu": "3d jelenet blender unreal látványterv bejárható épület modell animáció",
+    "en": "3d scene blender unreal visualisation walkable building model animation"
+   }
+  },
+  "codevid": {
+   "d": 3,
+   "min": 180,
+   "cost": 2,
+   "code": 1,
+   "now": 0,
+   "ro": [
+    1,
+    0,
+    2,
+    1,
+    3,
+    3
+   ],
+   "was": {
+    "hu": "Filmminőségű animációhoz VFX-csapat és renderfarm kellett.",
+    "en": "Film-quality animation took a VFX team and a render farm."
+   },
+   "catch": {
+    "hu": "Erős gép és hosszú renderidő kell. A látványos képek mögött sok iteráció áll, amit a videó nem mutat.",
+    "en": "You need a strong machine and long render times. Behind the impressive shots are many iterations the video does not show."
+   },
+   "kw": {
+    "hu": "videó kódból animáció render film effekt c++ ffmpeg mozgókép",
+    "en": "video from code animation render film effects c++ ffmpeg motion"
+   }
+  },
+  "cad": {
+   "d": 2,
+   "min": 60,
+   "cost": 1,
+   "code": 0,
+   "now": 1,
+   "ro": [
+    3,
+    2,
+    3,
+    2,
+    2,
+    2
+   ],
+   "was": {
+    "hu": "Egy egyedi alkatrészhez CAD-ben jártas mérnök és órák kellettek.",
+    "en": "A custom part took a CAD-trained engineer and hours."
+   },
+   "catch": {
+    "hu": "A méretek és tűrések ellenőrzése a te feladatod: a modell szép, de nem garantáltan gyártható vagy teherbíró. Terhelt alkatrészt mérnöki ellenőrzés nélkül ne használj.",
+    "en": "Checking dimensions and tolerances is your job: the model looks good but is not guaranteed to be manufacturable or load-bearing. Do not use a loaded part without an engineering check."
+   },
+   "kw": {
+    "hu": "alkatrész tervezés cad 3d nyomtatás konzol tartó gyártás mérnök step stl",
+    "en": "part design cad 3d printing bracket mount manufacturing engineer step stl"
+   }
+  },
+  "vidfilm": {
+   "d": 2,
+   "min": 120,
+   "cost": 2,
+   "code": 0,
+   "now": 1,
+   "ro": [
+    2,
+    0,
+    2,
+    2,
+    0,
+    3
+   ],
+   "was": {
+    "hu": "Egy rövidfilmhez stáb, szereplők, helyszín és utómunka kellett.",
+    "en": "A short film took a crew, actors, a location and post-production."
+   },
+   "catch": {
+    "hu": "A szereplők következetessége sok újragenerálást kíván, a kreditköltség gyorsan nő. A kész filmhez így is vágás, hang és zene kell.",
+    "en": "Keeping characters consistent takes many regenerations and credit costs rise quickly. A finished film still needs editing, sound and music."
+   },
+   "kw": {
+    "hu": "film rövidfilm anime videó tanszék bemutató imázsfilm toborzó szereplő jelenet",
+    "en": "film short anime video department showcase promo recruiting character scene"
+   }
+  },
+  "ad": {
+   "d": 2,
+   "min": 60,
+   "cost": 2,
+   "code": 0,
+   "now": 1,
+   "ro": [
+    0,
+    0,
+    1,
+    3,
+    0,
+    3
+   ],
+   "was": {
+    "hu": "Egy termékreklámhoz ügynökség, fotós és forgatás kellett.",
+    "en": "A product ad took an agency, a photographer and a shoot."
+   },
+   "catch": {
+    "hu": "A termék részletei (logó, felirat) torzulhatnak. Márkás anyagnál minden képkockát ellenőrizni kell, és a felhasználási jogokat is tisztázni.",
+    "en": "Product details (logo, lettering) can distort. For branded material every frame needs checking, and usage rights need clearing."
+   },
+   "kw": {
+    "hu": "reklám hirdetés termék marketing plakát kampány közösségi média",
+    "en": "ad advert product marketing poster campaign social media"
+   }
+  },
+  "computer": {
+   "d": 1,
+   "min": 20,
+   "cost": 1,
+   "code": 0,
+   "now": 0,
+   "ro": [
+    2,
+    2,
+    2,
+    3,
+    2,
+    1
+   ],
+   "was": {
+    "hu": "Az ismétlődő gépi munkához makró, szkript vagy asszisztens kellett.",
+    "en": "Repetitive computer work took macros, scripts or an assistant."
+   },
+   "catch": {
+    "hu": "A gépkezelő ügynök mindent lát, amit te: érzékeny adatoknál légy óvatos. Hibázhat, ezért a visszafordíthatatlan lépéseket magad hagyd jóvá. Elérhetősége platform- és csomagfüggő.",
+    "en": "A computer-use agent sees everything you see: be careful with sensitive data. It can make mistakes, so approve irreversible steps yourself. Availability depends on platform and plan."
+   },
+   "kw": {
+    "hu": "számítógép vezérlés automatizál adminisztráció táblázat e-mail űrlap rutin ügynök",
+    "en": "computer control automate admin spreadsheet email form routine agent"
+   }
+  },
+  "live": {
+   "d": 1,
+   "min": 10,
+   "cost": 1,
+   "code": 0,
+   "now": 1,
+   "ro": [
+    3,
+    1,
+    3,
+    2,
+    1,
+    1
+   ],
+   "was": {
+    "hu": "Valós idejű, látó és halló segítő nem létezett: szakértőnek vagy tolmácsnak kellett a helyszínen lennie.",
+    "en": "A real-time helper that sees and hears did not exist: an expert or interpreter had to be on site."
+   },
+   "catch": {
+    "hu": "Zajban és gyenge hálózaton romlik. Amit a kamera lát, az a szolgáltatóhoz kerül, és a modell tévedhet abban, amit lát.",
+    "en": "It degrades in noise and on weak networks. What the camera sees goes to the provider, and the model can be wrong about what it sees."
+   },
+   "kw": {
+    "hu": "élő hang kamera beszélgetés tolmács nyelvtanulás labor segítő korrepetál",
+    "en": "live voice camera conversation interpreter language learning lab helper tutor"
+   }
+  },
+  "bench": {
+   "d": 1,
+   "min": 45,
+   "cost": 1,
+   "code": 0,
+   "now": 1,
+   "ro": [
+    1,
+    3,
+    1,
+    2,
+    3,
+    0
+   ],
+   "was": {
+    "hu": "Modellek összehasonlításához kutatócsoport és mérőkészlet kellett.",
+    "en": "Comparing models took a research group and a benchmark suite."
+   },
+   "catch": {
+    "hu": "Egy-két feladat nem mérés: a tesztelő ízlése és a szerencse is benne van. A saját feladatodon mérj, többször.",
+    "en": "One or two tasks are not a measurement: the tester's taste and luck are in it. Measure on your own task, several times."
+   },
+   "kw": {
+    "hu": "összehasonlít melyik modell jobb teszt mérés választás beszerzés",
+    "en": "compare which model better test measure choose procurement"
+   }
+  },
+  "local": {
+   "d": 2,
+   "min": 60,
+   "cost": 0,
+   "code": 1,
+   "now": 0,
+   "ro": [
+    1,
+    3,
+    2,
+    2,
+    3,
+    0
+   ],
+   "was": {
+    "hu": "Saját nyelvi modellhez szerverterem és gépi tanulási csapat kellett.",
+    "en": "Your own language model took a server room and a machine-learning team."
+   },
+   "catch": {
+    "hu": "A helyi modell gyengébb a csúcsmodelleknél, és erős gép kell hozzá (memória, videokártya). A kis modellek magyarul bizonytalanabbak.",
+    "en": "A local model is weaker than the frontier ones and needs a strong machine (memory, GPU). Small models are less reliable in Hungarian."
+   },
+   "kw": {
+    "hu": "helyi saját gép offline érzékeny adat nyílt modell bizalmas adatvédelem",
+    "en": "local own machine offline sensitive data open model confidential privacy"
+   }
+  },
+  "agentdev": {
+   "d": 2,
+   "min": 90,
+   "cost": 1,
+   "code": 1,
+   "now": 0,
+   "ro": [
+    0,
+    2,
+    2,
+    1,
+    3,
+    0
+   ],
+   "was": {
+    "hu": "Egy fejlesztő egy feladaton dolgozott; a párhuzamos munkához csapat kellett.",
+    "en": "One developer worked on one task; parallel work took a team."
+   },
+   "catch": {
+    "hu": "Az ügynök gyorsan ír sok kódot, de felülvizsgálat nélkül hibát és biztonsági rést is. A módszer fegyelmet kíván: teszt, átnézés, kis lépések.",
+    "en": "The agent writes a lot of code fast, but without review also bugs and security holes. The method needs discipline: tests, review, small steps."
+   },
+   "kw": {
+    "hu": "fejlesztés kód ügynök programozás munkafolyamat claude code codex github",
+    "en": "development code agent programming workflow claude code codex github"
+   }
+  },
+  "app": {
+   "d": 1,
+   "min": 30,
+   "cost": 0,
+   "code": 0,
+   "now": 1,
+   "ro": [
+    2,
+    1,
+    3,
+    2,
+    3,
+    2
+   ],
+   "was": {
+    "hu": "Egy működő weboldalhoz fejlesztő és napok kellettek.",
+    "en": "A working website took a developer and days."
+   },
+   "catch": {
+    "hu": "A demó hamar kész, az éles üzem nem: belépés, adatvédelem és karbantartás külön munka.",
+    "en": "The demo is quick, production is not: sign-in, data protection and maintenance are separate work."
+   },
+   "kw": {
+    "hu": "weboldal alkalmazás app dashboard kalkulátor honlap űrlap eszköz",
+    "en": "website application app dashboard calculator homepage form tool"
+   }
+  },
+  "see": {
+   "d": 1,
+   "min": 15,
+   "cost": 0,
+   "code": 0,
+   "now": 1,
+   "ro": [
+    3,
+    3,
+    2,
+    1,
+    1,
+    1
+   ],
+   "was": {
+    "hu": "Kép-, hang- és videóelemzéshez külön célszoftver és szakember kellett.",
+    "en": "Image, audio and video analysis took dedicated software and a specialist."
+   },
+   "catch": {
+    "hu": "Apró részletekben (számok, kis betűk) magabiztosan tévedhet. Fontos adatot mindig ellenőrizz az eredetiben.",
+    "en": "It can be confidently wrong on small details (numbers, fine print). Always check important data in the original."
+   },
+   "kw": {
+    "hu": "kép videó hang elemzés felismerés ábra mérési jegyzőkönyv leírás átirat",
+    "en": "image video audio analysis recognition figure lab report description transcript"
+   }
+  },
+  "robot": {
+   "d": 3,
+   "min": 240,
+   "cost": 2,
+   "code": 1,
+   "now": 0,
+   "ro": [
+    2,
+    3,
+    2,
+    2,
+    2,
+    0
+   ],
+   "was": {
+    "hu": "Robotos kísérlethez labor és drága hardver kellett.",
+    "en": "A robotics experiment took a lab and expensive hardware."
+   },
+   "catch": {
+    "hu": "A videók válogatott felvételek. A valódi robothoz hardver, biztonságos terület és sok hangolás kell; szimulátorban érdemes kezdeni.",
+    "en": "The videos are selected takes. A real robot needs hardware, a safe area and a lot of tuning; start in a simulator."
+   },
+   "kw": {
+    "hu": "robot drón humanoid szimulátor önvezető autonóm isaac ros",
+    "en": "robot drone humanoid simulator self-driving autonomous isaac ros"
+   }
+  },
+  "sci": {
+   "d": 2,
+   "min": 60,
+   "cost": 0,
+   "code": 0,
+   "now": 1,
+   "ro": [
+    2,
+    3,
+    2,
+    1,
+    0,
+    0
+   ],
+   "was": {
+    "hu": "Egy friss eredmény megértéséhez a szakterület ismerete és hetek olvasása kellett.",
+    "en": "Understanding a fresh result took domain knowledge and weeks of reading."
+   },
+   "catch": {
+    "hu": "A címek többet ígérnek, mint a cikk. Nézd meg, mit bizonyítottak valójában, és ki ellenőrizte függetlenül.",
+    "en": "Headlines promise more than the paper. Check what was actually proved and who verified it independently."
+   },
+   "kw": {
+    "hu": "tudomány kutatás cikk bizonyítás matematika eredmény publikáció szakirodalom",
+    "en": "science research paper proof mathematics result publication literature"
+   }
+  },
+  "music": {
+   "d": 1,
+   "min": 15,
+   "cost": 0,
+   "code": 0,
+   "now": 1,
+   "ro": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    3
+   ],
+   "was": {
+    "hu": "Egy zeneszámhoz zeneszerző, zenészek és stúdió kellett.",
+    "en": "A track took a composer, musicians and a studio."
+   },
+   "catch": {
+    "hu": "A felhasználási jogok csomagfüggők, a számok hamar sablonossá válnak, és ismert előadók utánzása jogi kockázat.",
+    "en": "Usage rights depend on the plan, tracks soon sound formulaic, and imitating known artists is a legal risk."
+   },
+   "kw": {
+    "hu": "zene dal szignál aláfestés induló hang",
+    "en": "music song jingle soundtrack anthem audio"
+   }
+  },
+  "imgedit": {
+   "d": 1,
+   "min": 15,
+   "cost": 0,
+   "code": 0,
+   "now": 1,
+   "ro": [
+    1,
+    0,
+    1,
+    1,
+    0,
+    3
+   ],
+   "was": {
+    "hu": "A pontos retushoz Photoshop-tudás és órák kellettek.",
+    "en": "Precise retouching took Photoshop skills and hours."
+   },
+   "catch": {
+    "hu": "Arcoknál és szövegnél finoman torzíthat. Valós személy képét csak a beleegyezésével szerkeszd.",
+    "en": "It can subtly distort faces and text. Edit a real person's picture only with their consent."
+   },
+   "kw": {
+    "hu": "kép szerkesztés fotó retus háttér plakát illusztráció réteg",
+    "en": "image editing photo retouch background poster illustration layer"
+   }
+  },
+  "roundup": {
+   "d": 1,
+   "min": 20,
+   "cost": 0,
+   "code": 0,
+   "now": 1,
+   "ro": [
+    1,
+    1,
+    1,
+    3,
+    1,
+    1
+   ],
+   "was": {
+    "hu": "A hét újdonságainak követése napi több óra olvasás volt.",
+    "en": "Keeping up with the week's news meant hours of reading a day."
+   },
+   "catch": {
+    "hu": "A körkép felszínes és hajlik a túlzásra. Amit hasznosnak látsz, azt az eredeti forrásban ellenőrizd.",
+    "en": "A roundup is shallow and leans towards hype. Verify what looks useful in the original source."
+   },
+   "kw": {
+    "hu": "hírek összefoglaló körkép heti újdonság tájékozódás",
+    "en": "news summary roundup weekly what's new overview"
+   }
+  }
  },
  "paths": {
-  "start": {"hu": "Első lépések, kód nélkül", "en": "First steps, no code", "dhu": "A tájékozódástól a saját összehasonlító tesztig.", "den": "From getting oriented to your own comparison test.", "steps": ["roundup", "try", "see", "live", "bench"]},
-  "video": {"hu": "Első AI-videóm", "en": "My first AI video", "dhu": "Képtől és zenétől a rövidfilmig és a kódból készült animációig.", "den": "From image and music to a short film and animation from code.", "steps": ["imgedit", "music", "vidfilm", "ad", "codevid"]},
-  "agent": {"hu": "Első ügynököm", "en": "My first agent", "dhu": "A gépkezeléstől a hosszú, önálló futásig.", "den": "From computer use to a long autonomous run.", "steps": ["computer", "app", "agentdev", "bench", "game"]},
-  "make": {"hu": "3D és gyártás", "en": "3D and making", "dhu": "A nyomtatható alkatrésztől a robotszimulációig.", "den": "From a printable part to a robot simulation.", "steps": ["cad", "scene3d", "codevid", "game", "robot"]},
-  "research": {"hu": "Kutatói út", "en": "Researcher's path", "dhu": "Eredmények követése, mérés, helyi modell, szimuláció.", "den": "Following results, measuring, local models, simulation.", "steps": ["sci", "see", "bench", "local", "robot"]}
+  "start": {
+   "hu": "Első lépések, kód nélkül",
+   "en": "First steps, no code",
+   "dhu": "A tájékozódástól a saját összehasonlító tesztig.",
+   "den": "From getting oriented to your own comparison test.",
+   "steps": [
+    "roundup",
+    "try",
+    "see",
+    "live",
+    "bench"
+   ]
+  },
+  "video": {
+   "hu": "Első AI-videóm",
+   "en": "My first AI video",
+   "dhu": "Képtől és zenétől a rövidfilmig és a kódból készült animációig.",
+   "den": "From image and music to a short film and animation from code.",
+   "steps": [
+    "imgedit",
+    "music",
+    "vidfilm",
+    "ad",
+    "codevid"
+   ]
+  },
+  "agent": {
+   "hu": "Első ügynököm",
+   "en": "My first agent",
+   "dhu": "A gépkezeléstől a hosszú, önálló futásig.",
+   "den": "From computer use to a long autonomous run.",
+   "steps": [
+    "computer",
+    "app",
+    "agentdev",
+    "bench",
+    "game"
+   ]
+  },
+  "make": {
+   "hu": "3D és gyártás",
+   "en": "3D and making",
+   "dhu": "A nyomtatható alkatrésztől a robotszimulációig.",
+   "den": "From a printable part to a robot simulation.",
+   "steps": [
+    "cad",
+    "scene3d",
+    "codevid",
+    "game",
+    "robot"
+   ]
+  },
+  "research": {
+   "hu": "Kutatói út",
+   "en": "Researcher's path",
+   "dhu": "Eredmények követése, mérés, helyi modell, szimuláció.",
+   "den": "Following results, measuring, local models, simulation.",
+   "steps": [
+    "sci",
+    "see",
+    "bench",
+    "local",
+    "robot"
+   ]
+  }
  },
  "tg": {
-  "chat": {"hu": "Csevegő és asszisztens", "en": "Chat and assistant", "t": ["chatgpt", "claude", "gemini", "aistudio", "skydive", "voiceapp"]},
-  "dev": {"hu": "Ügynök és fejlesztés", "en": "Agents and development", "t": ["codex", "ccode", "oaiapi", "mcp", "github", "n8n", "firecrawl", "vm", "cpp", "ffmpeg", "three", "lean"]},
-  "d3": {"hu": "3D, játékmotor és CAD", "en": "3D, game engines and CAD", "t": ["builds3d", "ue", "unity", "godot", "blender", "bmcp", "tripo", "metahuman", "polyhaven", "houdini", "voyager", "kicad", "slicer", "aura"]},
-  "video": {"hu": "Videó", "en": "Video", "t": ["flow", "higgs", "kling", "dreamina", "seedance", "happywan", "musev", "davinci", "ae"]},
-  "image": {"hu": "Kép", "en": "Image", "t": ["nb3", "openart", "ps"]},
-  "audio": {"hu": "Zene és hang", "en": "Music and audio", "t": ["flowmusic", "suno", "lyria"]},
-  "local": {"hu": "Helyi és nyílt modellek", "en": "Local and open models", "t": ["lmstudio", "llamacpp", "hf", "runpod"]},
-  "hw": {"hu": "Hardver", "en": "Hardware", "t": ["printer", "scan3d", "webcam", "mac"]},
-  "robot": {"hu": "Robotika", "en": "Robotics", "t": ["unitreers", "isaac", "ros"]},
-  "src": {"hu": "Forrás", "en": "Source", "t": ["paper"]}
+  "chat": {
+   "hu": "Csevegő és asszisztens",
+   "en": "Chat and assistant",
+   "t": [
+    "chatgpt",
+    "claude",
+    "gemini",
+    "aistudio",
+    "skydive",
+    "voiceapp"
+   ]
+  },
+  "dev": {
+   "hu": "Ügynök és fejlesztés",
+   "en": "Agents and development",
+   "t": [
+    "codex",
+    "ccode",
+    "oaiapi",
+    "mcp",
+    "github",
+    "n8n",
+    "firecrawl",
+    "vm",
+    "cpp",
+    "ffmpeg",
+    "three",
+    "lean",
+    "antigravity"
+   ]
+  },
+  "d3": {
+   "hu": "3D, játékmotor és CAD",
+   "en": "3D, game engines and CAD",
+   "t": [
+    "builds3d",
+    "ue",
+    "unity",
+    "godot",
+    "blender",
+    "bmcp",
+    "tripo",
+    "metahuman",
+    "polyhaven",
+    "houdini",
+    "voyager",
+    "kicad",
+    "slicer",
+    "aura",
+    "cuprio"
+   ]
+  },
+  "video": {
+   "hu": "Videó",
+   "en": "Video",
+   "t": [
+    "flow",
+    "higgs",
+    "kling",
+    "dreamina",
+    "seedance",
+    "happywan",
+    "musev",
+    "davinci",
+    "ae"
+   ]
+  },
+  "image": {
+   "hu": "Kép",
+   "en": "Image",
+   "t": [
+    "nb3",
+    "openart",
+    "ps"
+   ]
+  },
+  "audio": {
+   "hu": "Zene és hang",
+   "en": "Music and audio",
+   "t": [
+    "flowmusic",
+    "suno",
+    "lyria",
+    "voicestudio"
+   ]
+  },
+  "local": {
+   "hu": "Helyi és nyílt modellek",
+   "en": "Local and open models",
+   "t": [
+    "lmstudio",
+    "llamacpp",
+    "hf",
+    "runpod"
+   ]
+  },
+  "hw": {
+   "hu": "Hardver",
+   "en": "Hardware",
+   "t": [
+    "printer",
+    "scan3d",
+    "webcam",
+    "mac"
+   ]
+  },
+  "robot": {
+   "hu": "Robotika",
+   "en": "Robotics",
+   "t": [
+    "unitreers",
+    "isaac",
+    "ros"
+   ]
+  },
+  "src": {
+   "hu": "Forrás",
+   "en": "Source",
+   "t": [
+    "paper"
+   ]
+  }
  },
- "free": ["ue", "unity", "godot", "blender", "bmcp", "three", "cpp", "ffmpeg", "polyhaven", "davinci", "slicer", "lmstudio", "llamacpp", "hf", "n8n", "lean", "kicad", "mcp", "github", "ros", "vm", "paper"]
+ "free": [
+  "ue",
+  "unity",
+  "godot",
+  "blender",
+  "bmcp",
+  "three",
+  "cpp",
+  "ffmpeg",
+  "polyhaven",
+  "davinci",
+  "slicer",
+  "lmstudio",
+  "llamacpp",
+  "hf",
+  "n8n",
+  "lean",
+  "kicad",
+  "mcp",
+  "github",
+  "ros",
+  "vm",
+  "paper"
+ ]
 }

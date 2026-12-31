@@ -1,111 +1,16 @@
 {
-"pZJz9nFCuo0": {
-"w": 333
-},
-"eugYyyPykKk": {
-"w": 176,
-"wl": [
-"A kész jelenet, kommentár nélkül",
-"The finished scene, without commentary"
-],
-"f": [
-"Egy kétperces 4K film renderelése 15 000 dolláros videokártyán 20 órát vett igénybe; az Astra első változata 3 óra alatt, visszajelzés nélkül készült.",
-"Rendering a two-minute 4K film took 20 hours on a $15,000 graphics card; Astra's first version took 3 hours with no feedback."
+"VCnNNRZGwJc": {
+"w": 257,
+"c": [
+"A készítő szerint nem tökéletes: sok klip még bizonytalan.",
+"Per the creator it is not perfect: many clips are still wonky."
 ]
+},
+"d_KvEkAH-ag": {
+"w": 101
 },
 "dzVDiVgF9XU": {
 "w": 36
-},
-"WvKLGnkqkkc": {
-"w": 378,
-"wl": [
-"Ugyanaz a jelenet más asztallal és világítással",
-"The same scene with a different desk and lighting"
-],
-"c": [
-"Nem minden sikerül elsőre: az egyik klip generálása hibára fut.",
-"Not everything works on the first try: one clip fails to generate."
-]
-},
-"lsSZnc4SFS8": {
-"w": 139,
-"wl": [
-"„Leesett az állam”: az első eredmény",
-"“A jaw drop”: the first result"
-],
-"c": [
-"Az egyik feladat a készítő szerint nem sikerült.",
-"Per the creator, one task failed."
-],
-"f": [
-"A Fable két órát dolgozott az eredményen; API-áron ez akár 70 dollár is lehet.",
-"Fable took two hours for the result; at API prices that could cost up to $70."
-]
-},
-"04MpTEsSTHE": {
-"w": 51
-},
-"OvlxQGTuwow": {
-"w": 113,
-"c": [
-"A hibaarány 28%-ról csak mintegy 23%-ra javult: továbbra is gyakran hibázik.",
-"The failure rate improved only from 28% to about 23%: it still fails often."
-],
-"f": [
-"A modell nehéz feladatokon önállóan akár 24 órán át dolgozik.",
-"The model can work autonomously on difficult tasks for up to 24 hours."
-]
-},
-"rULRmRt6UT0": {
-"w": 190,
-"wl": [
-"Hol találod a Persistent módot",
-"Where to find Persistent mode"
-],
-"f": [
-"Az Astra az egyik munkán Persistent módban majdnem 48 órát dolgozott.",
-"On one job Astra worked for almost 48 hours in Persistent mode."
-]
-},
-"CWDVGdsoUlE": {
-"w": 442,
-"wl": [
-"Kódoló ügynökök közvetlenül a szerkesztőben",
-"Coding agents directly in the editor"
-]
-},
-"26Tp2ACyhsw": {
-"w": 1063,
-"wl": [
-"A kedvenc teszt: keresd a békát",
-"The favourite test: find the frog"
-]
-},
-"6X8fgDmwF68": {
-"f": [
-"A készítő 24 órán át futtatta az Opus 5.6-ot; csak a videókra körülbelül 600 dollárt költött.",
-"The creator ran Opus 5.6 for 24 hours and spent around $600 on videos alone."
-]
-},
-"cBf_vImVP10": {
-"w": 366,
-"wl": [
-"Mennyibe kerül?",
-"What does it cost?"
-],
-"f": [
-"A készítő számítása szerint egy óra élő, videós használat körülbelül 4,20 dollár.",
-"By the creator's calculation one hour of live use with video is about $4.20."
-]
-},
-"HvfY1vjP0EQ": {
-"w": 424
-},
-"BaziSXv2xqE": {
-"f": [
-"A videó szerint a funkció a legalább havi 100 dolláros Pro csomagban érhető el.",
-"Per the video, the feature is available to those paying at least $100 a month for Pro."
-]
 },
 "_pCSCiFnKPg": {
 "w": 71,
@@ -116,292 +21,6 @@
 "f": [
 "Három felvétel 1080p-ben összesen körülbelül 300 kredit.",
 "Three takes in 1080p came to around 300 credits in total."
-]
-},
-"pcAHBLaR3jY": {
-"w": 15
-},
-"EgxSL5SyuW8": {
-"w": 81,
-"wl": [
-"Kész a 45 perces futás eredménye",
-"The result of the 45-minute run"
-],
-"f": [
-"Az egyórás futás 45 perc 24 másodperc után fejeződött be.",
-"The one-hour run finished after 45 minutes and 24 seconds."
-]
-},
-"exJn2LHEk0I": {
-"w": 338,
-"wl": [
-"Kész a videó, emberi beavatkozás nélkül",
-"The video is done, with no human input"
-],
-"f": [
-"A készítő a ChatGPT 200 dolláros csomagját használta; a Claude-os mozgógrafika a csomagja mintegy 0,1–0,2%-át fogyasztotta.",
-"The creator used the $200 ChatGPT tier; the Claude motion graphics used roughly 0.1–0.2% of the plan."
-]
-},
-"DqJv5m-Tr6s": {
-"w": 53
-},
-"mzD8iCQcUpM": {
-"w": 1196,
-"wl": [
-"Játék közben: a kész lövöldözős játék",
-"Playing the finished shooter"
-]
-},
-"bhfZ-GUJEI4": {
-"w": 55,
-"wl": [
-"Az eredmény megosztható ChatGPT-oldalként",
-"Sharing the result as a ChatGPT site"
-]
-},
-"ezKv7ToxU60": {
-"w": 398,
-"c": [
-"Egy nehéz feladatot az Opus 5.6 ötből három próbálkozásra oldott meg, lassan működő eredménnyel.",
-"On one hard task Opus 5.6 succeeded in three of five attempts, with a slow result."
-]
-},
-"8lfNEwiC9z0": {
-"w": 1169
-},
-"_mWaFIeaLiU": {
-"w": 1333,
-"wl": [
-"Ruhacsere valós időben, 11 GB VRAM alatt",
-"Real-time outfit change under 11 GB of VRAM"
-]
-},
-"4dgCIiKzS8Q": {
-"w": 544,
-"wl": [
-"Tipp: elég a közepes erőfeszítés",
-"Tip: medium effort is enough"
-],
-"c": [
-"A készítő szerint a modell valamivel többet hallucinál, mint az előző verzió.",
-"Per the creator the model hallucinates a little more than the previous version."
-]
-},
-"pKEOzURle-Q": {
-"w": 503
-},
-"VCnNNRZGwJc": {
-"w": 257,
-"c": [
-"A készítő szerint nem tökéletes: sok klip még bizonytalan.",
-"Per the creator it is not perfect: many clips are still wonky."
-]
-},
-"OZWVFQt2qSo": {
-"c": [
-"A készítő legnagyobb gondja az Opus 5.6-tal a sablonos szövegstílus visszatérése.",
-"The creator's biggest issue with Opus 5.6 is the return of its formulaic writing style."
-]
-},
-"uf8sZEyiwi0": {
-"w": 137,
-"wl": [
-"50 perc, a 200 dolláros csomag 2%-a",
-"50 minutes, 2% of the $200 plan"
-],
-"c": [
-"A példák többsége böngészőben, Three.js-ben fut, nem valódi játékmotorban.",
-"Most examples run in the browser with Three.js, not in a real engine."
-],
-"f": [
-"Az egyik jelenet 50 perc alatt készült, a 200 dolláros csomag 2%-ából; az Unreal-változat 12 órát vett igénybe.",
-"One scene was built in 50 minutes using 2% of the $200 plan; the Unreal version took 12 hours."
-]
-},
-"RsK_2eLVZH8": {
-"w": 420,
-"wl": [
-"A Kimi K3.1 Pro otthon nem futtatható",
-"Kimi K3.1 Pro cannot be run at home"
-],
-"c": [
-"A Kimi K3.1 Pro otthoni gépen nem futtatható, csak gépfürtön.",
-"Kimi K3.1 Pro cannot be run on a home machine, only on a cluster."
-]
-},
-"Xv5DXXUBnNQ": {
-"w": 353,
-"wl": [
-"Több mint 125 napnyi ügynökmunka, nyílt forráskóddal",
-"Over 125 days of agent work, open-sourced"
-]
-},
-"IrGmvFWh3MU": {
-"w": 88,
-"wl": [
-"A készítő szerint 2027 a robotika éve lesz",
-"Per the creator, 2027 will be the year of robotics"
-]
-},
-"9zoRW_BlQxM": {
-"w": 52,
-"wl": [
-"A döntő: 18 ezredmásodperc döntött",
-"The final: decided by 18 milliseconds"
-]
-},
-"OdyRCvcYy9g": {
-"w": 382,
-"wl": [
-"Egy prompt: szörny rombol le egy épületet",
-"One prompt: a monster destroys a building"
-]
-},
-"uqX26yYzI4E": {
-"w": 745,
-"wl": [
-"Elkészültek a hősök",
-"All the heroes are created"
-],
-"c": [
-"A kézzel készített karaktereket és felszerelést az ügynök nem tudta követni.",
-"The agent could not keep track of the manually created characters and equipment."
-],
-"f": [
-"12 milliárd token, közel 6500 dollár értékben; majdnem két hét munka, és ez a kör önmagában több mint 14 000 dollárra becsülhető.",
-"12 billion tokens worth almost $6,500; nearly two weeks of work, with this round alone estimated at more than $14,000."
-]
-},
-"RI8jiECUzgU": {
-"f": [
-"Az egyik bemutatott videó teljesen kódból készült, valamivel több mint 2 óra alatt, 23 dollárból.",
-"One featured video was made entirely with code in just over 2 hours for $23."
-]
-},
-"U-h2B8L5haQ": {
-"w": 836,
-"wl": [
-"Élő SVG-szerkesztés",
-"Live SVG editing"
-]
-},
-"nBIWhEUmnzw": {
-"w": 391,
-"wl": [
-"Mit készített az Opus 5.6?",
-"What Opus 5.6 made"
-]
-},
-"QGLhGmQEAFQ": {
-"f": [
-"A készítő havi 500 reálos csomagot használt, és a heti Codex-keretét teljesen kimerítette.",
-"The creator used a 500-real-per-month plan and fully used up the weekly Codex limit."
-]
-},
-"9Ht963aWFLk": {
-"w": 154,
-"wl": [
-"Az egyórás változat indítása",
-"Starting the one-hour version"
-]
-},
-"PFJg8_-cTds": {
-"w": 803,
-"wl": [
-"Percek alatt borultak fel kutatási programok",
-"Research programs disrupted within minutes"
-]
-},
-"d_KvEkAH-ag": {
-"w": 101
-},
-"Ghu6Od2nCuA": {
-"w": 1104
-},
-"WRarB-E3Yyw": {
-"w": 24
-},
-"lSPiaRaM8wI": {
-"c": [
-"A szimuláció maga jelzi apró betűvel, hogy nem ellenőrzött.",
-"The simulation itself says in small print that it is unverified."
-],
-"f": [
-"Az egyik feladat majdnem 6 órát vett igénybe.",
-"One task took almost 6 hours."
-]
-},
-"UYVDOcW9WvE": {
-"w": 275,
-"f": [
-"Az egyik videómodellnél 15 másodperc körülbelül 3 dollár.",
-"With one of the video models, 15 seconds cost around $3."
-]
-},
-"nZ7w6HxRoNU": {
-"w": 725
-},
-"i-dwTuumiPA": {
-"w": 58
-},
-"C4vfiHGT9wY": {
-"w": 588,
-"wl": [
-"34 millió sípolásból összerakott dal",
-"A song layered from 34 million beeps"
-]
-},
-"CMvTSpcg4XE": {
-"w": 103,
-"wl": [
-"Négy óra és 546 dollár az Opus 5.6-tal",
-"Four hours and $546 with Opus 5.6"
-],
-"f": [
-"Az Opus 5.6 négy órát dolgozott az animáción, több mint 500 dollár API-kreditért.",
-"Opus 5.6 worked four hours on the animation for over $500 in API credits."
-]
-},
-"suIHOhNhgao": {
-"w": 122,
-"wl": [
-"A Skydive elindul a ChatGPT-alkalmazásból",
-"Skydive starts from the ChatGPT app"
-],
-"f": [
-"A bemutató szerint az ilyen feladatok egy embernek körülbelül 2 órát vesznek igénybe.",
-"Per the demo, tasks like these take a human about 2 hours."
-]
-},
-"pUzeGR2NJQc": {
-"w": 35,
-"wl": [
-"A T800 méretei",
-"The T800's dimensions"
-]
-},
-"JZEhiOPv0Fs": {
-"w": 299
-},
-"UpYEYiMtwP4": {
-"f": [
-"Az egyik futás valamivel több mint 33 órát vett igénybe.",
-"One run took a little over 33 hours."
-]
-},
-"-V4VI0UIfO0": {
-"w": 500,
-"wl": [
-"Az 1966-ban leégett épület újraalkotása",
-"Recreating a building destroyed by fire in 1966"
-]
-},
-"fUG4HaMqnek": {
-"w": 116,
-"wl": [
-"Kitalálta: Isaac Newton",
-"It guessed: Isaac Newton"
 ]
 },
 "16DEaqVG92U": {
@@ -419,50 +38,28 @@
 "$3.9 was spent on 3D models and textures."
 ]
 },
-"tLhUSE2WWaw": {
-"w": 1319,
-"c": [
-"A készítő szerint az eredmény helyenként gyenge; a modell még előzetes változat.",
-"Per the creator the results are lacklustre in places; the model is still a preview."
-],
-"f": [
-"A teljes tesztsor API-n keresztül 6,67 dollárba került.",
-"The whole test run cost $6.67 through the API."
-]
-},
-"38rFcKcgNPA": {
-"w": 731,
-"wl": [
-"Tipp lassabb gépre: kevesebb vázlattoken",
-"Tip for slower machines: fewer draft tokens"
-],
-"c": [
-"Nagyon hosszú, 320 000 tokenes szövegnél az első token körülbelül másfél perc után érkezett.",
-"With a very long, 320,000-token text the first token took about a minute and a half to arrive."
-]
-},
 "8uLH3ik23T0": {
 "w": 333
 },
-"Fe1KhJWR-UI": {
-"w": 159,
+"i-dwTuumiPA": {
+"w": 58
+},
+"EgxSL5SyuW8": {
+"w": 81,
 "wl": [
-"Amikor a prototípus mindenkit meggyőz",
-"When the prototype convinces the room"
+"Kész a 45 perces futás eredménye",
+"The result of the 45-minute run"
+],
+"f": [
+"Az egyórás futás 45 perc 24 másodperc után fejeződött be.",
+"The one-hour run finished after 45 minutes and 24 seconds."
 ]
 },
-"yoMTeGlYce4": {
-"w": 59,
+"9zoRW_BlQxM": {
+"w": 52,
 "wl": [
-"A készítő szerint a Fable 5.2 ezt nem tudta megcsinálni",
-"Per the creator, Fable 5.2 could not do this"
-]
-},
-"gTyzGrtjL8Y": {
-"w": 15,
-"wl": [
-"Megmutatja a telefonnak, mivel akadt el",
-"Showing the phone what the trouble is"
+"A döntő: 18 ezredmásodperc döntött",
+"The final: decided by 18 milliseconds"
 ]
 },
 "6ElQPt1Oxo4": {
@@ -480,6 +77,163 @@
 "The runs were covered by the creator's $100 subscription."
 ]
 },
+"yoMTeGlYce4": {
+"w": 59,
+"wl": [
+"A készítő szerint a Fable 5.2 ezt nem tudta megcsinálni",
+"Per the creator, Fable 5.2 could not do this"
+]
+},
+"9Ht963aWFLk": {
+"w": 154,
+"wl": [
+"Az egyórás változat indítása",
+"Starting the one-hour version"
+]
+},
+"OvlxQGTuwow": {
+"w": 113,
+"c": [
+"A hibaarány 28%-ról csak mintegy 23%-ra javult: továbbra is gyakran hibázik.",
+"The failure rate improved only from 28% to about 23%: it still fails often."
+],
+"f": [
+"A modell nehéz feladatokon önállóan akár 24 órán át dolgozik.",
+"The model can work autonomously on difficult tasks for up to 24 hours."
+]
+},
+"Fe1KhJWR-UI": {
+"w": 159,
+"wl": [
+"Amikor a prototípus mindenkit meggyőz",
+"When the prototype convinces the room"
+]
+},
+"QGLhGmQEAFQ": {
+"f": [
+"A készítő havi 500 reálos csomagot használt, és a heti Codex-keretét teljesen kimerítette.",
+"The creator used a 500-real-per-month plan and fully used up the weekly Codex limit."
+]
+},
+"dQTjQca72to": {
+"w": 519
+},
+"kQf7sUyjQ_o": {
+"w": 17,
+"wl": [
+"A ló: 95 000 csúcspont 28 csonton",
+"The horse: 95,000 vertices on 28 bones"
+]
+},
+"bhfZ-GUJEI4": {
+"w": 55,
+"wl": [
+"Az eredmény megosztható ChatGPT-oldalként",
+"Sharing the result as a ChatGPT site"
+]
+},
+"WRarB-E3Yyw": {
+"w": 24
+},
+"6X8fgDmwF68": {
+"f": [
+"A készítő 24 órán át futtatta az Opus 5.6-ot; csak a videókra körülbelül 600 dollárt költött.",
+"The creator ran Opus 5.6 for 24 hours and spent around $600 on videos alone."
+]
+},
+"OZWVFQt2qSo": {
+"c": [
+"A készítő legnagyobb gondja az Opus 5.6-tal a sablonos szövegstílus visszatérése.",
+"The creator's biggest issue with Opus 5.6 is the return of its formulaic writing style."
+]
+},
+"CMvTSpcg4XE": {
+"w": 103,
+"wl": [
+"Négy óra és 546 dollár az Opus 5.6-tal",
+"Four hours and $546 with Opus 5.6"
+],
+"f": [
+"Az Opus 5.6 négy órát dolgozott az animáción, több mint 500 dollár API-kreditért.",
+"Opus 5.6 worked four hours on the animation for over $500 in API credits."
+]
+},
+"8lfNEwiC9z0": {
+"w": 1169
+},
+"4dgCIiKzS8Q": {
+"w": 544,
+"wl": [
+"Tipp: elég a közepes erőfeszítés",
+"Tip: medium effort is enough"
+],
+"c": [
+"A készítő szerint a modell valamivel többet hallucinál, mint az előző verzió.",
+"Per the creator the model hallucinates a little more than the previous version."
+]
+},
+"fUG4HaMqnek": {
+"w": 116,
+"wl": [
+"Kitalálta: Isaac Newton",
+"It guessed: Isaac Newton"
+]
+},
+"Ghu6Od2nCuA": {
+"w": 1104
+},
+"UpYEYiMtwP4": {
+"f": [
+"Az egyik futás valamivel több mint 33 órát vett igénybe.",
+"One run took a little over 33 hours."
+]
+},
+"CWDVGdsoUlE": {
+"w": 442,
+"wl": [
+"Kódoló ügynökök közvetlenül a szerkesztőben",
+"Coding agents directly in the editor"
+]
+},
+"RsK_2eLVZH8": {
+"w": 420,
+"wl": [
+"A Kimi K3.1 Pro otthon nem futtatható",
+"Kimi K3.1 Pro cannot be run at home"
+],
+"c": [
+"A Kimi K3.1 Pro otthoni gépen nem futtatható, csak gépfürtön.",
+"Kimi K3.1 Pro cannot be run on a home machine, only on a cluster."
+]
+},
+"cBf_vImVP10": {
+"w": 366,
+"wl": [
+"Mennyibe kerül?",
+"What does it cost?"
+],
+"f": [
+"A készítő számítása szerint egy óra élő, videós használat körülbelül 4,20 dollár.",
+"By the creator's calculation one hour of live use with video is about $4.20."
+]
+},
+"38rFcKcgNPA": {
+"w": 731,
+"wl": [
+"Tipp lassabb gépre: kevesebb vázlattoken",
+"Tip for slower machines: fewer draft tokens"
+],
+"c": [
+"Nagyon hosszú, 320 000 tokenes szövegnél az első token körülbelül másfél perc után érkezett.",
+"With a very long, 320,000-token text the first token took about a minute and a half to arrive."
+]
+},
+"RI8jiECUzgU": {
+"f": [
+"Az egyik bemutatott videó teljesen kódból készült, valamivel több mint 2 óra alatt, 23 dollárból.",
+"One featured video was made entirely with code in just over 2 hours for $23."
+]
+},
 "-NKUNYqDOvA": {
 "c": [
 "A hangsáv első változata nem lett jó, a lépések hangját javítani kellett.",
@@ -490,10 +244,180 @@
 "About ten and a half hours from first idea to finished picture; rendering would have taken around 14 hours on the creator's own PC (RTX 5070), so it ran on a rented machine."
 ]
 },
+"-FIY1MrDv-Y": {
+"w": 21,
+"wl": [
+"„Túl sok a szakzsargon”: élő visszajelzés",
+"“Way too much jargon”: live feedback"
+]
+},
+"04MpTEsSTHE": {
+"w": 51
+},
+"uf8sZEyiwi0": {
+"w": 137,
+"wl": [
+"50 perc, a 200 dolláros csomag 2%-a",
+"50 minutes, 2% of the $200 plan"
+],
+"c": [
+"A példák többsége böngészőben, Three.js-ben fut, nem valódi játékmotorban.",
+"Most examples run in the browser with Three.js, not in a real engine."
+],
+"f": [
+"Az egyik jelenet 50 perc alatt készült, a 200 dolláros csomag 2%-ából; az Unreal-változat 12 órát vett igénybe.",
+"One scene was built in 50 minutes using 2% of the $200 plan; the Unreal version took 12 hours."
+]
+},
+"lSPiaRaM8wI": {
+"c": [
+"A szimuláció maga jelzi apró betűvel, hogy nem ellenőrzött.",
+"The simulation itself says in small print that it is unverified."
+],
+"f": [
+"Az egyik feladat majdnem 6 órát vett igénybe.",
+"One task took almost 6 hours."
+]
+},
+"DqJv5m-Tr6s": {
+"w": 53
+},
+"wB6NWONP_Sw": {
+"w": 350,
+"wl": [
+"Az egyetlen modell, amelyik eltalálta",
+"The only model that nailed it"
+]
+},
+"26Tp2ACyhsw": {
+"w": 1063,
+"wl": [
+"A kedvenc teszt: keresd a békát",
+"The favourite test: find the frog"
+]
+},
+"exJn2LHEk0I": {
+"w": 338,
+"wl": [
+"Kész a videó, emberi beavatkozás nélkül",
+"The video is done, with no human input"
+],
+"f": [
+"A készítő a ChatGPT 200 dolláros csomagját használta; a Claude-os mozgógrafika a csomagja mintegy 0,1–0,2%-át fogyasztotta.",
+"The creator used the $200 ChatGPT tier; the Claude motion graphics used roughly 0.1–0.2% of the plan."
+]
+},
+"lsSZnc4SFS8": {
+"w": 139,
+"wl": [
+"„Leesett az állam”: az első eredmény",
+"“A jaw drop”: the first result"
+],
+"c": [
+"Az egyik feladat a készítő szerint nem sikerült.",
+"Per the creator, one task failed."
+],
+"f": [
+"A Fable két órát dolgozott az eredményen; API-áron ez akár 70 dollár is lehet.",
+"Fable took two hours for the result; at API prices that could cost up to $70."
+]
+},
+"Xv5DXXUBnNQ": {
+"w": 353,
+"wl": [
+"Több mint 125 napnyi ügynökmunka, nyílt forráskóddal",
+"Over 125 days of agent work, open-sourced"
+]
+},
+"rULRmRt6UT0": {
+"w": 190,
+"wl": [
+"Hol találod a Persistent módot",
+"Where to find Persistent mode"
+],
+"f": [
+"Az Astra az egyik munkán Persistent módban majdnem 48 órát dolgozott.",
+"On one job Astra worked for almost 48 hours in Persistent mode."
+]
+},
+"pKEOzURle-Q": {
+"w": 503
+},
+"-V4VI0UIfO0": {
+"w": 500,
+"wl": [
+"Az 1966-ban leégett épület újraalkotása",
+"Recreating a building destroyed by fire in 1966"
+]
+},
+"mzD8iCQcUpM": {
+"w": 1196,
+"wl": [
+"Játék közben: a kész lövöldözős játék",
+"Playing the finished shooter"
+]
+},
+"JZEhiOPv0Fs": {
+"w": 299
+},
+"UYVDOcW9WvE": {
+"w": 275,
+"f": [
+"Az egyik videómodellnél 15 másodperc körülbelül 3 dollár.",
+"With one of the video models, 15 seconds cost around $3."
+]
+},
 "ezoixH2YtUQ": {
 "f": [
 "A készítő a 100 dolláros csomagot használta.",
 "The creator was on the $100 plan."
+]
+},
+"PFJg8_-cTds": {
+"w": 803,
+"wl": [
+"Percek alatt borultak fel kutatási programok",
+"Research programs disrupted within minutes"
+]
+},
+"uqX26yYzI4E": {
+"w": 745,
+"wl": [
+"Elkészültek a hősök",
+"All the heroes are created"
+],
+"c": [
+"A kézzel készített karaktereket és felszerelést az ügynök nem tudta követni.",
+"The agent could not keep track of the manually created characters and equipment."
+],
+"f": [
+"12 milliárd token, közel 6500 dollár értékben; majdnem két hét munka, és ez a kör önmagában több mint 14 000 dollárra becsülhető.",
+"12 billion tokens worth almost $6,500; nearly two weeks of work, with this round alone estimated at more than $14,000."
+]
+},
+"eugYyyPykKk": {
+"w": 176,
+"wl": [
+"A kész jelenet, kommentár nélkül",
+"The finished scene, without commentary"
+],
+"f": [
+"Egy kétperces 4K film renderelése 15 000 dolláros videokártyán 20 órát vett igénybe; az Astra első változata 3 óra alatt, visszajelzés nélkül készült.",
+"Rendering a two-minute 4K film took 20 hours on a $15,000 graphics card; Astra's first version took 3 hours with no feedback."
+]
+},
+"OdyRCvcYy9g": {
+"w": 382,
+"wl": [
+"Egy prompt: szörny rombol le egy épületet",
+"One prompt: a monster destroys a building"
+]
+},
+"ezKv7ToxU60": {
+"w": 398,
+"c": [
+"Egy nehéz feladatot az Opus 5.6 ötből három próbálkozásra oldott meg, lassan működő eredménnyel.",
+"On one hard task Opus 5.6 succeeded in three of five attempts, with a slow result."
 ]
 },
 "NgNceFjlxYc": {
@@ -503,15 +427,74 @@
 "Who built the robot?"
 ]
 },
-"kQf7sUyjQ_o": {
-"w": 17,
-"wl": [
-"A ló: 95 000 csúcspont 28 csonton",
-"The horse: 95,000 vertices on 28 bones"
-]
-},
 "WsdgTvE8N4A": {
 "w": 65
+},
+"WvKLGnkqkkc": {
+"w": 378,
+"wl": [
+"Ugyanaz a jelenet más asztallal és világítással",
+"The same scene with a different desk and lighting"
+],
+"c": [
+"Nem minden sikerül elsőre: az egyik klip generálása hibára fut.",
+"Not everything works on the first try: one clip fails to generate."
+]
+},
+"nBIWhEUmnzw": {
+"w": 391,
+"wl": [
+"Mit készített az Opus 5.6?",
+"What Opus 5.6 made"
+]
+},
+"pcAHBLaR3jY": {
+"w": 15
+},
+"nZ7w6HxRoNU": {
+"w": 725
+},
+"C4vfiHGT9wY": {
+"w": 588,
+"wl": [
+"34 millió sípolásból összerakott dal",
+"A song layered from 34 million beeps"
+]
+},
+"tLhUSE2WWaw": {
+"w": 1319,
+"c": [
+"A készítő szerint az eredmény helyenként gyenge; a modell még előzetes változat.",
+"Per the creator the results are lacklustre in places; the model is still a preview."
+],
+"f": [
+"A teljes tesztsor API-n keresztül 6,67 dollárba került.",
+"The whole test run cost $6.67 through the API."
+]
+},
+"pUzeGR2NJQc": {
+"w": 35,
+"wl": [
+"A T800 méretei",
+"The T800's dimensions"
+]
+},
+"U-h2B8L5haQ": {
+"w": 836,
+"wl": [
+"Élő SVG-szerkesztés",
+"Live SVG editing"
+]
+},
+"gTyzGrtjL8Y": {
+"w": 15,
+"wl": [
+"Megmutatja a telefonnak, mivel akadt el",
+"Showing the phone what the trouble is"
+]
+},
+"pZJz9nFCuo0": {
+"w": 333
 },
 "DJTZQOWw3Y8": {
 "c": [
@@ -519,21 +502,29 @@
 "The first bug shows when aiming while walking backwards."
 ]
 },
-"-FIY1MrDv-Y": {
-"w": 21,
+"IrGmvFWh3MU": {
+"w": 88,
 "wl": [
-"„Túl sok a szakzsargon”: élő visszajelzés",
-"“Way too much jargon”: live feedback"
+"A készítő szerint 2027 a robotika éve lesz",
+"Per the creator, 2027 will be the year of robotics"
 ]
 },
-"dQTjQca72to": {
-"w": 519
-},
-"wB6NWONP_Sw": {
-"w": 350,
+"_mWaFIeaLiU": {
+"w": 1333,
 "wl": [
-"Az egyetlen modell, amelyik eltalálta",
-"The only model that nailed it"
+"Ruhacsere valós időben, 11 GB VRAM alatt",
+"Real-time outfit change under 11 GB of VRAM"
+]
+},
+"suIHOhNhgao": {
+"w": 122,
+"wl": [
+"A Skydive elindul a ChatGPT-alkalmazásból",
+"Skydive starts from the ChatGPT app"
+],
+"f": [
+"A bemutató szerint az ilyen feladatok egy embernek körülbelül 2 órát vesznek igénybe.",
+"Per the demo, tasks like these take a human about 2 hours."
 ]
 }
 }

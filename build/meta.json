@@ -1,9 +1,23 @@
 {
- "version": "1.5.1",
+ "version": "1.6",
  "from": "2026-12-11",
- "to": "2026-12-26",
+ "to": "2026-12-31",
  "stamp": "",
  "changes": [
+  {
+   "v": "1.6",
+   "stamp": "2026-12-31",
+   "hu": [
+    "Öt új videó került be: filmes jelenet 3D-drótvázból (LABS), androidos telefonpanel és rakétavezérlő Claude Opus 5.6-tal (Cuprio), YouTube-videóból készülő skill (John Simon) és helyben futó hangstúdió (Brevin & KD).",
+    "Kiesett az öt legalacsonyabb pontszámú tétel: SAMTIME (Skydive-szatíra), IShowSpeed (robotok), CNBC (Amazon-robotok), Master AI Fast és Busy Works Beats (Lyria 4).",
+    "Ez rendkívüli, heti frissítések közötti kiadás: az időszak átmenetileg 20 nap, a régi tételek nézettsége a december 26-i állapotot mutatja."
+   ],
+   "en": [
+    "Five new videos: a cinematic scene from a 3D rough cut (LABS), an Android phone board and a rocket computer with Claude Opus 5.6 (Cuprio), a skill made from a YouTube video (John Simon) and a locally run voice studio (Brevin & KD).",
+    "The five lowest-scoring entries dropped out: SAMTIME (Skydive satire), IShowSpeed (robots), CNBC (Amazon robots), Master AI Fast and Busy Works Beats (Lyria 4).",
+    "This is an extra edition between weekly updates: the period is temporarily 20 days, and view counts of earlier entries are as of 26 December."
+   ]
+  },
   {
    "v": "1.5.1",
    "stamp": "2026-12-26",

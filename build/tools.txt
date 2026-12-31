@@ -58,3 +58,6 @@ voyager|GPT-Ada (OpenAI Voyager)|https://openai.com/index/next-generation-game-d
 isaac|NVIDIA Isaac Sim|https://developer.nvidia.com/isaac/sim|Robotszimulátor|Robot simulator
 ros|ROS 2|https://www.ros.org/|Robotszoftver-keretrendszer|Robot software framework
 paper|Az eredeti cikk vagy közlemény||Az elsődleges forrás, a videó leírásából|The primary source, from the video description
+cuprio|Cuprio||AI-val vezérelhető nyomtatottáramkör-tervező|PCB design tool that an AI can drive
+voicestudio|VoiceStudio||Nyílt forráskódú hangstúdió, a saját gépeden fut|Open-source voice studio that runs on your own computer
+antigravity|Google Antigravity|https://antigravity.google/|A Google ügynökös fejlesztőkörnyezete|Google's agentic development environment

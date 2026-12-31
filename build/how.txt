@@ -481,12 +481,6 @@ s: 10:18 ~ Giving AI Commands in Kannada
 s: 13:16 ~ Video Editing in DaVinci Resolve ~ computer ~ vágd össze a három klipet, tegyél alá zenét, és exportáld ~ cut the three clips together, add music and export
 s: 16:06 ~ Skydive Settings
 
-=BaziSXv2xqE|computer|skydive
-x.hu: mielőtt bármit csinálnál, sorold fel, mihez férsz hozzá a gépemen, és mihez kérsz külön engedélyt
-x.en: before doing anything, list what you can access on my machine and what you will ask separate permission for
-m.hu: Paródia: mi minden sülhet el rosszul, ha teljes irányítást adsz a gépedre. Érdemes megnézni, mielőtt éles fiókon kipróbálod; a lenti útmutató a biztonságos első lépésekről szól.
-m.en: A parody of everything that can go wrong when you hand over full control of your computer. Worth watching before you try it on a live account; the guide below is about safe first steps.
-
 =cBf_vImVP10|live|voiceapp
 x.hu: számold a guggolásaimat, és szólj, ha másik gyakorlatot végzek
 x.en: count my squats and tell me if I switch to a different exercise
@@ -851,12 +845,6 @@ m.hu: A Unitree RobotSkills a gyártó nyílt forráskódú képességkerete: a 
 m.en: Unitree RobotSkills is the maker's open-source skill framework: per the description, robots (including the R1-A7-D) complete tasks autonomously in open, complex real-world environments and improve themselves. To add an ability you just write a skill; the repository is public.
 l: Unitree RobotSkills (GitHub) ~ Unitree RobotSkills (GitHub) ~ https://github.com/unitreerobotics/unitree_robotskills
 
-=HvfY1vjP0EQ|robot|isaac
-x.hu: egy humanoid robot futása és ugrása szimulációban
-x.en: a humanoid robot running and jumping in simulation
-m.hu: Szórakoztató videó: a streamer a világ legatletikusabb robotjaival méri össze magát. Technikai részletet a leírás nem ad; a mozgás minősége miatt került fel.
-m.en: An entertainment video: the streamer competes with the world's most athletic robots. The description gives no technical detail; it is listed for the quality of motion on show.
-
 =pUzeGR2NJQc|robot|isaac
 x.hu: egy humanoid robot hátraszaltója szimulációban, megerősítéses tanulással
 x.en: a humanoid robot's backflip in simulation with reinforcement learning
@@ -873,12 +861,6 @@ s: 3:15 ~ The metric to watch: long-horizon tasks
 s: 4:29 ~ A small open source model runs locally
 s: 6:36 ~ Why you can't just put ChatGPT in a robot
 s: 7:09 ~ Three ways labs are building robot brains
-
-=djCVju_IQfg|robot|
-x.hu: egy otthoni robot feladatlistája és biztonsági követelményei
-x.en: a home robot's task list and safety requirements
-m.hu: Riport arról, hogyan próbál az Amazon 2017 óta robotot vinni az otthonokba; 2021-ben jelent meg az Astro, egy közel 1500 dolláros eszköz. Háttéranyag, nem technikai bemutató.
-m.en: A report on Amazon's effort since 2017 to bring a robot into the home; Astro, a nearly $1,500 device, appeared in 2021. Background, not a technical demo.
 
 =NgNceFjlxYc|robot|
 x.hu: egy humanoid robot felderítő járőrútja szimulációban
@@ -943,24 +925,6 @@ x.hu: rakd össze a 12 darabra tépett papírlapot a fotó alapján, és olvasd 
 x.en: reassemble the sheet torn into 12 pieces from the photo and read what it says
 m.hu: Három nehézségi szint: könnyű, közepes és nehéz. A kérdés: elolvassa-e a modell a rejtett üzenetet, felismeri-e az összes darabot, és visszaállítja-e az eredeti képet. A készítő kihívása: tépj szét egy saját papírt 12 darabra, és próbáld ki.
 m.en: Three difficulty levels: easy, medium and hard. The question is whether the model reads the hidden message, recognises every piece and rebuilds the original image. The creator's challenge: tear a sheet of your own into 12 pieces and try it.
-
-=DLbrWOmkPS8|music|lyria,aistudio,suno
-x.hu: 1970-es évekbeli soul hangzású dal élő hangszerekkel
-x.en: a 1970s soul-style song with live instruments
-m.hu: A Lyria 4 a Google AI Studióban, 48 kHz-es sztereó kimenettel, szemben a Suno v6.1 Wild, a Treblo v3 és a Google Flow Music változataival. Négy korszak: 1970-es évekbeli soul, 1980-as diszkó-funk, 1990-es R&B és mai drill. A készítő szerint a Lyria 4 az énekhang élethűségében erősebb, a Suno a kreatív szerkesztésben.
-m.en: Lyria 4 in Google AI Studio with 48 kHz stereo output, against Suno v6.1 Wild, Treblo v3 and Google Flow Music. Four eras: 1970s soul, 1980s disco funk, 1990s R&B and modern drill. The creator finds Lyria 4 stronger on vocal realism and Suno on creative production.
-
-=UTa6klmVhPU|music|lyria,flowmusic
-x.hu: kétperces pop dal magyar szöveggel, duett formában
-x.en: a two-minute pop song with Hungarian lyrics, as a duet
-m.hu: Lépésről lépésre a Flow Music felületén: belépés és indulás, dalok szerkesztése, nyelvváltás, duettek, hangmód, szövegszerkesztés és videó készítése; a végén összevetés a Suno 6.1-gyel.
-m.en: Step by step in the Flow Music app: getting started, editing songs, changing language, duets, voice mode, editing lyrics and creating a video; ending with a comparison with Suno 6.1.
-s: 0:15 ~ Getting Started
-s: 2:23 ~ Editing Songs
-s: 4:58 ~ Change Language
-s: 6:38 ~ Duets
-s: 9:03 ~ Voice Mode
-s: 11:18 ~ Edit Lyrics
 
 =7xRooahzm-8|music|lyria
 x.hu: elektronikus zenei alap, amelyre élő hangszeresek játszanak rá
@@ -1054,3 +1018,43 @@ s: 5:45 ~ The one-cent n8n test
 s: 7:35 ~ Which app passed all 14 security checks on the first try
 s: 10:06 ~ Two hours of AI security testing
 s: 11:29 ~ What happens when you upload a PDF
+
+=8DVWyRjdcXA|vidfilm|ccode,three,ffmpeg,higgs,musev,nb3
+x.hu: 30 másodperces filmes jelenet, amelynek a kameramozgását előbb egyszerű 3D-dobozokból álló drótvázon állítom be
+x.en: a 30-second cinematic scene whose camera move I first set up on a rough cut made of simple 3D boxes
+m.hu: A készítő hat lépésben halad: Three.js-drótváz a Claude-dal, számszerű stíluslap mintavideók képkockáiból, a Higgsfield MCP bekötése, karakter- és helyszínlapok, 30 másodperces próbajelenet, végül egyszerű animatikok a folytatáshoz. Azt tanácsolja, hogy a drótváz videóját ne töltsd fel a modellbe, hanem a kamera adatait írd át szöveggé. A videót a Higgsfield szponzorálta.
+m.en: The creator works in six steps: a Three.js rough cut with Claude, a numeric style sheet from frames of sample videos, connecting the Higgsfield MCP, character and location sheets, a 30-second test scene, then simple animatics to extend it. The advice is not to upload the rough-cut video to the model but to turn its camera data into text. The video is sponsored by Higgsfield.
+s: 1:14 ~ Step 1: 3D draft ~ scene3d ~ egyszerű testekből álló 3D-jelenet pontos kameramozgással, MP4-be mentve ~ a 3D scene of simple shapes with an exact camera move, saved to MP4
+s: 2:37 ~ Step 2: Copy a style
+s: 5:43 ~ Step 4: Characters and setting
+s: 6:49 ~ Step 5: 30-second scene
+s: 8:18 ~ Step 6: Simple animatic
+
+=iSM9B8BmdBw|cad|claude,cuprio,kicad
+x.hu: akkumulátoros mérőpanel mikrovezérlővel, mozgásérzékelővel és USB-C töltéssel, kapcsolási rajzzal és alkatrészlistával
+x.en: a battery-powered sensor board with a microcontroller, a motion sensor and USB-C charging, with schematic and parts list
+m.hu: A készítők közlése szerint a panel 8 magos processzort, 4 GB memóriát és 4G-t kapott. A 12 rétegből hat jel-, négy föld- és kettő tápréteg. Az ngspice-szimulációban hidegben, lemerült akkumulátorral a telefon leállt, ezért a modell hat kondenzátort és egy feszültségnövelőt tett be. A Cuprióval 21 perc alatt készült el, a nélkül 102 perc kellett. A megrendelést és az Android telepítését még csak tervezik.
+m.en: According to the makers, the board has an 8-core processor, 4 GB of memory and 4G. Of the 12 layers, six carry signals, four are ground and two are power. In an ngspice simulation the phone shut off with a cold, empty battery, so the model added six capacitors and a boost converter. It took 21 minutes with Cuprio and 102 without it. Ordering the board and flashing Android are still only planned.
+
+=OpA4rTwrjG8|cad|claude,chatgpt,cuprio,kicad
+x.hu: adatgyűjtő panel egy modellrakétához vagy versenyautóhoz: gyorsulásmérő, memória, akkumulátor, alkatrészlistával
+x.en: a data-logger board for a model rocket or race car: accelerometer, memory, battery, with a parts list
+m.hu: A videó szerint az Opus 5.6 32 perc alatt 90 alkatrésszel, az Astra 17 perc alatt 87 alkatrésszel végzett, és mindkét terv hibátlanul átment az ellenőrzésen. Az Opus erősebb mozgásérzékelőt és kétszer annyi memóriát választott, az Astra külön biztonsági áramkört tett az ejtőernyő indításához. Az összevetés szimuláció, a panelek repülését nem mutatják.
+m.en: According to the video, Opus 5.6 finished in 32 minutes with 90 parts and Astra in 17 minutes with 87, and both designs passed the checks with zero errors. Opus picked a stronger motion sensor and twice the memory; Astra added a separate safety circuit for the parachute. The comparison is a simulation; no board is shown flying.
+
+=lLGg7tiZ6dY|agentdev|ccode,github
+x.hu: skill, amely egy oktatóvideó átiratából kiszedi a módszer lépéseit, és legközelebb a saját feladatomon alkalmazza
+x.en: a skill that extracts the steps of a method from a tutorial's transcript and applies them to my own task next time
+m.hu: A „video-to-skill” parancs után egy YouTube-linket kell megadni; a készítő szerint teljes lejátszási listával és órás podcasttal is működik. Telepíteni a Claude Code-dal lehet, fizetős csomag kell hozzá, a telefonos alkalmazás nem elég. A GitHub-címet a videó nem adja meg, a készítő hozzászólásért cserébe küldi el.
+m.en: You type the “video-to-skill” command and paste a YouTube link; the creator says it also handles whole playlists and hour-long podcasts. Claude Code installs it, and it needs a paid plan, not the phone app. The video does not give the GitHub address; the creator sends it in return for a comment.
+
+=umkw9Pyw6oo|local|voicestudio,antigravity,mcp,github
+x.hu: magyar nyelvű narráció felolvasása a saját, előre felvett hangomon, helyben futó hangmodellel
+x.en: narration read in my own pre-recorded voice by a voice model running locally
+m.hu: A készítő a VoiceStudiót az Antigravityvel telepítteti, gyengébb laptopra könnyebb modelleket választ (CSM 1B és Whisper Tiny), majd MCP-n át köti össze a kettőt. A hangklónhoz 5–15 másodperces felvételt használ. Egy rövid narráció nagyjából másfél perc alatt készült el. Csak saját vagy engedéllyel használt hangot szabad klónozni.
+m.en: The creator has Antigravity install VoiceStudio, picks lighter models for a weaker laptop (CSM 1B and Whisper Tiny), then connects the two over MCP. The voice clone uses a 5–15 second recording. A short voiceover took about a minute and a half. Only clone your own voice or one you have permission to use.
+s: 7:12 ~ Check Your Laptop for the Right AI Models
+s: 9:24 ~ Connect VoiceStudio to Antigravity With MCP
+s: 11:59 ~ Clone Your Voice With AI for Free
+s: 14:09 ~ Design a Brand-New AI Voice
+s: 15:20 ~ Turn a Story Into a Multi-Voice Audiobook
