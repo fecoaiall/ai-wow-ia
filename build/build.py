@@ -65,7 +65,7 @@ for head,d in parse_kv('how.txt').items():
     HOW[i]=dict(r=r,t=[x for x in t.split(',') if x],x=dict(hu=d['x.hu'][0],en=d['x.en'][0]),m=dict(hu=d['m.hu'][0],en=d['m.en'][0]),
         links=[[x.strip() for x in lr.split(' ~ ')] for lr in d.get('l',[])],subs=subs)
 tnow=datetime.datetime.fromisoformat(meta['to']+'T12:00:00')
-for i in items:
+def enrich(i):
     h=HIST.get(i['id'],[])
     if h: i['views']=h[-1][1]
     i['s'][4]=round(max(0,min(10,10*(math.log10(max(i['views'],1))-4.3)/2.4))); i['total']=sum(i['s'])
@@ -74,30 +74,49 @@ for i in items:
     if len(h)>=2:
         t0,t1=[datetime.datetime.fromisoformat(x[0].replace('Z','+00:00')) for x in h[-2:]]; dt=(t1-t0).total_seconds()/3600
         if dt>=0.3 and h[-1][1]>h[-2][1]: i['pace']=round((h[-1][1]-h[-2][1])/dt); i['pwin']=round(dt*60)
-    hw=HOW[i['id']]; i['tools']=hw['t']; i['how']=hw
+    hw=i.get('how') or HOW[i['id']]; i['tools']=hw['t']; i['how']=hw
+for i in items: enrich(i)
 items.sort(key=lambda i:(-i['total'],-i['views']))
+TIER=lambda n:'S' if n>=88 else 'A' if n>=81 else 'B' if n>=75 else 'C'
 prev=json.loads(R('prev.json')) if os.path.exists(os.path.join(B,'prev.json')) else None
 for n,i in enumerate(items,1):
-    i['rank']=n; i['tier']='S' if i['total']>=88 else 'A' if i['total']>=81 else 'B' if i['total']>=75 else 'C'; i['prev']=(prev or {}).get(i['id'])
-json.dump({i['id']:i['rank'] for i in items},open(os.path.join(B,'ranks_current.json'),'w'))
+    i['rank']=n; i['tier']=TIER(i['total']); i['prev']=(prev or {}).get(i['id'])
 now=datetime.datetime.now(zoneinfo.ZoneInfo('Europe/Budapest')); stamp=meta.get('stamp') or now.strftime('%Y-%m-%d %H:%M')
 d0,d1=datetime.date.fromisoformat(meta['from']),datetime.date.fromisoformat(meta['to'])
 assert all(meta['from']<=i['date']<=meta['to'] for i in items)
-DATA=dict(version=meta['version'],stamp=stamp,**{'from':meta['from'],'to':meta['to']},days=(d1-d0).days,first=prev is None,items=items,changes=meta['changes'],
+# --- állandó tár és Archívum: ami lecsúszik a százból, 101-től folytatódik, a pontszáma a friss nézettséggel újraszámolódik ---
+import vault
+_deep=json.loads(R('deep.json')) if os.path.exists(os.path.join(B,'deep.json')) else {}
+for i in items:
+    if i['id'] in _deep: i['deep']=_deep[i['id']]
+V_=vault.load(); _in={i['id'] for i in items}
+for i in items: vault.put(V_,i,meta['version'],meta['to'])
+vault.drop(V_,_in,meta['to'])
+arch=[]
+for k,x in V_.items():
+    if k in _in: continue
+    a={f:x[f] for f in vault.KEEP}; a['s']=x['s']+[0]; a['views']=x['views']
+    if 'deep' in x: a['deep']=x['deep']
+    enrich(a); e=x['ed']; a['arc']=dict(since=x['out'],first=e[0][1],n=len({z[1] for z in e}),best=min(z[2] for z in e),last=e[-1][2],pts=e[-1][3])
+    _bad=[m for m in a['models'] if m not in MODELS]+[t for t in a['tools'] if t not in TOOLS]+[r_ for r_ in [a['how']['r']]+[q['r'] for q in a['how']['subs'] if q['r']] if r_ not in RECIPES]+([] if a['cat'] in CATS else [a['cat']])
+    assert not _bad,'Archív tétel hiányzó modellre/eszközre/útmutatóra/témára hivatkozik (ezeket ne töröld): '+k+' '+str(_bad)
+    arch.append(a)
+arch.sort(key=lambda i:(-i['total'],-i['views']))
+for n,a in enumerate(arch,101): a['rank']=n; a['tier']=TIER(a['total']); a['prev']=(prev or {}).get(a['id'])
+json.dump({i['id']:i['rank'] for i in items+arch},open(os.path.join(B,'ranks_current.json'),'w'))
+vault.save(V_); print('Archívum:',len(arch),'tétel · a tárban összesen:',len(V_))
+DATA=dict(version=meta['version'],stamp=stamp,**{'from':meta['from'],'to':meta['to']},days=(d1-d0).days,first=prev is None,items=items,archive=arch,changes=meta['changes'],
  cats={k:dict(hu=v[0],en=v[1],c=v[2],dhu=v[3],den=v[4]) for k,v in CATS.items()},models={k:dict(n=v[0],o=v[1],u=v[2],s=v[3]) for k,v in MODELS.items()},recipes=RECIPES,tools=TOOLS,sze=json.loads(R('sze.enc.json')),x=json.loads(R('extra.json')))
 DATA['x'].pop('_megj',None)
 assert set(DATA['x']['rx'])==set(RECIPES),'extra.json rx kulcsok'
 assert all(k in TOOLS for g in DATA['x']['tg'].values() for k in g['t']),'extra.json tg'
 _ung=[k for k in TOOLS if not any(k in g['t'] for g in DATA['x']['tg'].values())]
 assert not _ung,'extra.json: csoport nélküli eszköz: '+' '.join(_ung)
-_deep=json.loads(R('deep.json')) if os.path.exists(os.path.join(B,'deep.json')) else {}
-for _i in items:
-    if _i['id'] in _deep: _i['deep']=_deep[_i['id']]
 print('videóból vett adatok:',sum(1 for _i in items if 'deep' in _i),'tétel')
 DATA['base']=open(os.path.join(B,'BASE_URL')).read().strip() if os.path.exists(os.path.join(B,'BASE_URL')) else 'https://fecoaiall.github.io/ai-wow-ia/'
 DATA['x']['narr']=os.path.exists(os.path.join(B,'narr_ok'))
 if os.environ.get('AWI_PW'):
-    import sze_tool; _s=sze_tool.load(); _miss=[i['id'] for i in items if i['id'] not in _s]
+    import sze_tool; _s=sze_tool.load(); _miss=[i['id'] for i in items+arch if i['id'] not in _s]
     assert not _miss,'SZE-műhely: hiányzó tételek: '+' '.join(_miss)
     assert all(v['r'] in RECIPES for v in _s.values()); print('SZE-műhely rendben:',len(_s),'tétel')
 b64=lambda p:base64.b64encode(open(p,'rb').read()).decode()
@@ -134,16 +153,16 @@ D=os.path.join(B,'dist')
 def W(rel,txt):
     p=os.path.join(D,rel); os.makedirs(os.path.dirname(p),exist_ok=True); open(p,'w',encoding='utf8').write(txt)
 TIERN={'S':'Állkapocs-leejtő','A':'Kiemelkedő','B':'Erős','C':'Érdekes'}
-for it in items:
+for it in items+arch:
     u=BASE+'p/'+it['id']+'/'; img='https://i.ytimg.com/vi/'+it['id']+'/hqdefault.jpg'; t='#%d %s – AI wow IA'%(it['rank'],it['title']); d='%d pont · %s. %s'%(it['total'],TIERN[it['tier']],it['hu'])
     W('p/'+it['id']+'/index.html',f"""<!DOCTYPE html><html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(t)}</title>
 <meta name="description" content="{E(d)}"><link rel="canonical" href="{u}"><meta property="og:type" content="article"><meta property="og:site_name" content="AI wow IA"><meta property="og:title" content="{E(t)}"><meta property="og:description" content="{E(d)}"><meta property="og:image" content="{img}"><meta property="og:url" content="{u}"><meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{json.dumps({"@context":"https://schema.org","@type":"Article","headline":it['title'],"description":it['hu'],"image":img,"datePublished":it['date'],"url":u,"publisher":{"@type":"Organization","name":"AI wow IA"}},ensure_ascii=False)}</script>
 <style>body{{font:16px/1.6 system-ui,sans-serif;background:#161A2C;color:#EEF2F7;max-width:720px;margin:0 auto;padding:24px}}a{{color:#6CC3DD}}img{{max-width:100%;border-radius:12px}}.b{{display:inline-block;background:#F2A230;color:#2a1c05;padding:10px 18px;border-radius:10px;font-weight:700;text-decoration:none}}</style></head>
-<body><p><a href="{BASE}">AI wow IA</a> · #{it['rank']} / {len(items)} · {it['total']} pont · {E(TIERN[it['tier']])}</p><h1>{E(it['title'])}</h1><img src="{img}" alt=""><p>{E(it['hu'])}</p><p lang="en">{E(it['en'])}</p><p>{E(it['ch'])} · {it['date']}</p>
+<body><p><a href="{BASE}">AI wow IA</a> · #{it['rank']}{' · Archívum' if 'arc' in it else ' / 100'} · {it['total']} pont · {E(TIERN[it['tier']])}</p><h1>{E(it['title'])}</h1><img src="{img}" alt=""><p>{E(it['hu'])}</p><p lang="en">{E(it['en'])}</p><p>{E(it['ch'])} · {it['date']}</p>
 <p><a class="b" href="{BASE}#/p/{it['id']}">Megnyitás a portálon: útmutató, mintaprompt, eszközök →</a></p><script>location.replace({json.dumps(BASE+'#/p/'+it['id'])})</script></body></html>""")
     col={'S':'#F2A230','A':'#50ADC9','B':'#7C8CF8','C':'#9AA6C4'}[it['tier']]
-    W('badge/'+it['id']+'.svg',f"""<svg xmlns="http://www.w3.org/2000/svg" width="260" height="64" viewBox="0 0 260 64" role="img" aria-label="AI wow IA Top 100 #{it['rank']}"><rect width="260" height="64" rx="12" fill="#242943"/><rect x="1" y="1" width="258" height="62" rx="11" fill="none" stroke="{col}" stroke-width="2"/><circle cx="34" cy="32" r="21" fill="none" stroke="{col}" stroke-width="4"/><text x="34" y="38" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="17" fill="#fff">{it['total']}</text><text x="66" y="27" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="17" fill="#fff">AI wow IA · #{it['rank']}</text><text x="66" y="46" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#AEB6C8">Top 100 · {meta['from'][5:].replace('-','.')}–{meta['to'][5:].replace('-','.')} · {it['tier']}</text></svg>""")
+    W('badge/'+it['id']+'.svg',f"""<svg xmlns="http://www.w3.org/2000/svg" width="260" height="64" viewBox="0 0 260 64" role="img" aria-label="AI wow IA #{it['rank']}"><rect width="260" height="64" rx="12" fill="#242943"/><rect x="1" y="1" width="258" height="62" rx="11" fill="none" stroke="{col}" stroke-width="2"/><circle cx="34" cy="32" r="21" fill="none" stroke="{col}" stroke-width="4"/><text x="34" y="38" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="17" fill="#fff">{it['total']}</text><text x="66" y="27" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="17" fill="#fff">AI wow IA · #{it['rank']}</text><text x="66" y="46" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#AEB6C8">{('Archívum · csúcs: #%d · '%it['arc']['best']) if 'arc' in it else 'Top 100 · '+meta['from'][5:].replace('-','.')+'–'+meta['to'][5:].replace('-','.')+' · '}{it['tier']}</text></svg>""")
 arc=meta['to']
 W('archive/'+arc+'/index.html',html.replace('<head>','<head><base href="../../">',1))
 arcs=sorted(set([d for d in os.listdir(os.path.join(B,'..','archive')) if re.match(r'\d{4}-\d\d-\d\d$',d)] if os.path.isdir(os.path.join(B,'..','archive')) else [])|{arc},reverse=True)
@@ -152,10 +171,10 @@ top=items[:5]
 W('embed.html',f"""<!DOCTYPE html><html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI wow IA – a hét öt csúcsa</title><base target="_blank">
 <style>body{{margin:0;font:14px/1.4 system-ui,sans-serif;background:#1E2338;color:#EEF2F7}}a{{color:inherit;text-decoration:none}}.h{{padding:10px 12px;font-weight:800;color:#F2A230;border-bottom:1px solid #323952}}.r{{display:flex;gap:10px;align-items:center;padding:8px 12px;border-bottom:1px solid #323952}}.r img{{width:88px;aspect-ratio:16/9;object-fit:cover;border-radius:6px}}.n{{font-weight:800;color:#F2A230;width:26px}}.s{{color:#AEB6C8;font-size:12px}}.f{{padding:8px 12px;font-size:12px;color:#6CC3DD}}</style></head><body>
 <a class="h" href="{BASE}" style="display:block">AI wow IA · a hét öt csúcsa</a>{''.join(f'<a class="r" href="{BASE}p/{i["id"]}/"><span class="n">#{i["rank"]}</span><img loading="lazy" src="https://i.ytimg.com/vi/{i["id"]}/mqdefault.jpg" alt=""><span><b>{E(i["title"])}</b><br><span class="s">{E(i["ch"])} · {i["total"]} pont</span></span></a>' for i in top)}<a class="f" href="{BASE}" style="display:block">Mind a 100 projekt, útmutatóval →</a></body></html>""")
-urls=[BASE]+[BASE+'p/'+i['id']+'/' for i in items]+[BASE+'archive/'+x+'/' for x in arcs]
+urls=[BASE]+[BASE+'p/'+i['id']+'/' for i in items+arch]+[BASE+'archive/'+x+'/' for x in arcs]
 W('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{u}</loc><lastmod>{stamp[:10]}</lastmod></url>\n' for u in urls)+'</urlset>\n')
 W('robots.txt','User-agent: *\nAllow: /\nSitemap: '+BASE+'sitemap.xml\n')
 ico="<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='112' fill='#242943'/><path d='M256 96a160 160 0 0 0 0 320z' fill='#F2A230'/><path d='M256 96a160 160 0 0 1 0 320' fill='none' stroke='#50ADC9' stroke-width='40' stroke-dasharray='40 32'/><circle cx='256' cy='256' r='48' fill='#242943'/></svg>"
 W('icon.svg',ico)
 W('manifest.webmanifest',json.dumps({"name":"AI wow IA","short_name":"AI wow IA","description":"A 15 nap 100 legnagyobb wow hatású AI-projektje","start_url":"./","scope":"./","display":"standalone","background_color":"#161A2C","theme_color":"#242943","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]},ensure_ascii=False))
-print('megosztható oldalak:',len(items),'· archívum:',arcs)
+print('megosztható oldalak:',len(items+arch),'· archívum:',arcs)

@@ -90,10 +90,10 @@ V.kit=()=>{const kit=new Set(LS.get('kit',[])),used=k=>IT.filter(i=>i.tools.incl
  <h2 style="margin:18px 0 10px">${tx('Egyetlen eszköz hiányzik','Just one tool is missing')} (${one.length})</h2><div class="grid g2">${one.slice(0,10).map(i=>{const m=i.tools.find(k=>!kit.has(k));return `<div>${mrow(i)}<div class="note" style="margin:4px 0 0 4px">${tx('Hiányzik','Missing')}: ${toolLink(m)}</div></div>`}).join('')}</div>${pn('kit')}</section>`};
 
 /* ---------- promptműhely ---------- */
-function labPrompt(){const it=BY[st.labid]||IT[0],g=id=>($('#'+id)||{}).value||'',x=g('labx').trim()||it.how.x[L];let p=REC[it.how.r].Q[L].replace('{x}',x);
+function labPrompt(){const it=IT.includes(BY[st.labid])?BY[st.labid]:IT[0],g=id=>($('#'+id)||{}).value||'',x=g('labx').trim()||it.how.x[L];let p=REC[it.how.r].Q[L].replace('{x}',x);
  const add=[];if(g('labst').trim())add.push(tx('Stílus és hangnem: ','Style and tone: ')+g('labst').trim());if(g('labau').trim())add.push(tx('Célközönség: ','Audience: ')+g('labau').trim());if(g('labex').trim())add.push(g('labex').trim());
  const ol=g('labol');if(ol)add.push(ol==='hu'?(L==='hu'?'Magyarul válaszolj.':'Answer in Hungarian.'):(L==='hu'?'Angolul válaszolj.':'Answer in English.'));return p+(add.length?'\n\n'+add.join('\n'):'')}
-V.lab=()=>{const it=BY[st.labid]||IT[0];st.labid=it.id;const rc=REC[it.how.r];
+V.lab=()=>{if(st.labid&&BY[st.labid]&&BY[st.labid].arc)IT=ALL;const it=BY[st.labid]||IT[0];st.labid=it.id;const rc=REC[it.how.r];
  return `<section><div class="lbl">${t('m.g2')}</div><h1>${t('m.lab')}</h1><p class="lead">${tx('Válassz projektet, írd át a saját témádra, és vidd egy koppintással a kedvenc asszisztensedbe.','Pick a project, adapt it to your own topic, and take it to your favourite assistant in one tap.')}</p>
  <div class="grid g2"><div class="card"><label class="fld">${tx('Projekt','Project')}<select id="labsel">${IT.map(i=>`<option value="${i.id}" ${i.id===it.id?'selected':''}>#${i.rank} ${esc(i.title.slice(0,70))}</option>`).join('')}</select></label>
  <div class="note" style="margin:6px 0 10px">${tx('Útmutató','Guide')}: <b>${esc(rc.T[L])}</b></div>${xBadges(it)}
@@ -137,7 +137,7 @@ V.arena=()=>{const rows=Object.keys(MOD).map(m=>{const a=IT.filter(i=>i.models.i
  <p class="note" style="margin-top:12px">${tx('Ez nem kontrollált mérés: a projektek különböző alkotóktól, különböző feladatokkal készültek, a pontszám szerkesztői. Tájékozódásra jó, modellválasztáshoz a saját feladatodon mérj.','This is not a controlled measurement: the projects come from different creators with different tasks, and scores are editorial. Good for orientation; to choose a model, measure on your own task.')}</p>${pn('arena')}</section>`};
 
 /* ---------- összehasonlító ---------- */
-V.cmp=()=>{const a=BY[st.ca]||IT[0],b=BY[st.cb]||IT[1],sel=(id,cur)=>`<select id="${id}">${IT.map(i=>`<option value="${i.id}" ${i.id===cur.id?'selected':''}>#${i.rank} ${esc(i.title.slice(0,60))}</option>`).join('')}</select>`;
+V.cmp=()=>{if([st.ca,st.cb].some(k=>k&&BY[k]&&BY[k].arc))IT=ALL;const a=BY[st.ca]||IT[0],b=BY[st.cb]||IT[1],sel=(id,cur)=>`<select id="${id}">${IT.map(i=>`<option value="${i.id}" ${i.id===cur.id?'selected':''}>#${i.rank} ${esc(i.title.slice(0,60))}</option>`).join('')}</select>`;
  const row=(l,f)=>`<tr><th>${l}</th><td>${f(a)}</td><td>${f(b)}</td></tr>`,win=(x,y)=>x>y?' class="win"':'';
  return `<section><div class="lbl">${t('m.g2')}</div><h1>${t('m.cmp')}</h1><p class="lead">${tx('Két projekt egymás mellett: pontok, nézettség, eszközök, nehézség, csapdák.','Two projects side by side: scores, views, tools, difficulty, catches.')}</p>
  <div class="grid g2" style="margin-bottom:12px">${sel('cmpa',a)}${sel('cmpb',b)}</div>
@@ -199,7 +199,7 @@ document.addEventListener('click',e=>{const q=s=>e.target.closest(s);let b;
  if(b=q('[data-lab]')){st.labid=b.dataset.lab;xClose();if(route==='lab')render();else location.hash='#/lab';hit('lab');return}
  if(b=q('[data-cmp]')){st.ca=b.dataset.cmp;if(st.cb===st.ca||!st.cb)st.cb=(IT.find(i=>i.id!==st.ca&&i.how.r===BY[st.ca].how.r)||IT.find(i=>i.id!==st.ca)).id;location.hash='#/cmp';return}
  if(b=q('[data-card]')){shareCard(b.dataset.card);return}
- if(b=q('[data-quick]')){const k=b.dataset.quick;st.model='';st.tool='';st.rec='';st.q='';$('#q').value='';st.page=1;if(route==='top/all'||b.tagName==='BUTTON'){e.preventDefault();st.quick=st.quick===k?'':k;render()}else{st.quick=k;st.keep=true}return}
+ if(b=q('[data-quick]')){const k=b.dataset.quick;st.model='';st.tool='';st.rec='';st.q='';$('#q').value='';st.page=1;if(inList()||b.tagName==='BUTTON'){e.preventDefault();st.quick=st.quick===k?'':k;render()}else{st.quick=k;st.keep=true}return}
  if(b=q('[data-role]')){LS.set('role',b.dataset.role);render();return}
  if(q('#flmine')){st.flowMine=!st.flowMine;render();return}
  if(b=q('[data-ask]')){st.ask=b.dataset.ask;$('#askq').value=st.ask;$('#askres').innerHTML=askRes(st.ask);return}

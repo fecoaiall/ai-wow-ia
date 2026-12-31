@@ -16,7 +16,7 @@ def load():
 if __name__=='__main__':
     pw=os.environ.get('AWI_PW'); assert pw,'AWI_PW nincs beállítva'
     if sys.argv[1]=='enc':
-        out={}
+        out=load() if os.path.exists(os.path.join(B,'sze.enc.json')) else {}  # összefésül: a korábbi (archív) ötletek soha nem vesznek el
         for l in open(sys.argv[2],encoding='utf8'):
             l=l.rstrip('\n')
             if not l.strip() or l.startswith('#'): continue

@@ -14,6 +14,7 @@ for k in set(W)|set(C)|set(F):
     if k in F: d['f']=F[k]
     D[k]=d
 ids=[l.split('|')[0] for l in open('items.txt',encoding='utf8') if l.strip() and not l.startswith('#')]
+import vault; ids+=list(vault.load())  # az archív tételek sorai maradhatnak
 bad=[k for k in D if k not in ids]; assert not bad,bad
 json.dump(D,open('deep.json','w',encoding='utf8'),ensure_ascii=False,indent=0)
 print(len(D),'tétel; csúcs:',len(W),'címke:',len(WL),'csapda:',len(C),'adat:',len(F))

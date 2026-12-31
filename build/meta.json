@@ -1,9 +1,25 @@
 {
- "version": "1.6",
+ "version": "1.7",
  "from": "2026-12-11",
  "to": "2026-12-31",
  "stamp": "",
  "changes": [
+  {
+   "v": "1.7",
+   "stamp": "2026-12-31",
+   "hu": [
+    "Állandó Archívum: ami egyszer felkerült, soha nem törlődik. A százból kieső projektek 101-től folytatják a sort, teljes útmutatóval, mintaprompttal és saját oldallal.",
+    "Az archív tételek pontszáma minden frissítéskor újraszámolódik a friss nézettségből; a kártyán látszik a legjobb helyezés és a változás a kiesés óta.",
+    "„Archívummal együtt” kapcsoló a rangsorban, a témákban, a szinteknél, az elemzésekben, az eszköz- és szerepoldalakon. A kereső jelzi, ha az Archívumban is van találat. Új rendezés: örökranglista.",
+    "Az öt eddig kiesett projekt visszakerült, a 101–105. helyre, friss nézettséggel."
+   ],
+   "en": [
+    "Permanent archive: once listed, never deleted. Projects that slip out of the hundred continue from rank 101 with their full guide, sample prompt and own page.",
+    "Archived scores are recalculated from fresh view counts at every update; each card shows the best rank and the change since leaving.",
+    "“Include the archive” switch in the ranking, themes, tiers, analysis, tool and role pages. Search tells you when the archive has matches too. New sort order: all-time ranking.",
+    "The five projects dropped so far are back at ranks 101–105, with fresh view counts."
+   ]
+  },
   {
    "v": "1.6",
    "stamp": "2026-12-31",

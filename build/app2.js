@@ -5,7 +5,7 @@ const CK=Object.keys(CAT),TI={S:0,A:1,B:2,C:3};
 const dayNum=d=>+d.slice(8)+(d.slice(5,7)==='12'?0:31);
 const D0=dayNum(DATA.from),D1=dayNum(DATA.to);
 /* csillagok: szög = téma, sugár = szint, magasság = elérés */
-const STARS=IT.map((it,i)=>{const ci=CK.indexOf(it.cat),a=(ci+.12+.76*rnd(i,1))/CK.length*Math.PI*2,r=.62+TI[it.tier]*.62+rnd(i,2)*.42;
+const STARS=TOP.map((it,i)=>{const ci=CK.indexOf(it.cat),a=(ci+.12+.76*rnd(i,1))/CK.length*Math.PI*2,r=.62+TI[it.tier]*.62+rnd(i,2)*.42;
  return {it,a,r,x:Math.cos(a)*r,z:Math.sin(a)*r,y:(it.s[4]/10-.5)*1.5,c:CAT[it.cat].c,d:dayNum(it.date),sz:2.2+Math.pow((it.total-55)/40,1.6)*7}});
 /* ---------- Wow-galaxis ---------- */
 let GAL=null;
@@ -127,7 +127,7 @@ V.sze=()=>{if(!unlocked())return lockView(t('z_t'),t('z_lock'),'sze');const ar=s
   <p class="note">${t('z_from')}: <a href="#/p/${i.id}">#${i.rank} ${esc(i.title)}</a> · ${esc(i.ch)} · ${t('byrec')}: ${esc(REC[z.r].T[L])}</p><p><b>${t('z_why')}</b> ${esc(z.w[L])}</p>${promptBox(z.r,z.x,'z'+i.rank)}
   <details style="margin-top:8px"><summary style="cursor:pointer;color:var(--ac);font-weight:600;font-size:13px">${t('d_need')} · ${t('d_steps')}</summary><div class="grid g2"><div><h3>${t('d_need')}</h3>${ul(REC[z.r].N[L])}</div><div><h3>${t('d_steps')}</h3>${ul(REC[z.r].P[L],1)}</div></div></details></div>`}).join('')}</div>
  ${pages>1?`<div class="pager">${Array.from({length:pages},(_,k)=>`<button class="tb" data-pg="${k+1}" aria-pressed="${st.page===k+1}">${k*per+1}–${Math.min(a.length,(k+1)*per)}</button>`).join('')}</div>`:''}${pn('sze')}</section>`};
-const SK=['open','uniq','lang_hu','lang_en','dev_m','dev_d','yt','intro','det','gal','fav','surp','csv','mob','thl','copy'],SEC=['home','flow','top','galaxy','show','role','ask','kit','paths','path','how','lab','tools','tool','an','arena','cmp','score','name','fav','changes','dl','sze'];
+const SK=['open','uniq','lang_hu','lang_en','dev_m','dev_d','yt','intro','det','gal','fav','surp','csv','mob','thl','copy'],SEC=['home','flow','top','arc','galaxy','show','role','ask','kit','paths','path','how','lab','tools','tool','an','arena','cmp','score','name','fav','changes','dl','sze'];
 V.stats=()=>!unlocked()?lockView(t('st_t'),t('st_lock'),'stats'):
  `<section><div class="lbl">${t('m.g3')}</div><h1>${t('st_t')}</h1><div class="tools" style="margin-top:12px"><span class="note" id="stx">${t('st_load')}</span><button class="btn sm" id="stref">↻ ${t('st_ref')}</button><button class="btn sm" id="stcsv">${t('exp')}</button><button class="btn sm" id="stout">${t('st_out')}</button></div>
  <label class="note" style="display:block;margin-bottom:12px"><input type="checkbox" id="stown" ${LS.get('own',false)?'checked':''}> ${t('st_own')}</label>
@@ -149,10 +149,10 @@ async function statsItems(){const el=$('#sti');el.textContent=t('st_load');const
  r.sort((a,b)=>b.v-a.v);STD.items=r;el.innerHTML=r.some(x=>x.v)?bars(r.filter(x=>x.v).slice(0,15).map(x=>({l:'#'+x.it.rank+' '+x.it.title.slice(0,46),v:x.v,href:'#/p/'+x.it.id}))):`<span class="note">0</span>`}
 /* ---------- útválasztás, megjelenítés ---------- */
 function toast(m){const e=$('#toast');e.textContent=m;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),1800)}
-function crumb(){const parts=[`<a href="#/home">AI wow IA</a>`];if(route.startsWith('p/')){const it=BY[route.slice(2)];parts.push(`<a href="#/top/all">Top 100</a>`,`<a href="#/top/cat/${it.cat}">${esc(catName(it.cat))}</a>`,`<b>#${it.rank}</b>`)}else{const lf=leaves.find(x=>x.r===route);if(lf){lf.path.forEach(k=>parts.push(esc(t('m.'+k))));parts.push(`<b>${esc(label(lf))}</b>`)}else parts.push(`<b>${esc(xTitle(route))}</b>`)}$('#crumb').innerHTML=parts.join(' › ')}
-function render(){let r=(location.hash||'#/home').replace(/^#\/?/,'')||'home';if(!r.startsWith('p/')&&!V[r])r='home';const lf0=leaves.find(x=>x.r===r);const ch=r!==route;route=r;if(GAL)GAL.alive=false;
- if(!r.startsWith('p/'))SS.set('from',r);if(ch||!render.done){openKeys=new Set(activePath());st.page=1;st.area='';if(!st.keep){st.model='';st.tool='';st.rec='';st.quick=''}st.keep=false;if(r!=='top/all'&&st.q){st.q='';$('#q').value=''}}render.done=true;
- document.documentElement.lang=L;$('#view').innerHTML=r.startsWith('p/')?V.p(r.slice(2)):V[r]();drawNav();crumb();
+function crumb(){const parts=[`<a href="#/home">AI wow IA</a>`];if(route.startsWith('p/')){const it=BY[route.slice(2)];parts.push(it.arc?`<a href="#/arc">${t('m.arc')}</a>`:`<a href="#/top/all">Top 100</a>`,`<a href="#/top/cat/${it.cat}">${esc(catName(it.cat))}</a>`,`<b>#${it.rank}</b>`)}else{const lf=leaves.find(x=>x.r===route);if(lf){lf.path.forEach(k=>parts.push(esc(t('m.'+k))));parts.push(`<b>${esc(label(lf))}</b>`)}else parts.push(`<b>${esc(xTitle(route))}</b>`)}$('#crumb').innerHTML=parts.join(' › ')}
+function render(){let r=(location.hash||'#/home').replace(/^#\/?/,'')||'home';if(r.startsWith('p/')?!BY[r.slice(2)]:!V[r])r='home';IT=setFor(r);if(st.sort==='alltime'&&r!=='arc'&&!arcOn())st.sort='score';const lf0=leaves.find(x=>x.r===r);const ch=r!==route;route=r;if(GAL)GAL.alive=false;
+ if(!r.startsWith('p/'))SS.set('from',r);if(ch||!render.done){openKeys=new Set(activePath());st.page=1;st.area='';if(!st.keep){st.model='';st.tool='';st.rec='';st.quick=''}st.keep=false;if(r!=='top/all'&&r!=='arc'&&st.q){st.q='';$('#q').value=''}}render.done=true;
+ document.documentElement.lang=L;$('#view').innerHTML=r.startsWith('p/')?V.p(r.slice(2)):V[r]();if(arcOk(r)&&AR.length){const l=$('#view .lead');if(l)l.insertAdjacentHTML('afterend',arcSw())}drawNav();crumb();
  if(location.hostname.slice(-10)!=='.github.io')$$('a[href^="media/"]').forEach(a=>{a.href='https://fecoaiall.github.io/ai-wow-ia/'+a.getAttribute('href');a.target='_blank'});
  document.title=(r.startsWith('p/')?BY[r.slice(2)].title:(lf0?label(lf0):xTitle(r)))+' – AI wow IA';xAfter(r,ch);
  if(ch)window.scrollTo(0,0);if(r==='home'){heroBg();introInit()}if(r==='galaxy')galaxyInit();if(r==='stats'&&unlocked())statsLoad();
@@ -170,8 +170,8 @@ document.addEventListener('click',e=>{const q=s=>e.target.closest(s);let b;
  if(b=q('[data-fav]')){const id=b.dataset.fav;fav.has(id)?fav.delete(id):fav.add(id);LS.set('fav',[...fav]);toast(fav.has(id)?t('favadd'):t('favdel'));if(fav.has(id))hit('fav');render();return}
  if(b=q('[data-yt]')){hit('yt');hitOnce('v_'+b.dataset.yt);return}
  if(b=q('[data-embed]')){const id=b.dataset.embed;$('#player').innerHTML=`<iframe src="${ytHost()}/embed/${id}?autoplay=1&rel=0&start=${b.dataset.start||0}" title="YouTube" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;hit('yt');return}
- if(b=q('[data-model]')){st.model=b.dataset.model;st.q='';$('#q').value='';st.page=1;if(route==='top/all'){e.preventDefault();render();window.scrollTo(0,0)}else st.keep=true;return}
- if(b=q('[data-tool]')||q('[data-rec]')){st.tool=b.dataset.tool||'';st.rec=b.dataset.rec||'';st.model='';st.q='';$('#q').value='';st.page=1;if(route==='top/all'){e.preventDefault();render();window.scrollTo(0,0)}else st.keep=true;return}
+ if(b=q('[data-model]')){st.model=b.dataset.model;st.q='';$('#q').value='';st.page=1;if(inList()){e.preventDefault();render();window.scrollTo(0,0)}else st.keep=true;return}
+ if(b=q('[data-tool]')||q('[data-rec]')){st.tool=b.dataset.tool||'';st.rec=b.dataset.rec||'';st.model='';st.q='';$('#q').value='';st.page=1;if(inList()){e.preventDefault();render();window.scrollTo(0,0)}else st.keep=true;return}
  if(q('#suball')){const d=$$('.sub details'),o=!d.every(x=>x.open);d.forEach(x=>x.open=o);return}
  if(q('#ftool')){st.tool='';render();return}if(q('#frec')){st.rec='';render();return}
  if(b=q('[data-jump]')){const el=document.getElementById(b.dataset.jump);if(el)el.scrollIntoView({behavior:'smooth',block:'start'});return}
@@ -180,16 +180,16 @@ document.addEventListener('click',e=>{const q=s=>e.target.closest(s);let b;
  if(q('#fq')){st.q='';$('#q').value='';render();return}
  if(q('#surp')){hit('surp');location.hash='#/p/'+IT[Math.floor(Math.random()*IT.length)].id;return}
  if(q('#share')){const u=route.startsWith('p/')?DATA.base+'p/'+route.slice(2)+'/':location.href;(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>toast(t('copied'))).catch(()=>prompt('URL',u));return}
- if(q('#fcsv')||q('#allcsv')){csv(IT);return}if(q('#favcsv')){csv(IT.filter(i=>fav.has(i.id)));return}
+ if(q('#fcsv')||q('#allcsv')){csv(IT);return}if(q('#arccsv')){csv(ALL);return}if(q('#arcmore')){LS.set('arc',true);render();return}if(q('#favcsv')){csv(IT.filter(i=>fav.has(i.id)));return}
  if(q('#favclr')){fav.clear();LS.set('fav',[]);render();return}
  if(q('#stref')){statsLoad();return}if(q('#stib')){statsItems();return}
  if(q('#stout')){SZE=null;SS.set('pw','');render();return}
  if(b=q('[data-area]')){st.area=b.dataset.area;st.page=1;render();return}
  if(q('#zcsv')){const rows=[['rank','project','area','idea','why','guide','prompt','url']].concat(IT.filter(i=>SZE[i.id]).map(i=>{const z=SZE[i.id];return [i.rank,i.title,T[L].zarea[z.a],z.t[L],z.w[L],REC[z.r].T[L],REC[z.r].Q[L].replace('{x}',z.x[L]),yt(i.id)]}));const u=URL.createObjectURL(new Blob(['\ufeff'+rows.map(r=>r.map(c=>'"'+String(c).replace(/"/g,'""')+'"').join(';')).join('\r\n')],{type:'text/csv'})),l=document.createElement('a');l.href=u;l.download='AI_wow_IA_SZE_muhely_'+today()+'.csv';l.click();return}
  if(q('#stcsv')){const rows=Object.entries(STD).filter(([k])=>k!=='items').map(([k,v])=>k+';'+v).concat((STD.items||[]).map(x=>'v_'+x.it.id+';'+x.v));const u=URL.createObjectURL(new Blob(['key;value\r\n'+rows.join('\r\n')],{type:'text/csv'})),l=document.createElement('a');l.href=u;l.download='AI_wow_IA_statisztika_'+today()+'.csv';l.click();return}});
-document.addEventListener('change',e=>{if(e.target.id==='fsort'){st.sort=e.target.value;st.page=1;render()}if(e.target.id==='fmodel'){st.model=e.target.value;st.page=1;render()}if(e.target.id==='stown'){LS.set('own',e.target.checked)}});
+document.addEventListener('change',e=>{if(e.target.id==='arcsw'){LS.set('arc',e.target.checked);st.page=1;hit('arcsw');const y=scrollY;render();scrollTo(0,y);return}if(e.target.id==='fsort'){st.sort=e.target.value;st.page=1;render()}if(e.target.id==='fmodel'){st.model=e.target.value;st.page=1;render()}if(e.target.id==='stown'){LS.set('own',e.target.checked)}});
 document.addEventListener('submit',e=>{if(e.target.id==='pwf'){e.preventDefault();unlock($('#pw').value.trim()).then(render).catch(x=>{const m=$('#pwm');if(m)m.textContent=x==='nocrypto'?t('z_nocrypto'):t('st_bad')})}});
-let qT;document.addEventListener('input',e=>{if(e.target.id==='q'){clearTimeout(qT);qT=setTimeout(()=>{st.q=e.target.value.trim();st.model='';st.tool='';st.rec='';st.page=1;if(route!=='top/all')location.hash='#/top/all';else{render();}},250)}});
+let qT;document.addEventListener('input',e=>{if(e.target.id==='q'){clearTimeout(qT);qT=setTimeout(()=>{st.q=e.target.value.trim();st.model='';st.tool='';st.rec='';st.page=1;if(!inList())location.hash='#/top/all';else{render();}},250)}});
 document.addEventListener('keydown',e=>{if(e.key==='/'&&!/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)){e.preventDefault();$('#q').focus()}if(e.key==='Escape')document.documentElement.classList.remove('menu')});
 addEventListener('hashchange',render);addEventListener('resize',narrow);
 setTheme(LS.get('theme','dark'));narrow();chrome();render();hitStart();

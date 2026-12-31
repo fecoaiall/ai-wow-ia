@@ -2,6 +2,8 @@
 
 Cél: a portál mindig az elmúlt kb. 15 nap 100 legnagyobb wow hatású AI-projektjét mutassa.
 
+**ALAPSZABÁLY (Feco kérése, 2026-12-31): ami egyszer felkerült, soha nem törlődik.** A top 100 mindig pontosan 100 tétel; aki kiesik belőle, az Archívumba csúszik, és 101-től folytatja a sort. Részletek: 3g. pont.
+
 ## Lépések
 1. `cp build/ranks_current.json build/prev.json` – ebből számolja a build az ÚJ jelvényt és a helyezésváltozást.
 2. Jelöltgyűjtés (cél: 150+ jelölt, ebből 100 marad):
@@ -40,9 +42,8 @@ Cél: a portál mindig az elmúlt kb. 15 nap 100 legnagyobb wow hatású AI-proj
      lab, kom, vez. Az ötlet Feco munkairányaihoz igazodjon (járműipar és önvezetés, védelmi innováció és kritikus infrastruktúra,
      drón és földi robot, motorsport és hallgatói csapatok, tananyagfejlesztés, laborok, pályázat, egyetemi kommunikáció, vezetés),
      de csak általános, nyilvánosan is vállalható formában: személynév, belső ügy, szerződés, partner nem szerepelhet benne.
-     A kiesett videók sorai törölhetők.
-   - `AWI_PW=<jelszó> python3 build/sze_tool.py enc build/sze.txt`, majd a buildet is `AWI_PW` beállításával futtasd
-     (így ellenőrzi, hogy mind a 100 videóhoz van ötlet). A végén töröld a `build/sze.txt` fájlt.
+A kiesett videók ötletei megmaradnak: az `enc` összefésül, így elég csak az új sorokat megírni.   - `AWI_PW=<jelszó> python3 build/sze_tool.py enc build/sze.txt`, majd a buildet is `AWI_PW` beállításával futtasd
+     (így ellenőrzi, hogy mind a 100 és minden archív videóhoz van ötlet). A végén töröld a `build/sze.txt` fájlt.
 4. `build/meta.json`: `version` növelése, `from` = mai nap − 15, `to` = mai nap, a `changes` lista ELEJÉRE új
    bejegyzés (hu + en): hány új belépő, kik estek ki, a legnagyobb emelkedők, új modellek.
 5. `sh build/publish.sh`, majd `python3 build/test.py` (ERRORS [] és OVERFLOW nélkül).
@@ -69,10 +70,22 @@ szerepelhet olvasható formában a repóban.
 
 - `W`: a YouTube „legtöbbször visszanézett” csúcsának másodperce (a csúcs kezdete mínusz 3 mp). Csak akkor vedd fel, ha a csúcs a videó 4%-a után és 92%-a előtt van, az intenzitása legalább 0,5, és nem szponzori vagy elköszönő rész.
 - `WL`, `C`, `F`: címke, a videóban elhangzott buktató, illetve idő- és költségadat. **Csak az átiratban ténylegesen szereplő állítás** kerülhet be, a készítő közléseként megfogalmazva.
-- Gyűjtés (csak ha a Claude in Chrome elérhető): a YouTube-on egyesével, lassan nyisd meg a videókat, a leírás alatti „Átirat megjelenítése” gombbal olvasd be a feliratot, a csúcsot a `/youtubei/v1/next` válasz `MARKER_TYPE_HEATMAP` listájából vedd. Párhuzamos kérés tilos. Ha a Chrome nem érhető el, az új videók bejegyzés nélkül maradnak (ilyenkor a fejezetjelölés és az általános buktató látszik); a kieső videók sorait töröld.
+- Gyűjtés (csak ha a Claude in Chrome elérhető): a YouTube-on egyesével, lassan nyisd meg a videókat, a leírás alatti „Átirat megjelenítése” gombbal olvasd be a feliratot, a csúcsot a `/youtubei/v1/next` válasz `MARKER_TYPE_HEATMAP` listájából vedd. Párhuzamos kérés tilos. Ha a Chrome nem érhető el, az új videók bejegyzés nélkül maradnak (ilyenkor a fejezetjelölés és az általános buktató látszik); a kieső videók sorai maradhatnak.
 - Futtatás: `python3 build/deep_src.py` (a build előtt).
 
 ## 3f. Megosztható oldalak és archívum (v1.5)
 
 - A build minden kiadásnál újraírja a `p/<videóazonosító>/` megosztható oldalakat, a `badge/` jelvényeket, az `embed.html` dobozt, a `sitemap.xml`-t és az `archive/<kiadás napja>/` másolatot; a `publish.sh` ezeket a repó gyökerébe másolja. A kiesett videók `p/` és `badge/` mappáit ne töröld (a régi megosztott linkek működjenek tovább).
 - Ha a portál saját domainre költözik, a teljes címet (perjellel a végén) a `build/BASE_URL` fájlba kell írni; minden megosztható cím ebből készül.
+
+
+## 3g. Archívum (v1.7) – `build/vault.json`
+
+- **Működés:** a `vault.json` az állandó tár. A build minden futáskor beírja a 100 aktuális tétel teljes tartalmát (szövegek, pontok, útmutató, videóadat, kiadásonkénti helyezés). Ami a tárban megvan, de az `items.txt`-ben már nincs, az automatikusan az Archívum része. Kézzel semmit nem kell átmozgatni. A tárból tilos törölni; a mentés és a `test3.py` is megállítja, ha tétel tűnne el.
+- **Kiesés:** a videó sorát egyszerűen vedd ki az `items.txt`-ből. A `how.txt` és a `deep_src.py` sorai maradhatnak vagy törölhetők, a tár megőrzi a tartalmukat.
+- **Amit nem szabad törölni:** modell (`MODELS`), téma (`CATS`), eszköz (`tools.txt`), útmutató-típus (`recipes.txt`, `extra.json`), mert archív tétel hivatkozhat rá. A build jelzi, ha hiányzik.
+- **Pontszám frissítése (minden kiadásnál kötelező, ha a Chrome elérhető):** az archív tételek friss megtekintésszámát is kérd le (egyesével, legalább 0,7 mp szünettel), és add át az `addviews.py`-nak. Ebből a build újraszámolja az Elérést és az összpontszámot; a négy szerkesztői szempont nem változik. Ha az archívum 300 tételnél nagyobb, futásonként a 300 legrégebben frissített elég. Ha a Chrome nem érhető el, az utolsó ismert szám marad.
+- **Visszatérés:** ha egy archív tétel megjelenési dátuma még az időszakba esik, és a frissített pontszáma nagyobb a 100. helyezettnél, tedd vissza az `items.txt`-be a leggyengébb helyére (a `how.txt`-ben is legyen meg a bejegyzése).
+- **Sorrend:** az Archívum 101-től, pontszám szerint. Mivel a top 100 az elmúlt kb. 15 napot mutatja, egy archív tétel pontszáma lehet magasabb, mint a 100. helyezetté; az összevetést az „Örökranglista” rendezés adja.
+- **Felület:** „Archívum” oldal, „Archívummal együtt” kapcsoló a témákban, szinteknél, elemzésekben, eszköz- és szerepoldalakon; a kezdőlap, a Wow-folyam, a galaxis és az Előadás mód mindig a top 100-at mutatja.
+- **Ellenőrzés:** `cd build && python3 test3.py` is fusson le hiba nélkül (a `test.py` és a `test2.py` mellett).

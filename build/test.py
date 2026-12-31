@@ -1,6 +1,6 @@
 import sys,json
 from playwright.sync_api import sync_playwright
-routes=['home','flow','show','role/okt','role/fej','ask','kit','paths','path/video','lab','tools','tool/blender','tool/chatgpt','arena','cmp','top/all','top/tier/S','top/cat/w3d','p/suIHOhNhgao','p/NBAoDrQbvq4','p/aa6wJacGy48','how','an/views','an/tools','galaxy','sze','an/overview','an/models','an/creators','an/timeline','score','name','fav','changes','dl','stats']
+routes=['home','flow','show','role/okt','role/fej','ask','kit','paths','path/video','lab','tools','tool/blender','tool/chatgpt','arena','cmp','top/all','arc','p/HvfY1vjP0EQ','top/tier/S','top/cat/w3d','p/suIHOhNhgao','p/NBAoDrQbvq4','p/aa6wJacGy48','how','an/views','an/tools','galaxy','sze','an/overview','an/models','an/creators','an/timeline','score','name','fav','changes','dl','stats']
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox'])
     errs=[]
@@ -8,12 +8,14 @@ with sync_playwright() as p:
         pg=b.new_page(viewport={'width':W,'height':H}); pg.add_init_script('window.__NOHIT=1')
         pg.on('console',lambda m:errs.append(m.text) if m.type=='error' and 'ERR_' not in m.text and 'Failed to load resource' not in m.text else None); pg.on('pageerror',lambda e:errs.append('PAGEERR '+str(e)))
         pg.goto('file://'+__import__('os').path.dirname(__import__('os').path.abspath(__file__))+'/dist/index.html'); pg.wait_for_timeout(600)
-        for r in routes:
+        for r in routes+['ARC']+routes:
+            if r=='ARC': pg.evaluate("localStorage.setItem('awi_arc','true')"); tag+='A' if len(tag)==1 else ''; continue
             pg.evaluate(f"location.hash='#/{r}'"); pg.wait_for_timeout(350)
             m=pg.evaluate("[document.documentElement.scrollWidth,innerWidth,document.documentElement.scrollHeight,document.querySelector('#nav').scrollWidth,document.querySelector('#nav').clientWidth,document.querySelectorAll('#nav a,#nav button').length]")
             flag='' if m[0]<=m[1] and m[3]<=m[4] else '  <<< OVERFLOW'
-            if tag in 'dm' or flag: print(tag,r,m,flag)
-            if tag in 'dm' and r in ('home','flow','role/okt','kit','path/video','lab','tool/blender','arena','cmp','p/suIHOhNhgao','top/all','show','ask'): pg.screenshot(path=f'shot_{tag}_{r.replace("/","_")}.png')
+            if flag or tag in 'dm': print(tag,r,m,flag)
+            if tag[0] in 'dm' and r in ('arc','top/cat/robot','p/HvfY1vjP0EQ','an/timeline','home','flow','role/okt','kit','path/video','lab','tool/blender','arena','cmp','p/suIHOhNhgao','top/all','show','ask'): pg.screenshot(path=f'shot_{tag}_{r.replace("/","_")}.png')
+        pg.evaluate("localStorage.removeItem('awi_arc')"); tag=tag[0]
         if tag=='m':
             pg.evaluate("location.hash='#/top/cat/robot'"); pg.wait_for_timeout(200); pg.click('#ham'); pg.wait_for_timeout(400); pg.screenshot(path='shot_m_menu.png')
         if tag=='d':
