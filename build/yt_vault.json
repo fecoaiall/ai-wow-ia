@@ -1,0 +1,2802 @@
+{
+"aiexplained-official": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+466000,
+122000
+]
+],
+"r": [
+[
+"2026-12-31",
+7,
+85
+]
+],
+"line": "aiexplained-official|UCNJ1Ymd5yFuUPtn21xtRbbw|466000|167|122000|100|13|30/365|7GZkLqD6qJg 384000 Astra-6.3, Model 7, and Hyper-Acceleration~S402tNrNeg4 148000 The NSA Steps In, as US Govt Grasps Seriousness of AI~KGA7B_c_S4s 164000 Anthropic IPOs, GPT 6.2 Astra Arrives, But There’s a Bigger…|Mqg3aTGNxZ0 917000 'Sparks of AGI' - Bombshell GPT-4 Paper: Fully Read w/ 15 Re…~Spuza-KwTJ4 860000 GPT 6 Astra, so good even OpenAI are worried~O8GUH0_htRM 537000 GPT 4 Got Upgraded - Code Interpreter (ft. Image Editing, MP…",
+"ed": "aiexplained-official|AI Explained|hir,kut|28,24,13|3|Nyugodt hangú, forrásokra épülő elemzések az új modellekről és a mögöttük lévő tanulmányokról.|Calm, source-based analysis of new models and the papers behind them.|Ha csak egy hírcsatornára van időd, ez legyen az: előbb elolvassa a dokumentumokat, és csak utána mond véleményt.|If you have time for only one news channel, make it this one: it reads the documents first and gives an opinion after.|Ritkábban jelentkezik, mint a napi hírcsatornák.|Publishes less often than the daily news channels."
+},
+"mreflow": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+1050000,
+172000
+]
+],
+"r": [
+[
+"2026-12-31",
+17,
+82
+]
+],
+"line": "mreflow|UChpleBmo18P08aKCIgti38g|1050000|889|172000|97|9|30/90|JZEhiOPv0Fs 168000 I Asked Claude Opus 5.6 to Impress Me...~shv234jzvXY 172000 AI News: We Got A Flood of New AI This Week!~LMPo_oh-T1U 124000 ChatGPT Just Changed How I Use My Computer|aaKKN4X9QRA 1500000 21 Mobile AI Apps You Won't Believe Are Free~pc8ftlzB2D0 1200000 This Is Better Than ChatGPT (With Prompting Guide)~Vq3k6ju3Ax0 919000 Creating AI Generated Logos Using MidJourney",
+"ed": "mreflow|Matt Wolfe|hir,min|26,16,15|3|Heti hírösszefoglalók és eszközpróbák, széles közönségnek.|Weekly news roundups and tool tests for a broad audience.|Egy heti adásból képben maradsz az új eszközökkel; tanszéki vagy céges eszközválasztáshoz jó kiindulás.|One weekly episode keeps you up to date on new tools; a good start for choosing tools for a team.|Inkább áttekint, mint mélyre ás.|Gives an overview rather than depth."
+},
+"WesRoth": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+339000,
+120000
+]
+],
+"r": [
+[
+"2026-12-31",
+86,
+71
+]
+],
+"line": "WesRoth|UCqcbQf6yw5KzRoDDcZ_wBSw|339000|910|120000|80|1|30/60|nawYK1_mJ4g 68000 Google Gemini JUST got hacked...~yOYZ9heWHWs 120000 Anthropic just got CAUGHT red handed...~Z4VF2JsL-GU 111000 Anthropic's Model 7 is a bit \"TOO SMART\"|0JPQrRdu4Ok 1600000 AI Researchers SHOCKED After OpenAI's New o1 Tried to Escape…~rxpV3QLV-pg 1000000 OpenAI’s “Alien Math” Is Freaking People Out~q05kiN7P-eY 686000 OpenAI's \"AGI Pieces\" SHOCK the Entire Industry! AGI in 7 Mo…",
+"ed": "WesRoth|Wes Roth|hir|20,14,12|2|Szinte napi hírkommentár a nagy laborok történéseiről.|Near-daily commentary on what the big labs are doing.|Gyorsan jelzi, miről beszél a szakma, és gyakran teszi idézhető kontextusba.|Quickly signals what the field is talking about and adds context.|Erősen felfokozott címek; a lényeget érdemes az eredeti forrásban ellenőrizni.|Very heated titles; check the key claims at the original source."
+},
+"TheAiGrid": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+440000,
+165000
+]
+],
+"r": [
+[
+"2026-12-31",
+90,
+70
+]
+],
+"line": "TheAiGrid|UCbY9xX3_jW5c2fjlZVBI4cg|440000|1000|165000|93|1|30/30|3RJKd9RCxaE 234000 2027 Is Going To Be Absolutely Insane~4EVeEtit6bY 134000 Anthropic Just Made a Very Strange Move~TdyQv4GQ7xk 148000 We May Have Just Witnessed the Beginning of AGI|-a6E-r8W2Bs 3900000 Googles GEMINI Just SHOCKED The ENTIRE INDUSTRY! (GPT-4 Beat…~GiKvPJSOUmE 2500000 OpenAI's NEW \"AGI Robot\" STUNS The ENITRE INDUSTRY (Figure 0…~a1Z12O5abgU 2100000 Googles New AI Glasses Are The Future Of AI (Android XR Expl…",
+"ed": "TheAiGrid|TheAIGRID|hir|19,13,12|1|Napi hírvideók új modellekről, robotokról és jóslatokról.|Daily news videos on new models, robots and predictions.|Széles merítés: humanoid robotokról is rendszeresen beszámol.|Wide coverage, including regular reports on humanoid robots.|Sok a túlzó cím és a spekuláció.|Many exaggerated titles and speculation."
+},
+"theAIsearch": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+787000,
+398000
+]
+],
+"r": [
+[
+"2026-12-31",
+10,
+84
+]
+],
+"line": "theAIsearch|UCIgnGlGkVRhd4qNFcEwLL4A|787000|514|398000|97|4|30/90|-XTJ6clj_GM 305000 GPT Ada, Opus 5.6, cancer fraud, AI weddings, Anthropic cont…~gnu19oapAd4 505000 The insane progress of AI~_mWaFIeaLiU 685000 Skydive, realtime waifus, Gemini Helium, Kling 4.5, Seedance…|_JXbvSTGPoo 1900000 How to Sound Like an Anime Girl With This New AI Voice Changer~IrWtw9ehB2g 1800000 GPT-5 is a freak~1aM1KYvl4Dw 1800000 You don't understand AI until you watch this",
+"ed": "theAIsearch|AI Search|hir,film,lok|27,17,14|3|Sűrű heti körképek és telepítési útmutatók, sok nyílt forrású eszközzel.|Dense weekly roundups and install guides with many open-source tools.|Itt bukkannak fel leghamarabb a kipróbálható kép-, videó- és hangmodellek; jó ötletbánya bemutatókhoz.|Usable image, video and audio models surface here first; a great source of demo ideas.|A heti csomag nagyon tömör, a részletekhez külön kell utánanézni.|The weekly bundle is very dense; details need extra reading."
+},
+"MattVidPro": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+305000,
+21000
+]
+],
+"r": [
+[
+"2026-12-31",
+95,
+68
+]
+],
+"line": "MattVidPro|UC5Wz4fFacYuON6IKbhSa7Zw|305000|722|21000|87|8|30/180|QaIkIWzN0Pg 30000 Claude Opus 5.6 Is a 3D Game Dev Genius~T6gMLSDLb9c 39000 OpenAI Just Showed Off Its Internal AI Supermodel~B2e6hsOx9Yc 22000 Alibaba Drops HappyWan, New AI Video Model vs Seedance 2.5|e_q0Ci5YVlI 3200000 How to Find Diamonds in Minecraft~edOadQ3UnI8 2500000 Find Diamonds in Minecraft FAST - BEST TUTORIAL~cogvPZd6EVo 1500000 Minecraft PE V.S. Minecraft PC Comparison",
+"ed": "MattVidPro|MattVidPro|hir,film|21,13,14|2|Kötetlen hangvételű tesztek, főleg videó- és játékgeneráló modellekről.|Informal tests, mainly of video and game generating models.|Jól látszik nála, mit tud egy új modell az első napon, szerkesztett reklám nélkül.|Shows well what a new model can do on day one, without polished marketing.|A legnézettebb videói régi Minecraft-anyagok, ez ne tévesszen meg.|Its most viewed videos are old Minecraft clips, so do not be misled."
+},
+"matthew_berman": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+659000,
+180000
+]
+],
+"r": [
+[
+"2026-12-31",
+35,
+80
+]
+],
+"line": "matthew_berman|UCawZsQWqfGSbCI5yjkdVkTA|659000|1300|180000|92|1|24/30|X0w_iz7OM_o 311000 What Anthropic Hid Inside Claude Desktop~eDYEtCdAZlA 313000 What the Hell Is Anthropic Doing?~8uLH3ik23T0 373000 Claude Opus 5.6 Is the Most Confusing AI I’ve Ever Used|DlnJlG1SOZo 1200000 Rabbit R1: The First Personal AI AGENT Device NO ONE Saw Com…~uGOLYz2pgr8 1100000 Microsoft CEO’s Shocking Prediction: “Agents Will Replace AL…~_1Fp1A1JWT4 979000 Elon Musk files BOMBSHELL LAWSUIT against OpenAI (“They Achi…",
+"ed": "matthew_berman|Matthew Berman|hir,lok|24,16,14|2|Modelltesztek, hírek és interjúk iparági szereplőkkel.|Model tests, news and interviews with industry people.|Ugyanazokkal a feladatokkal méri az új modelleket, így össze lehet őket hasonlítani.|Tests new models with recurring tasks, so they can be compared.|Az utóbbi időben több a véleményvideó, élesebb címekkel.|Lately more opinion pieces with sharper titles."
+},
+"intheworldofai": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+263000,
+114000
+]
+],
+"r": [
+[
+"2026-12-31",
+93,
+69
+]
+],
+"line": "intheworldofai|UC2WmuBuFq6gL08QYG-JjXKw|263000|1300|114000|100|0|30/28|0m3FgX72bB4 10000 GLM 5.5 IS THE BEST OPEN Model? Grok 5, Gemini 4 Neon 2 & Ge…~Y3inxV2nkFY 59000 Blood: A Programming Language Made for AI Agents~kImOvvzNGw4 74000 Grok 4.8 HUGE LEAK! Gemini 4 Neon 2, Fable 5.5, MAGI-2 & Mor…|SbwkGpaESGk 404000 Gemini 3.5? Google's Greatest Model Ever? Most Powerful, Che…~Nc0atfTrI-A 334000 Databutton: First EVER Reasoning AI Full-Stack Developer wit…~aZMKzHhlTh8 333000 HUGE GPT-7 BEL UPDATE! Claude REA BANNED, Gemini 4 Carbon Is…",
+"ed": "intheworldofai|WorldofAI|hir,kod|20,12,12|1|Napi többszöri videó új modellekről és fejlesztőeszközökről.|Several videos a day about new models and developer tools.|Szinte minden új kódolóeszköz megjelenik nála, ezért keresőnek jó.|Almost every new coding tool shows up here, so it works as a lookup.|Sok a kiszivárgott, meg nem erősített hír.|A lot of leaked, unconfirmed news."
+},
+"AIDailyBrief": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+590000,
+7900
+]
+],
+"r": [
+[
+"2026-12-31",
+31,
+80
+]
+],
+"line": "AIDailyBrief|UCKelCK4ZaO6HeEI1KQjqzWA|590000|1500|7900|93|1|30/30|qP3nuKW7Hwo 4700 How What Using AI Means Changed This Year~zVrcMZuhml0 4600 The Most Important AI Stories of 2026~1UDYWmmcplE 7800 The New Age of AI Models We Can t Use|oiSIuHlvorA 3100000 How to Design an AI Native Engineering Organization~TibOeou4cIg 267000 Moltbook, the Agent Social Nework, is the Craziest AI Phenom…~8Qq2KEvE_xo 159000 AI Reveals Text In Ancient Greek Scroll Destroyed in Vesuviu…",
+"ed": "AIDailyBrief|The AI Daily Brief|hir,str|26,18,14|3|Napi podcast: a nap hírei, utána egy téma üzleti és stratégiai elemzése.|A daily podcast: headlines, then one topic analysed for business and strategy.|Vezetői szemmel a leghasznosabb napi adás; autóban is hallgatható.|The most useful daily show from a leader’s viewpoint; works in the car too.|Beszélgetős műfaj, képernyőn kevés látnivalóval.|Talk format with little to see on screen."
+},
+"NateBJones": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+334000,
+54000
+]
+],
+"r": [
+[
+"2026-12-31",
+23,
+81
+]
+],
+"line": "NateBJones|UC0C-17n9iuUQPylguM1d-lQ|334000|1200|54000|90|1|30/30|zoQIBh8mDkA 44000 Claude Opus 5.6 vs Sonnet 5.6: Stop Using the Wrong Model!~wtEzkMzKj1A 26000 Scammers Are Using AI To Target Your Family. 5 AI Skills To…~we5kyHc751I 63000 3 AI Skills For 2027 That Can Give You An Edge Over Someone…|CbH_hTv5xfc 416000 7 AI Predictions For 2027 (And Why You Can Stop Chasing Ever…~1qGH6NwTj3o 404000 GPT-6 Astra Doesn't Need Your Instructions Anymore.~RaAFquzj5B8 391000 Apple Just Positioned Itself for the Next Trillion Dollars",
+"ed": "NateBJones|Nate B Jones – AI News & Strategy|str,min|26,18,13|3|Napi stratégiai gondolatok arról, hogyan változtatja meg az AI a munkát.|Daily strategic thinking on how AI changes work.|Konkrét munkamódszereket ad: melyik modellt mire, és hogyan adj ki feladatot.|Offers concrete working methods: which model for what and how to delegate.|Napi ütem mellett nem minden rész egyformán erős.|At a daily pace not every episode is equally strong."
+},
+"CalebWritesCode": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+131000,
+84000
+]
+],
+"r": [
+[
+"2026-12-31",
+47,
+78
+]
+],
+"line": "CalebWritesCode|UCuU9jE4MHHEIyYMbDfUPSew|131000|145|84000|43|8|30/90|ihOMQ3LY3-Y 14000 Authentication is hard..~PD7CSTQSFI0 33000 Mistral 5 Nano/Flash explained..~dPesXIRFC2U 40000 Recursive Self-Improvement explained in 12min..|1a1VXDdIyrk 1000000 Agent Harness explained in 8min..~vj7hysh0mOI 858000 Jev explained in 7min..~3WbXyUolFA0 533000 Qwen3.8 27B is something else..",
+"ed": "CalebWritesCode|Caleb Writes Code|hir,alap|24,18,15|3|Rövid, ábrákkal teli magyarázók egy-egy új modellről vagy fogalomról.|Short, diagram-rich explainers on a single model or concept.|Tíz perc alatt megértesz egy új fogalmat; órai felvezetőnek is jó.|Explains a new concept in ten minutes; also good as a class opener.|Rövidsége miatt a korlátokról kevesebbet mond.|Being short, it says less about limitations."
+},
+"TwoMinutePapers": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+1850000,
+257000
+]
+],
+"r": [
+[
+"2026-12-31",
+1,
+89
+]
+],
+"line": "TwoMinutePapers|UCbfYPyITQ-7l4upoX8nvctg|1850000|1100|257000|90|8|30/90|DUvM458rSL4 131000 OpenAI Just Dropped A Million Dollar Math Bombshell~WsdgTvE8N4A 424000 DeepSeek’s New AI: This Is Where It Gets Insane~OvlxQGTuwow 263000 OpenAI’s GPT 6.3 Astra Is Getting Harder To Control|Lu56xVlZ40M 11000000 OpenAI Plays Hide and Seek…and Breaks The Game! 🤖~SsJ_AusntiU 4400000 This AI Learned Boxing…With Serious Knockout Power! 🥊~54YvCE8_7lM 2900000 Is Simulating Soft and Bouncy Jelly Possible? 🦑",
+"ed": "TwoMinutePapers|Two Minute Papers|kut,d3|26,21,15|3|Friss kutatási eredmények néhány percben, sok szimulációval és grafikával. Készítője, Zsolnai-Fehér Károly magyar kutató.|Fresh research results in minutes, with plenty of simulation and graphics. Made by the Hungarian researcher Károly Zsolnai-Fehér.|A legjobb kedvcsináló a kutatáshoz: hallgatóknak is bátran ajánlható, és magyar kötődése is van.|The best appetiser for research: safe to recommend to students, and it has Hungarian roots.|Lelkes hangnem; a módszer korlátaihoz a cikket is érdemes megnyitni.|Enthusiastic tone; open the paper for the limits of the method."
+},
+"YannicKilcher": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+334000,
+34000
+]
+],
+"r": [
+[
+"2026-12-31",
+49,
+78
+]
+],
+"line": "YannicKilcher|UCZHmQk67mSJgfCCTn7xBfew|334000|487|34000|77|8|30/730|VkgAyJrsYdA 39000 Native Position Reindexing for Sparse Attention [Paper Review]~xHi8PUIVyoo 14000 I BUILT A FULLY AUTOMATIC MANSPLAINER~taCVT5vDAk0 26000 TiDAR: Think in Diffusion, Talk in Autoregression (Paper Ana…|efPrtcLdcdM 1000000 GPT-4chan: This is the worst AI ever~mIZLGBD99iU 894000 Did Google's LaMDA chatbot just become sentient?~iDulhoQ2pro 825000 Attention Is All You Need",
+"ed": "YannicKilcher|Yannic Kilcher|kut|24,25,11|2|Részletes cikkelemzések, soronként végigvezetve, kritikus szemmel.|Detailed paper reviews, walked through line by line with a critical eye.|Megmutatja, hogyan kell egy AI-cikket kétkedve olvasni; doktoranduszoknak alapmű.|Shows how to read an AI paper sceptically; essential for PhD students.|Előismeret kell hozzá, és rendszertelenül jelentkezik.|Needs prior knowledge and appears irregularly."
+},
+"MachineLearningStreetTalk": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+223000,
+23000
+]
+],
+"r": [
+[
+"2026-12-31",
+63,
+76
+]
+],
+"line": "MachineLearningStreetTalk|UCMLtBahI5DMrt0NPvDSoIRQ|223000|452|23000|70|6|30/300|gNyceR67wOg 32000 Chomsky's Mentee on Language and AI — Yosef Grodzinsky~phJuX__-a5Q 20000 When Can We Trust a Proof the Computer Has Checked? (Jeremy…~io7qhEjJoik 20000 What a Squirrel Does That LLMs Don't (Michael Tomasello)|axuGfh4UR9Q 953000 The Ghost in the Machine — Noam Chomsky~sJXn4Cl4oww 656000 This is why Deep Learning is really weird.~URtF_UHYBSo 568000 The Elegant Math Behind Machine Learning",
+"ed": "MachineLearningStreetTalk|Machine Learning Street Talk|kut,str|23,25,10|2|Hosszú, mély beszélgetések kutatókkal az intelligencia természetéről.|Long, deep conversations with researchers on the nature of intelligence.|A hangos jóslatok ellensúlya: a valódi elméleti vitákat hallod.|A counterweight to loud predictions: you hear the real theoretical debates.|Több órás részek, sok filozófiával.|Episodes run for hours, with much philosophy."
+},
+"code4AI": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+92200,
+4400
+]
+],
+"r": [
+[
+"2026-12-31",
+78,
+73
+]
+],
+"line": "code4AI|UCfOvNb3xj28SNqPQ_JIbumg|92200|1600|4400|96|0|26/28|JjZ6QJUVGOs 5300 New Transformer Model - New Physical AI~lV3Ea3Sqmn0 3000 Qwen Generates Robot Skills w/ 9,342 Tokens (PART II)~964Amr0vv4k 3200 When Physics Moves Faster Than AI Can Think|Fm68I-phaiY 92000 Harvard Presents NEW Knowledge-Graph AGENT (MedAI)~YVU5wAA6Txo 71000 PEFT LoRA Explained in Detail - Fine-Tune your LLM on your l…~jxB-lQyAAxU 66000 The Truth about AI is Devastating: Proof by MIT, Harvard",
+"ed": "code4AI|Discover AI|kut|22,23,9|2|Napi feldolgozás a legfrissebb előnyomatokról: ügynökök, következtetés, robotika.|Daily takes on the newest preprints: agents, reasoning, robotics.|Kutatónak gyors szűrő: megtudod, melyik cikket érdemes elolvasnod.|A fast filter for researchers: tells you which paper is worth reading.|Előnyomatokra épül, amelyek még nem mentek át bírálaton.|Based on preprints that have not been peer reviewed."
+},
+"AICoffeeBreak": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+65600,
+9400
+]
+],
+"r": [
+[
+"2026-12-31",
+81,
+72
+]
+],
+"line": "AICoffeeBreak|UCobqgqE4i5Kf7wrxRxhToQA|65600|144|9400|80|90|30/1095|796GVFTFiB0 13000 Reducing Hallucinations: Merlin-Arthur Training and Evaluati…~UwX5zzjwb_g 6900 Google's new VaultGemma model – Differential Privacy explained~firXjwZ_6KI 68000 Flow-Matching vs Diffusion Models explained side by side|KEv-F5UkhxU 120000 What is LoRA? Low-Rank Adaptation for finetuning LLMs EXPLAI…~J87hffSMB60 103000 How does Stable Diffusion work? – Latent Diffusion Models EX…~vrF3MtGwD0Y 103000 MAMBA and State Space Models explained SSM explained",
+"ed": "AICoffeeBreak|AI Coffee Break with Letitia|kut,alap|23,24,14|2|Kutató által készített, tömör és szemléletes cikkmagyarázók.|Compact, visual paper explainers made by a researcher.|A LoRA, a diffúzió vagy a flow matching nála érthető meg a legrövidebben.|LoRA, diffusion or flow matching: the shortest route to understanding them.|Ritkán jelenik meg új rész.|New episodes are rare."
+},
+"SebastianRaschka": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+105000,
+27000
+]
+],
+"r": [
+[
+"2026-12-31",
+24,
+81
+]
+],
+"line": "SebastianRaschka|UC_CzsS7UTjcxJ-xXp1ftxtA|105000|321|27000|97|9|30/730|8LkGYz-yUhQ 18000 [Podcast] Is It Still Worth Learning to Code in the Age of AI?~h8BWBNyeZhQ 7300 [Podcast] Looped Transformers, Qwen4 on the DGX Spark, and t…~msp69FR5NZs 28000 Build A Reasoning Model From Scratch 8: Distillation|yAcWnfsZhzo 284000 Build an LLM from Scratch 1: Set up your code environment~quh7z1q7-uc 179000 Building LLMs from the Ground Up: A 3-hour Coding Workshop~kPGTx4wcm_w 158000 Developing an LLM: Building, Training, Finetuning",
+"ed": "SebastianRaschka|Sebastian Raschka|kut,alap|26,25,12|3|Nyelvi modellek építése a nulláról, könyvekhez kapcsolódó kódolós sorozatokkal.|Building language models from scratch, with coding series tied to his books.|Ha tantárgyat építenél LLM-ekről, ez a leghasználhatóbb váz.|If you were building a course on LLMs, this is the most usable backbone.|Python- és PyTorch-tudást feltételez.|Assumes Python and PyTorch skills."
+},
+"umarjamilai": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+94800,
+65000
+]
+],
+"r": [
+[
+"2026-12-31",
+71,
+74
+]
+],
+"line": "umarjamilai|UCtAcpQcYerN8xxZJYTfWBMw|94800|25|65000|60|120|25/1095|XoGvCBRnwLs 61000 Building a distributed training framework from first princip…~zy8ChVd_oTM 118000 Flash Attention derived and coded from first principles with…~vAmKB7iPkWw 151000 Coding a Multimodal (Vision) Language Model from scratch in…|bCz4OMemCcA 841000 Attention is all you need (Transformer) - Model explanation…~ISNdQcPhsts 422000 Coding a Transformer from scratch on PyTorch, with full expl…~ZBKpAp_6TGI 228000 Coding Stable Diffusion from scratch in PyTorch",
+"ed": "umarjamilai|Umar Jamil|kut,alap|25,25,12|2|Ritka, de nagyon alapos videók: transzformer, diffúzió, elosztott tanítás elejétől a végéig.|Rare but very thorough videos: transformers, diffusion, distributed training end to end.|Egy-egy videója felér egy féléves gyakorlattal.|A single video can equal a semester’s lab.|Évente csak néhány anyag készül.|Only a few videos a year."
+},
+"jbhuang0604": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+53800,
+21000
+]
+],
+"r": [
+[
+"2026-12-31",
+20,
+82
+]
+],
+"line": "jbhuang0604|UCkQS_dP6GJTmYnMlox-YiKQ|53800|92|21000|83|2|29/210|QZp5xhnp_yk 50000 The World's Smallest MNIST Classifier~Ruu78_XjEm4 7400 How AI Turns One Image Into a 3D World~v3gYns1j3iY 22000 How This Robot Brain Learned to Do Long Tasks [Pi-1]|QAkNwKhwPCI 173000 Miss Korea 2013 Contestants Face Morphing~Y-o545eYjXM 132000 How Attention Got So Efficient [GQA/MLA/DSA]~AGehkbQrBpY 122000 70-Year-Old K-means Just Got 10× Faster e-means",
+"ed": "jbhuang0604|Jia-Bin Huang|kut,rob|24,24,14|3|Egyetemi professzor rövid, animált magyarázói: figyelem, 3D-rekonstrukció, robotmodellek.|A professor’s short animated explainers: attention, 3D reconstruction, robot models.|Pontosan a gépi látás és a robotika határán mozog, ami járműves és drónos munkához is kell.|Sits right between machine vision and robotics, which vehicle and drone work needs.|Tömör, ezért néha meg kell állítani.|Dense, so you sometimes need to pause."
+},
+"juliaturc1": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+88600,
+51000
+]
+],
+"r": [
+[
+"2026-12-31",
+39,
+79
+]
+],
+"line": "juliaturc1|UCMUy_WsUIYbM_hKR9drb9dA|88600|45|51000|64|9|22/365|lHt20Ink8Zs 54000 RL is an infrastructure problem now~npeTPuhI454 91000 Recursive Self-Improvement: What's the actual evidence?~LElQ0yhTGL8 64000 The game theory of AI alignment|yTXHZxXXjPI 351000 It’s von Neumann’s fault GPU · TPU · LPU~kOD9rMhn4f4 301000 How far are we from \"Her\"?~KnCRTP11p5U 225000 Why are Transformers replacing CNNs?",
+"ed": "juliaturc1|Julia Turc|kut,alap|24,23,14|3|Kutatói háttérrel készült, igényes magyarázók hardverről, tanításról és biztonságról.|Polished explainers with a research background: hardware, training and alignment.|A „miért így működik?” kérdésekre válaszol, túlzás nélkül.|Answers “why does it work this way?” without hype.|Még kevés videó van a csatornán.|The channel still has few videos."
+},
+"avb_fj": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+41000,
+21000
+]
+],
+"r": [
+[
+"2026-12-31",
+68,
+75
+]
+],
+"line": "avb_fj|UC6MhHkSosYXAD-LTXBWyLMg|41000|94|21000|86|4|28/365|pPJJqv7VTjk 12000 Inside an LLM's Refusal Circuit (How to Trace & Break It)~l2oFyzqTtrI 15000 You need to learn LLM Mechanistic Interpretability right now…~49z6LWc3BXc 27000 You need to learn about LLM Swarm Orchestration right now!|bZcKYiwtw1I 171000 Finetune LLMs to teach them ANYTHING with Huggingface and Py…~7zpz_AlFW2w 76000 Kolmogorov Arnold Networks (KAN) Paper Explained - An exciti…~_ROckQHGHsU 72000 Complete DSPy Tutorial - Master LLM Prompt Programming in 8…",
+"ed": "avb_fj|Neural Breakdown with AVB|kut,kod|22,22,13|2|Cikkek és módszerek kóddal együtt: finomhangolás, értelmezhetőség, ügynökrajok.|Papers and methods with code: fine-tuning, interpretability, agent swarms.|Összeköti a kutatást a kipróbálható kóddal.|Connects research with code you can run.|Kisebb közösség, kevesebb kiegészítő anyag.|Smaller community, less supporting material."
+},
+"AndrejKarpathy": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+1840000,
+640000
+]
+],
+"r": [
+[
+"2026-12-31",
+3,
+86
+]
+],
+"line": "AndrejKarpathy|UCXUPKJO5MZQN11PqgIvyuvQ|1840000|17|640000|76|365|17/1460|EWvNQjAaOHw 3100000 How I use LLMs~7xTGNNLPyMI 12000000 Deep Dive into LLMs like ChatGPT~l8pRSuU81PU 1200000 Let's reproduce GPT-2 (124M)|7xTGNNLPyMI 12000000 Deep Dive into LLMs like ChatGPT~kCc8FmEb1nY 8700000 Let's build GPT: from scratch, in code, spelled out.~VMj-3S1tku0 4700000 The spelled-out intro to neural networks and backpropagation…",
+"ed": "AndrejKarpathy|Andrej Karpathy|alap,kut|30,25,15|3|A terület egyik legismertebb mérnöke a nulláról építi fel a nyelvi modelleket.|One of the best-known engineers in the field builds language models from zero.|Ha egyetlen anyagot néznél meg életedben a nyelvi modellekről, ez legyen: a „Deep Dive into LLMs” előismeret nélkül is követhető.|If you ever watch one thing about language models, make it this: “Deep Dive into LLMs” needs no background.|Több mint egy éve nem tett fel újat; az anyagai időtállóak.|No new upload for over a year; the material is timeless."
+},
+"3blue1brown": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+8860000,
+2300000
+]
+],
+"r": [
+[
+"2026-12-31",
+5,
+86
+]
+],
+"line": "3blue1brown|UCYO_jab_esuFRV4b17AJtAw|8860000|255|2300000|23|14|30/730|j2OwxOGwadU 1300000 This solution defies* expectations~zqzk43bSdDI 4100000 We've been asking: “What if AI solved the Riemann Hypothesis?”~qbsb9DpdZ6s 2200000 This algorithm changed how I think about compression Compres…|aircAruvnKk 25000000 But what is a neural network? Deep learning chapter 1~r6sGWTCMz2k 19000000 But what is a Fourier series? From heat flow to drawing with…~bBC-nXj3Ng4 18000000 But how does bitcoin actually work?",
+"ed": "3blue1brown|3Blue1Brown|alap|25,25,15|3|Matematika és neurális hálók páratlanul szép animációkkal.|Mathematics and neural networks with unmatched animation.|Műszaki órákhoz a legjobb szemléltetés: a neurális hálós sorozat közvetlenül beilleszthető.|The best visuals for technical classes: the neural network series slots right in.|Nem kizárólag AI-csatorna, a friss videók zöme matematika.|Not only an AI channel; most recent videos are mathematics."
+},
+"statquest": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+1730000,
+24000
+]
+],
+"r": [
+[
+"2026-12-31",
+26,
+81
+]
+],
+"line": "statquest|UCtYLUTtgS3k1Fg4y5tAhLbw|1730000|306|24000|60|30|30/730|4XqexiQSx_Y 32000 Reinforcement Learning with GRPO, Clearly Explained!!!~2FaI2Fen1mQ 56000 The GELU, SiLU and SwiGLU activation functions, clearly expl…~UwbASFlIS7A 27000 Another three (3) more lessons from my Pop!|FgakZw6K1QQ 3800000 StatQuest: Principal Component Analysis (PCA), Step-by-Step~yIYKR4sgzI8 2900000 StatQuest: Logistic Regression~4b5d3muPQmA 2300000 StatQuest: K-means clustering",
+"ed": "statquest|StatQuest with Josh Starmer|alap|26,23,15|3|Statisztika és gépi tanulás apró, humoros lépésekben.|Statistics and machine learning in small, humorous steps.|Bármelyik gépi tanulásos fogalomnál ide küldd a hallgatót először.|For any machine learning concept, send the student here first.|A stílusa nem mindenkinek jön be.|The style is not for everyone."
+},
+"WelchLabs": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+919000,
+424000
+]
+],
+"r": [
+[
+"2026-12-31",
+6,
+86
+]
+],
+"line": "WelchLabs|UConVfxXodg78Tzh5nNu85Ew|919000|172|424000|53|7|30/1095|CPYJvyDx9QE 276000 The Year Mathematics Fell~hORDMRY_bZ0 424000 Fei-Fei Li’s $8B World Model~QgH9sr7G13Q 2000000 The most cited paper of the century is a brilliant hack|T647CGsuOVU 8600000 Imaginary Numbers Are Real [Part 1: Introduction]~nD-Dco7xSSU 4100000 Oppenheimer's Apocalypse Math~y-FuqptTZow 3300000 The Most Dangerous Rock in the World",
+"ed": "WelchLabs|Welch Labs|alap,kut|24,25,15|3|Történeti ívű, mozifilm-minőségű magyarázók a gépi tanulás nagy ötleteiről.|Cinematic explainers on the big ideas of machine learning, told as history.|Előadásokhoz inspiráció: így is lehet elmesélni egy egyenletet.|Inspiration for lectures: this is how an equation can be told as a story.|Ritkán jelentkezik.|Publishes infrequently."
+},
+"SerranoAcademy": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+198000,
+6600
+]
+],
+"r": [
+[
+"2026-12-31",
+85,
+71
+]
+],
+"line": "SerranoAcademy|UCgBncpylJ1kiVaPyP-PZauQ|198000|113|6600|47|30|30/730|ptE6BcaSwBY 4700 Did AI Solve Navier-Stokes? The $1M Millennium Problem, Expl…~wO9oz8YsA-U 3600 What is the closest rational approximation to pi?~Gy9jrVQTY4Q 12000 Low Rank Adaptation (LoRA) - How to search for a needle in a…|IpGxLWOIZy4 980000 A Friendly Introduction to Machine Learning~BR9h47Jtqyw 727000 A friendly introduction to Deep Learning and Neural Networks~2-Ol7ZB0MmU 671000 A friendly introduction to Convolutional Neural Networks and…",
+"ed": "SerranoAcademy|Luis Serrano Academy|alap|22,22,15|2|Képletek helyett képekkel és példákkal tanít gépi tanulást.|Teaches machine learning with pictures and examples instead of formulas.|Nem műszaki hallgatóknak is érthető belépő.|An accessible entry even for non-technical students.|Ritkább új anyagok, a téma egy része tiszta matematika.|Fewer new videos; part of the content is pure mathematics."
+},
+"Computerphile": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+2650000,
+170000
+]
+],
+"r": [
+[
+"2026-12-31",
+21,
+82
+]
+],
+"line": "Computerphile|UC9-y-6csu5WGm29I7JiwpnA|2650000|953|170000|33|1|30/180|3ENWTiXvEiI 44000 Music to Code by? (Soundcheck Question 2026) - Computerphile~EDdq_dva6Mo 75000 Compare and Swap Operation - Computerphile~GjPUCgL7YdA 180000 Root Access in One Second: Linux Dirty Wrap - Computerphile|ciNHn38EyRc 4600000 Running an SQL Injection Attack - Computerphile~-5wpm-gesOY 4400000 The Problem with Time & Timezones - Computerphile~7U-RbOKanYs 3500000 Password Cracking - Computerphile",
+"ed": "Computerphile|Computerphile|alap,kut|21,23,14|2|Egyetemi oktatók magyaráznak informatikát, köztük sok AI-t és biztonságot.|University lecturers explain computing, including much AI and security.|A kiberbiztonsági részek kritikus infrastruktúrás képzéshez is jók.|The security episodes also suit critical infrastructure training.|Csak minden harmadik videó szól AI-ról.|Only about one video in three is about AI."
+},
+"Deeplearningai": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+758000,
+7100
+]
+],
+"r": [
+[
+"2026-12-31",
+16,
+82
+]
+],
+"line": "Deeplearningai|UCcIXc5mJsHVYTZR1maL5l9w|758000|695|7100|97|14|30/210|vyxYLmHUIj0 6700 Adapting Teamwork for AI-Assisted Software Development~P63uTynf5kA 6300 Adapting Web Applications for AI Agents~H2tmNDX9FnQ 18000 Full Course: AI Coding Workflows From Cloud to Local|vStJoetOxJg 1200000 #1 Machine Learning Specialization [Course 1, Week 1, Lesson…~w7vqXL4PWEE 1000000 Learn to build effective Agentic AI systems with Andrew Ng~8ib4Qnh2HFE 1000000 Full AI Prompting Course with Andrew Ng",
+"ed": "Deeplearningai|DeepLearningAI|alap,ugy|27,23,14|3|Andrew Ng oktatási műhelyének rövid kurzusai és előadásai.|Short courses and talks from Andrew Ng’s education team.|Ingyenes, jól felépített tananyag ügynökökről és promptolásról.|Free, well-structured material on agents and prompting.|Sok videó egy-egy tanfolyam előzetese.|Many videos are previews of courses."
+},
+"stanfordonline": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+1410000,
+18000
+]
+],
+"r": [
+[
+"2026-12-31",
+18,
+82
+]
+],
+"line": "stanfordonline|UCBa5G_ESCn8Yd4vw5U-gIcg|1410000|3100|18000|60|1|30/30|t_v_KPj00EY 16000 Stanford EE292R AI and Data for Science Autumn 2026 Decoding…~QpSlIvbJbR8 10000 RL Batch Size & Reward Hacking Stanford CS312 Quiz 7 Review…~1ifRzXa_i9A 10000 Transformers & Diffusion LLMs: Where Language and Vision AI…|jGwO_UgTS7I 5100000 Stanford CS229: Machine Learning Lecture 1 - Andrew Ng (Autu…~9vM4p9NN0Ts 3300000 Stanford CS229 I Machine Learning I Building Large Language…~qglA5eql38c 3100000 Course Overview - Technical Fundamentals of Generative AI",
+"ed": "stanfordonline|Stanford Online|alap,kut|25,25,10|2|A Stanford teljes egyetemi előadásai: gépi tanulás, nyelvi modellek, robotika.|Full Stanford lectures: machine learning, language models, robotics.|Összemérheted a saját tematikádat egy világelső egyetemével.|Lets you compare your syllabus with that of a world-leading university.|Másfél órás előadások, vágás nélkül.|Uncut lectures of about an hour and a half."
+},
+"AAmini": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+359000,
+85000
+]
+],
+"r": [
+[
+"2026-12-31",
+59,
+76
+]
+],
+"line": "AAmini|UCtslD4DGH6PKyG_1gFAX7sg|359000|100|85000|100|210|30/1095|UZZD9d9YqnQ 18000 MIT 6.S191: Secrets of Massively Parallel Training~rZACoZD8AG8 36000 MIT 6.S191: AI for Science~XKOpA7iaJvg 16000 MIT 6.S191: The Three Laws of AI|QDX-1M5Nj7s 2000000 MIT Introduction to Deep Learning (2023) 6.S191~njKP3FqW3Sk 1200000 MIT 6.S191 (2020): Introduction to Deep Learning~alfdI7S6wCY 1000000 MIT Introduction to Deep Learning (2025) 6.S191",
+"ed": "AAmini|Alexander Amini – MIT 6.S191|alap,kut|25,24,13|2|Az MIT bevezető mélytanulás-kurzusa, évente frissítve.|MIT’s introductory deep learning course, refreshed every year.|Egy hét alatt végigvihető, naprakész egyetemi kurzus, nyilvános anyagokkal.|An up-to-date university course you can finish in a week, with public material.|Évente egyszer frissül, közben csend van.|Updated once a year, silent in between."
+},
+"IBMTechnology": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+1890000,
+49000
+]
+],
+"r": [
+[
+"2026-12-31",
+14,
+83
+]
+],
+"line": "IBMTechnology|UCKWaEZ-_VweaEx1j62do_vQ|1890000|1800|49000|97|1|30/30|4PhI4smC4pw 18000 Can AI fix the security problems it creates? IBM's Jeff Crum…~Z3rvGt5TVTM 39000 AI APIs vs. Self Hosted AI: Which Should You Use?~Yw-A3DE1V0w 280000 Cybersecurity Trends 2027: What's Next for AI & Quantum Secu…|N3-zrhoBx6w 6900000 What is the Dark Web? A Guide to the Dark Side of the Internet~qYNweeDHiyU 4000000 AI, Machine Learning, Deep Learning and Generative AI Explai…~T-D1OfcDW1M 2100000 What is Retrieval-Augmented Generation (RAG)?",
+"ed": "IBMTechnology|IBM Technology|alap,min|24,19,15|2|Rövid, táblára rajzolt fogalommagyarázók: RAG, ügynökök, biztonság.|Short whiteboard explainers: RAG, agents, security.|Vezetői tájékoztatóhoz ideális: egy fogalom, nyolc perc, tiszta ábra.|Ideal for briefing leaders: one concept, eight minutes, clear drawing.|Céges csatorna, a saját megoldásait is népszerűsíti.|A company channel that also promotes its own products."
+},
+"Eigensteve": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+572000,
+18000
+]
+],
+"r": [
+[
+"2026-12-31",
+64,
+76
+]
+],
+"line": "Eigensteve|UCm5mt-A4w61lknZ9lCsZtBw|572000|597|18000|13|14|30/330|Nadc25QqVTw 10000 Convex Feasible Sets: Relationships Between Convex Sets and…~pfhn15N-Dq8 6800 Normal Planes Tangent to Convex Set, [CH01, S03, P4]~y7wE0LxKWMU 6100 Convex Functions and the Hessian Second Derivative, [CH01, S…|oJNHXPs0XDk 880000 Neural Network Architectures & Deep Learning~sQqniayndb4 867000 Probability and Statistics: Overview~gXbThCXjZFM 716000 Singular Value Decomposition (SVD): Overview",
+"ed": "Eigensteve|Steve Brunton|alap,rob|23,25,13|2|Mérnöki matematika, dinamikai rendszerek, irányítás és gépi tanulás egyetemi szinten.|Engineering mathematics, dynamical systems, control and machine learning at university level.|Járműdinamikához és irányítástechnikához ez a legközelebbi: az adatvezérelt modellezés mestere.|The closest match for vehicle dynamics and control: a master of data-driven modelling.|A friss sorozat tiszta matematika, nem AI-hír.|The current series is pure mathematics, not AI news."
+},
+"vizuara": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+237000,
+10000
+]
+],
+"r": [
+[
+"2026-12-31",
+82,
+72
+]
+],
+"line": "vizuara|UCdEov4L0bpJ_h6W3sJxkfUA|237000|1100|10000|73|6|30/30|Uy5rlIpWQec 5500000 How to Spend 2027 If You Want to Work in AI~2hx0jp_PjcI 7500 Ground Truth Ep.5 Alok Goyal, Stellaris Venture Partners~sCBU2lqtuFs 2000 DeepSeek After V3 Lecture 2: Training the Lightning Indexer|N9Ysp7_Zt00 14000000 A complete ML-DL-GenAI pathway for students and professional…~3FbgWrSwp1c 11000000 Serve Your Own LLM: vLLM & SGLang, End-to-End~Uy5rlIpWQec 5500000 How to Spend 2027 If You Want to Work in AI",
+"ed": "vizuara|Vizuara|alap,kut|21,21,11|1|Hosszú előadás-sorozatok nyelvi modellek építéséről.|Long lecture series on building language models.|Ha részletes, óráról órára haladó sorozatot keresel, itt bőséges az anyag.|If you want a detailed lecture-by-lecture series, there is plenty here.|Néhány videó nézettsége nagyságrendekkel kilóg a többi közül, ezért a mediánt nézzük.|A few videos have views far above the rest, so we look at the median."
+},
+"krishnaik06": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+1550000,
+58000
+]
+],
+"r": [
+[
+"2026-12-31",
+57,
+77
+]
+],
+"line": "krishnaik06|UCNU_lfiiWBdtULKOw6X0Dig|1550000|2200|58000|93|0|30/60|ATWGlP211no 2900 AI System Design Studio Launch For Community For FREE~TUlAKemPJtU 9400 Build an AI Invoice Reader with BharatGen Patram 1.5 Hands-O…~WA_fQ0_FmG8 53000 AI in 2027: 8 Predictions Every Engineer Should Know|k2P_pHQDlp0 2900000 AI VS ML VS DL VS Data Science~bPrmA1SEN2k 2500000 Complete Road Map To Be Expert In Python- Follow My Way~JxgmHe2NyeY 2500000 Complete Machine Learning In 6 Hours Krish Naik",
+"ed": "krishnaik06|Krish Naik|alap,kod|22,18,12|1|Gyakorlati adattudomány és generatív AI, óriási mennyiségű útmutatóval.|Practical data science and generative AI with a huge number of guides.|Szinte minden könyvtárhoz és keretrendszerhez van nála példa.|Has an example for almost every library and framework.|Sok a saját képzést hirdető videó.|Many videos advertise his own courses."
+},
+"freecodecamp": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+12000000,
+205000
+]
+],
+"r": [
+[
+"2026-12-31",
+28,
+81
+]
+],
+"line": "freecodecamp|UC8butISFwT-Wl7EV0hUK0BQ|12000000|2300|205000|53|14|30/90|paUPGVfRgb4 80000 What if AI cracks RSA-2048 encryption?~mIIqpQvEkH8 233000 Build AI Agents From Scratch with JavaScript – Full Course~DGDjlGCrHB0 143000 Build iOS & Android Apps Using Parallel AI Agents|rfscVS0vtbw 49000000 Learn Python - Full Course for Beginners [Tutorial]~PkZNo7MFNFg 21000000 Learn JavaScript - Full Course for Beginners~HXV3zeQKqGY 21000000 SQL Tutorial - Full Database Course for Beginners",
+"ed": "freecodecamp|freeCodeCamp|alap,kod|24,20,13|2|Többórás, ingyenes tanfolyamok programozásból és AI-ból.|Free multi-hour courses in programming and AI.|Hallgatóknak kiadható, teljes kurzusok egyetlen videóban.|Complete courses in a single video that you can assign to students.|Sok előadó, változó stílus.|Many instructors, varying style."
+},
+"Fireship": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+4370000,
+2000000
+]
+],
+"r": [
+[
+"2026-12-31",
+15,
+83
+]
+],
+"line": "Fireship|UCsBjURrPoezykLs9EqgamOA|4370000|881|2000000|50|8|30/60|aPqG5OIbiJo 2800000 Anthropic's best model now comes with a very long naughty li…~04MpTEsSTHE 2000000 Did Anthropic just kill Rust?~I0wufgGa6VI 2500000 Computers have 11 years left to learn how to count...|pEfrdAtAmqk 8500000 God-Tier Developer Roadmap~hdHjjBS4cs8 7900000 Brainf**k in 100 Seconds~wajoP_5Cpw8 6800000 Every app on Earth is now open source... whether it likes it…",
+"ed": "Fireship|Fireship|kod,hir|22,18,15|3|Pörgős, ironikus tech-hírek pár percben.|Fast, ironic tech news in a few minutes.|A legszórakoztatóbb módja annak, hogy tudd, min nevet és mitől fél a fejlesztői szakma.|The most entertaining way to know what developers laugh at and fear.|A humor miatt nem mindent kell szó szerint venni.|Because of the humour, do not take everything literally."
+},
+"theo": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+600000,
+260000
+]
+],
+"r": [
+[
+"2026-12-31",
+74,
+74
+]
+],
+"line": "theo|UCbRP3c757lWg9M-U7TyEkXA|600000|1200|260000|50|1|30/30|y5oHwVreTn8 178000 Claude gave up. I didn't.~iG5mGnMM0zc 198000 Please stop using SSH~1O_OzyG6AuQ 241000 Anthropic is being weird again...|A-IJ5QmeXpk 1000000 PirateSoftware is right, this needs to stop~HQlk9RGx2dk 611000 Where was Google hiding this?~0oXOOlqVu5M 599000 So I tried Matt's skills...",
+"ed": "theo|Theo – t3․gg|kod,hir|19,17,12|1|Fejlesztői véleményvideók új modellekről, eszközökről és cégekről.|Developer opinion pieces on new models, tools and companies.|Valódi termékeket építő ember szemével mutatja, mi válik be.|Shows what holds up from the view of someone shipping real products.|Erős vélemények, webfejlesztői nézőpontból; saját AI-terméke is van.|Strong opinions from a web developer’s angle; he also has his own AI product."
+},
+"indydevdan": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+159000,
+50000
+]
+],
+"r": [
+[
+"2026-12-31",
+27,
+81
+]
+],
+"line": "indydevdan|UC_x36zCEGilGpB1m-V4gmjg|159000|229|50000|90|2|30/180|XZcVa0TcgEE 63000 GPT-Live-1.2 Builds WITH Me: VIDEO Prompts with Pi, Astra, a…~FNYRLqo2o64 53000 GPT 6.3 Astra vs Fable 5.2 vs DeepSeek: Who's BETTER At Rune…~rOdwPZjrRAQ 22000 My Post Quantum Cryptography Guide|f8cfH5XX-XU 298000 The Pi Coding Agent: The ONLY REAL Claude Code COMPETITOR~_U-O5lYhJ7Q 218000 10 Levels of Jev For Agentic Engineers~00Y-p62sk0s 195000 My M5 Max, Gemma 4, MLX LOCAL Stack. (This KILLS MODEL PROVI…",
+"ed": "indydevdan|IndyDevDan|kod,ugy|25,22,12|3|Ügynökös szoftverfejlesztés haladóknak: munkafolyamatok, mérések, saját minták.|Agentic software engineering for advanced users: workflows, tests, own patterns.|Ha már napi szinten építesz AI-jal, itt tanulsz rendszerben gondolkodni.|If you already build with AI daily, this teaches you to think in systems.|Kezdőnek nehéz, sok saját szakszóval.|Hard for beginners, with much home-grown jargon."
+},
+"ColeMedin": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+237000,
+24000
+]
+],
+"r": [
+[
+"2026-12-31",
+33,
+80
+]
+],
+"line": "ColeMedin|UCMwVTLZIRRUyyVrkjDpn4pA|237000|360|24000|97|9|30/90|LUknbl8bMIQ 11000 THIS Is What Separates Great AI Agents From Bad Ones (Agent…~y8nmX6CG4CM 17000 What It Actually Takes to Succeed With AI in 2027 (Get Ready…~PZLC3WKuvK8 8900 If We Can Code \"100x\" Faster With AI, Why Don’t We Ship 100x…|V_0dNE-H2gw 596000 Run ALL Your AI Locally in Minutes (LLMs, RAG, and more)~JWfNLF_g_V0 461000 Turn ANY Website into LLM Knowledge in SECONDS~Egeuql3Lrzg 325000 Context Engineering is the New Vibe Coding (Learn this Now)",
+"ed": "ColeMedin|Cole Medin|kod,ugy,lok|25,20,14|3|Ügynökök építése a gyakorlatban, saját nyílt forrású mintákkal.|Building agents in practice, with his own open-source templates.|Letölthető sablonokat ad, amelyekből egy tanszéki ügynök is elindítható.|Provides downloadable templates that could start a departmental agent.|A módszerei gyorsan cserélődnek.|His recommended methods change quickly."
+},
+"AIJasonZ": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+236000,
+34000
+]
+],
+"r": [
+[
+"2026-12-31",
+62,
+76
+]
+],
+"line": "AIJasonZ|UCrXSVX9a1mj8l0CMLwKgMVw|236000|105|34000|63|3|30/365|s5Y-9NBg8Ac 22000 6 free github repo that prints $$$ for you~gLwz6-wDPt0 12000 SaaS is officially dead...1 prompt to make your own app stack~8pRe7kkPi6g 44000 GPT 6 + Hyperframe = Crazy combo for expert-level videos|Q9zv369Ggfk 965000 \"okay, but I want GPT to perform 10x for my specific use cas…~u5Vcrwpzoz8 708000 \"I want Llama3 to perform 10x with my private knowledge\" - L…~_j7JEDWuqLE 418000 Hugging Face + Langchain in 5 mins Access 200k+ FREE AI mode…",
+"ed": "AIJasonZ|AI Jason|kod,ugy|23,19,14|2|Terméképítő szemléletű útmutatók ügynökökről és új eszközökről.|Product-minded guides on agents and new tools.|Jól mutatja, hogyan lesz egy ötletből néhány óra alatt használható prototípus.|Shows how an idea becomes a usable prototype in hours.|Rendszertelen megjelenés.|Irregular schedule."
+},
+"AICodeKing": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+135000,
+10000
+]
+],
+"r": [
+[
+"2026-12-31",
+100,
+65
+]
+],
+"line": "AICodeKing|UC0m81bQuthaQZmFbXEY9QSw|135000|1100|10000|97|0|29/21|_b5pE6FkpLQ 107 Grok Was Secretly Trained on Claude?!~XWuu7hYQMvk 11000 Gemini 4 Weights Leaked!?~r4O-QQjQoI4 4800 Anthropic is collecting CONFIDENTIAL DATA from your phone &…|ucalLC8k94w 448000 VSCode + ClaudeDev + Continue : STOP PAYING for CURSOR with…~uSOclWUu4xY 170000 LightningAI: STOP PAYING for Google's Colab with this NEW &…~LA4KXEYcU4o 110000 Deepseek Operator (+Free APIs) : This 100% FREE AI Agent Bea…",
+"ed": "AICodeKing|AICodeKing|kod,lok|19,13,12|1|Napi videók ingyenes és olcsó kódolóeszközökről.|Daily videos on free and cheap coding tools.|Ha költséget csökkentenél, itt gyorsan találsz ingyenes alternatívát.|If you want to cut costs, you quickly find a free alternative here.|Sok a szóbeszédre épülő cím.|Many titles built on rumours."
+},
+"AllAboutAI": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+227000,
+5100
+]
+],
+"r": [
+[
+"2026-12-31",
+99,
+66
+]
+],
+"line": "AllAboutAI|UCR9j1jqqB5Rse69wjUnbYwA|227000|802|5100|100|6|30/120|VH14v0Qa9zM 4100 30 AI Predictions for 2027: The Point of No Return~5bQP44z1Mk0 2900 The Two Things Every AI-Native Startup Will Need in 2027~JDKNy5UnbuU 5500 How to Build an AI-Native Startup in 2027|Asg1e_IYzR8 987000 Midjourney + ChatGPT-4 = INSANE Prompts and Images!~OV88YP34O8U 444000 ChatGPT + Midjourney V4 = A Fully Illustrated Narrated Adven…~QmA7S2iGBjk 332000 ChatGPT Prompt Engineering: The Secret to 10x Smarter Respon…",
+"ed": "AllAboutAI|All About AI|kod,ugy|20,15,13|1|Élőben épített AI-projektek és kísérletek.|AI projects and experiments built live.|Hibáival együtt látod a teljes építési folyamatot.|You see the whole build, mistakes included.|A témák mostanában inkább startup-jóslatok.|Recent topics lean towards startup predictions."
+},
+"TechWithTim": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+2130000,
+71000
+]
+],
+"r": [
+[
+"2026-12-31",
+30,
+81
+]
+],
+"line": "TechWithTim|UC4JX40jDee_tINbkjycV4Sg|2130000|2300|71000|97|1|30/30|N4kxczBCJMU 54000 Uncensored Local AI - Full Setup Guide for Beginners~kb2Z0mZryNI 118000 Local AI - Full Guide to Actually Using It (Not Just Chatting)~jp0UyvRBFKM 24000 Astra + Meta Muse 2.0 = INSANE AI Content System|cliZ-VzQxkE 4900000 I Let 3 AIs Compete to Build the Same App…~JeznW_7DlB0 4100000 Python Object Oriented Programming (OOP) - For Beginners~dam0GPOAvVI 3700000 Python Website Full Tutorial - Flask, Authentication, Databa…",
+"ed": "TechWithTim|Tech With Tim|kod,alap|23,17,15|2|Python és AI-eszközök kezdőktől a középhaladókig.|Python and AI tools from beginner to intermediate.|Hallgatóknak jó első lépés: helyi modellek és ügynökök tisztán elmagyarázva.|A good first step for students: local models and agents explained clearly.|A friss részek zöme eszközbemutató, kevesebb a programozás.|Recent episodes are mostly tool demos, with less programming."
+},
+"sentdex": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+1440000,
+45000
+]
+],
+"r": [
+[
+"2026-12-31",
+55,
+77
+]
+],
+"line": "sentdex|UCfzlCWGWYyIQ0aLC5w48gBQ|1440000|1200|45000|60|11|30/365|l_d4oNpXy7I 63000 Anthropic Massively Broadens Claude's AI Research Blocks~jkMAv5hM0JA 45000 What a month in AI!~DIernxr0JQQ 73000 Cleaning the house with LLMs (llm2real)|OGxgnH8y2NM 2900000 Practical Machine Learning Tutorial with Python Intro p.1~Wo5dMEP_BbI 1800000 Neural Networks from Scratch - P.1 Intro and Neuron Code~KSX2psajYrg 1500000 Self driving car neural network in the city - Python plays G…",
+"ed": "sentdex|sentdex|kod,rob,alap|23,22,13|2|Python, neurális hálók és mostanában robotkísérletek nyelvi modellekkel.|Python, neural networks and lately robot experiments with language models.|Neurális hálós autóvezetéses sorozata és a házimunkát végző robotja közvetlen ötlet laborprojekthez.|His neural-network driving series and housework robot are direct ideas for lab projects.|A régi sorozatok kódja részben elavult.|Code in the older series is partly outdated."
+},
+"daveebbelaar": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+317000,
+25000
+]
+],
+"r": [
+[
+"2026-12-31",
+54,
+77
+]
+],
+"line": "daveebbelaar|UCn8ujwUInbJkBhffxqAPBVQ|317000|135|25000|63|8|30/330|RFh-3RYo_ks 12000 This Free Repository Lets You Build Any iOS App~Vh-PYa86ZBA 17000 How to Start Freelancing as a Developer With a 9-5~ayPHxPGLjVc 25000 6 Boring But In Demand AI Projects That Pay Really Well|ygXn5nV5qFc 2300000 Python for AI - Full Beginner Course~h2FDq3agImI 1800000 How I'd Learn AI (if I could start over)~tx5OapbK-8A 573000 How to Build Effective AI Agents (without the hype)",
+"ed": "daveebbelaar|Dave Ebbelaar|kod,ugy|24,20,14|2|Józan hangú AI-mérnöki tanácsok, éles rendszerek tapasztalatával.|Level-headed AI engineering advice with experience from real systems.|Kimondja, mikor nem kell ügynök; ez sok felesleges fejlesztést megspórol.|Says when you do not need an agent, which saves much wasted development.|Sok a szabadúszói és karriertéma.|Many freelancing and career topics."
+},
+"RAmjad": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+54000,
+29000
+]
+],
+"r": [
+[
+"2026-12-31",
+61,
+76
+]
+],
+"line": "RAmjad|UCLA7cJBnqr0nLF2bQBD9uUg|54000|80|29000|97|4|30/365|XUOJmBQdM5E 20000 How Anthropic Works Today Is How You'll Code in 2027~SfzT8cR8aek 18000 Anthropic's Rust Rewrite is a Masterclass in Agentic Enginee…~DNwMbJf5SAI 24000 Anthropic Says Your Agents Need a Verification Layer|ziPwestGTxI 446000 How to Make Anki Flashcards 10x Faster with AI (for free!)~DRNbxPk9Ab8 229000 Code Mode Makes Claude Code Smarter & Cheaper~ScvXFi4MUSc 175000 How to Use Jev + Claude Code",
+"ed": "RAmjad|Ray Amjad|kod|24,20,14|2|Claude Code és ügynökös fejlesztés, fejlesztői dokumentumok alapján.|Claude Code and agentic development, based on engineering write-ups.|Kis csatorna, magas információsűrűséggel; a munkamódszerekre figyel.|A small channel with high information density, focused on working methods.|Szűk téma: főleg egy eszközcsalád.|Narrow focus: mostly one tool family."
+},
+"AILABS-393": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+194000,
+71000
+]
+],
+"r": [
+[
+"2026-12-31",
+80,
+73
+]
+],
+"line": "AILABS-393|UCelfWQr9sXVMTvBzviPGlFw|194000|314|71000|97|1|30/60|4y21druPUZo 14000 He Revealed The New Rules Of Using Claude Code In 2027~0ewTWJtsKiE 71000 Insane Claude Video Editing Skills That Are Blowing Up Right…~PBkk_NYlM38 239000 This GitHub's #1 Trending Tool Just Replaced Every Claude Co…|Ysr7oNDajJI 506000 Insane Claude Design Skills You Need To Actually Build Beaut…~djDZHAi75dk 498000 3 Ways to Build ACTUALLY Beautiful Websites Using Cursor AI~xxf6D9jynFw 318000 EGM: Google's New Way To Use Claude Code Is Insane",
+"ed": "AILABS-393|AI LABS|kod|21,14,14|1|Bemutatók új kódolóeszközökről, bővítményekről és készségekről.|Demos of new coding tools, plugins and skills.|Jó gyűjtőhely designhoz és videóvágáshoz használható készségekhez.|A good collection of skills for design and video editing.|Minden videó „őrületes”; válogatni kell.|Every video is “insane”; you have to be selective."
+},
+"InternetOfBugs": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+138000,
+89000
+]
+],
+"r": [
+[
+"2026-12-31",
+19,
+82
+]
+],
+"line": "InternetOfBugs|UCfJRkBBiPtKZyZn_3PxWaiQ|138000|78|89000|80|0|30/365|6iH0TwJZElg 58000 Welcome to 2027: Why Everything on the Internet Is - and wil…~pyRG_5dCrfg 108000 How \"Independent\" AI Safety Groups Are Pumping Anthropic's IPO~rloMMrPNDPU 95000 The New AI Security Nightmare: Undetectable LLM Backdoors|tNmgmwEtoWE 558000 Debunking Devin: \"First AI Software Engineer\" Upwork lie exp…~4lKyNdZz3Vw 275000 Your Favorite Science YouTubers Are Wrong About AI, (e.g. Sc…~1IQ9IbJVZnc 249000 SciShow Is Wrong about AI. Here are the receipts.",
+"ed": "InternetOfBugs|Internet of Bugs|kod,str|24,23,13|3|Több évtizedes fejlesztői tapasztalattal ellenőrzi az AI-állításokat.|Checks AI claims with decades of development experience.|A legjobb ellenszer a túlzásra: utánajár, mi volt igaz egy látványos demóból.|The best antidote to hype: he checks what was true in a flashy demo.|Alapállása szkeptikus, ezt is érdemes mérlegelni.|Sceptical by default, which is also worth weighing."
+},
+"aiDotEngineer": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+1120000,
+25000
+]
+],
+"r": [
+[
+"2026-12-31",
+25,
+81
+]
+],
+"line": "aiDotEngineer|UCLKPca3kwwd-B59HNr-_lvA|1120000|1600|25000|63|13|30/21|ENfIOhcxbWg 23000 Build a Personal Agent with Exa Search — Jakub Hojsan, Exa~d9EXwn1Eshs 18000 Hands-on Gitar: An AI Code Verification Agent for Your CI —…~5jxA7FRxFso 11000 Build Your First Kiro Crew App — Arundeep Nagaraj & Dan Kiun…|O_zcc6Xl12g 3300000 All Code Is Slop (Except Mine) — Lauren Tan, SpaceXSI~-QFHIoCo-Ko 2300000 Full Walkthrough: Workflow for AI Coding — Matt Pocock~CEvIs9y1uog 1600000 Don't Build Agents, Build Skills Instead – Barry Zhang & Mah…",
+"ed": "aiDotEngineer|AI Engineer|kod,ugy|26,24,11|3|Az AI-mérnök konferenciák teljes előadásai a gyakorlatban dolgozó szakemberektől.|Full talks from the AI Engineer conferences by working practitioners.|Itt első kézből hallod, hogyan építenek ügynököket a cégek.|First-hand accounts of how companies build agents.|Vegyes színvonal, sok termékbemutató előadás.|Mixed quality, with many product talks."
+},
+"samwitteveenai": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+150000,
+50000
+]
+],
+"r": [
+[
+"2026-12-31",
+8,
+85
+]
+],
+"line": "samwitteveenai|UC55ODQSvARtgSyc8ThfiepQ|150000|418|50000|80|2|30/30|E1m-lg9q7Jo 13000 Building with Agent Swarms - Cloud & Local~a40aNSnpexI 42000 Understanding DFlash2~Au3czL4O4vA 54000 Dory 2 - NVIDIA's NEW Looped Transformer|X117w2Rark8 459000 Jev - The Ultimate Classification Model?~PTuGGdDuyPI 291000 Qwen3.8-27B & How to Serve it Fast~rOOG2O3GrpE 265000 HARU-4B - Live Voice AI You Can Run Locally",
+"ed": "samwitteveenai|Sam Witteveen|ugy,lok|26,22,14|3|Tárgyszerű modellbemutatók és ügynökfejlesztés, futtatható példákkal.|Factual model walkthroughs and agent development with runnable examples.|Az egyik legmegbízhatóbb forrás kis és nyílt modellekhez, például hanghoz és helyi használathoz.|One of the most reliable sources for small and open models, for example for voice and local use.|Kevésbé látványos, fejlesztőknek szól.|Less flashy, aimed at developers."
+},
+"engineerprompt": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+257000,
+39000
+]
+],
+"r": [
+[
+"2026-12-31",
+41,
+79
+]
+],
+"line": "engineerprompt|UCDq7SjbgRKty5TgGafW8Clg|257000|668|39000|93|0|30/60|r9tQdoU5Frk 23000 TinyASR: You Don't Need a GPU for Local Voice AI~rWNlhVv4S3c 55000 Blood - OpenCode’s NEW Programming Language for AI Agents~vTmHKIAgWIw 18000 Prime-Intellect: First Recursive Model with Trained Harness.|V2efVSXSlqc 1700000 Create Your Own AI Animated Avatar: A Step-by-Step Guide~TLf90ipMzfE 276000 ChatGPT for YOUR OWN PDF files with LangChain~RIWbalZ7sTo 240000 Langchain: PDF Chat App (GUI) ChatGPT for Your PDF FILES Ste…",
+"ed": "engineerprompt|Prompt Engineering|ugy,lok|24,19,13|2|Modelltesztek, dokumentumkeresés és helyi modellek fejlesztői szemmel.|Model tests, document search and local models from a developer’s view.|Saját dokumentumokon futó keresőhöz jó recepteket ad.|Offers good recipes for search over your own documents.|Néha túl gyorsan követi a hírciklust.|Sometimes follows the news cycle too quickly."
+},
+"jamesbriggs": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+82400,
+4200
+]
+],
+"r": [
+[
+"2026-12-31",
+79,
+73
+]
+],
+"line": "jamesbriggs|UCv83tO5cePwHMt1952IVVHw|82400|303|4200|80|0|30/365|dF_GXp7iuMA 870 Giving Opus 5.6 and Astra 6.3 Free-Rein~3dGj27_VCYc 1100 Understanding Design Reviews with Claude Code~YNal-nlQ5F8 6100 You Don't Need Jev AI: Train Your Own Decision Model|Cyv-dgv80kE 203000 LangChain Mastery in 2025 Full 5 Hour Course [LangChain v0.3]~LhnCsygAvzY 169000 Chatbots with RAG: LangChain Full Walkthrough~hpePPqKxNq8 146000 ChatGPT Plugins: Build Your Own in Python!",
+"ed": "jamesbriggs|James Briggs|ugy,kod|22,21,13|1|Mérnöki útmutatók ügynökökhöz, vektoros kereséshez és döntési modellekhez.|Engineering guides to agents, vector search and decision models.|Alapos háttér, ha egy intézményi tudásbázist építenél.|Solid background if you are building an institutional knowledge base.|A friss videók nézettsége alacsony, a témák szakmaiak.|Recent views are low and topics are specialised."
+},
+"nateherk": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+1210000,
+164000
+]
+],
+"r": [
+[
+"2026-12-31",
+12,
+84
+]
+],
+"line": "nateherk|UC2ojq-nuP8ceeHqiroeKhBA|1210000|690|164000|97|0|30/30|9Fh08Al6QiA 37000 Anthropic Just Hit the Panic Button~koGxM6asj0U 59000 These 5 Claude Skills Are the New SEO~WAgDpy3XecM 597000 Claude Engineering Lead: Stop Using Claude Like It's 2026|Ey18PDiaAYI 2100000 Build & Sell n8n AI Agents (8+ Hour Course, No Code)~mpALXah_PBg 1300000 Build & Sell with Claude Code (10+ Hour Course)~9FuNtfsnRNo 1100000 I Built the Ultimate Team of AI Agents in n8n With No Code (…",
+"ed": "nateherk|Nate Herk – AI Automation|ugy,min|26,16,15|3|Automatizálás kód nélkül: n8n, Claude és ügynökcsapatok kezdőknek.|Automation without code: n8n, Claude and agent teams for beginners.|Irodai folyamatok gépesítéséhez a legjobb belépő, többórás ingyenes kurzusokkal.|The best entry to automating office processes, with free multi-hour courses.|Sok a „építs és adj el” üzenet.|Much “build and sell” messaging."
+},
+"nicksaraev": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+697000,
+163000
+]
+],
+"r": [
+[
+"2026-12-31",
+32,
+80
+]
+],
+"line": "nicksaraev|UCbo-KbSjJDG6JWQ_MTZ_rNA|697000|379|163000|80|14|30/60|C0xtVzL2gpw 93000 GPT-6.3 Astra Should Have Been Called GPT-7~DmQOx8Hm9FA 239000 GPT‑6.3 Astra Might be The Most Powerful Model Ever Released~8ng0vpfJ1YU 45000 9 Cool Nano Banana 3 Demos You MUST Try (no pressure tho)|QoQBzR1NIqI 3300000 CLAUDE CODE FULL COURSE 4 HOURS: Build & Sell (2026)~KDyPHt4lW60 2200000 33 Life-Changing Ways to Use Claude in 2027~dAzs_rU6080 1800000 I Tested The Viral Github Repo That Reverse Engineers Anything",
+"ed": "nicksaraev|Nick Saraev|ugy,kod|25,18,14|2|Hosszú, teljes tanfolyamok Claude Code-ról és üzleti automatizálásról.|Long complete courses on Claude Code and business automation.|A négyórás kurzusa kiváltja több fizetős tanfolyam anyagát.|His four-hour course covers what several paid ones do.|Ügynökségi bevételre hangolt szemlélet.|Framed around agency income."
+},
+"liamottley": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+881000,
+44000
+]
+],
+"r": [
+[
+"2026-12-31",
+98,
+67
+]
+],
+"line": "liamottley|UCui4jxDaMb53Gdh-AZUTPAg|881000|275|44000|83|12|30/300|teKrzyyaEgU 102000 goodbye.~-oHGYJq9Hz0 13000 He Stopped Using AI & Had His Best Month Ever~75n_pAmvG0c 15000 I Rebuilt This 8-Figure Sourcing Company With AI|w0H1-b044KY 4100000 How to Build & Sell AI Agents: Ultimate Beginner’s Guide~g3-c8XZi7BY 1700000 This AI Technology Will Replace Millions (Here's How to Prep…~aXiOBAXYxCI 1600000 The 8 AI Skills That Will Separate Winners From Losers in 2025",
+"ed": "liamottley|Liam Ottley|ugy,str|20,14,14|1|AI-ügynökség építése, ügynökök készítése vállalkozóknak.|Building an AI agency and agents for entrepreneurs.|Vállalkozói szemmel mutatja, mire vevő a piac.|Shows from an entrepreneur’s view what the market buys.|A legfrissebb videó címe „goodbye.”; érdemes figyelni, folytatódik-e a csatorna.|The latest video is titled “goodbye.”; watch whether the channel continues."
+},
+"GregIsenberg": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+764000,
+123000
+]
+],
+"r": [
+[
+"2026-12-31",
+38,
+79
+]
+],
+"line": "GregIsenberg|UCPjNBjflYl0-HQtUvOx0Ibw|764000|894|123000|90|0|30/60|HXrD7kddf9A 29000 The 4 Best AI Startup Ideas to Make $2,740/day in 2027~ITJs0RaRNEc 111000 AI Agents for Marketing FULL COURSE (2027)~Y3W1Es5xiMo 192000 Claude 3D Builds Will Create 1,000 Millionaires|7j_NE6Pjv-E 1300000 Model Context Protocol (MCP), clearly explained (why it matt…~S_oN3vlzpMw 1000000 How AI agents & Claude skills work (Clearly Explained)~eA9Zf2-qYYM 974000 Building AI Agents that actually work (Full Course)",
+"ed": "GregIsenberg|Greg Isenberg|ugy,str|24,15,14|2|Startup-ötletek és vendégek, akik élőben megmutatják a saját AI-munkamenetüket.|Startup ideas and guests who show their AI workflow live.|A vendégek képernyőmegosztása aranyat ér; ötletelő szemináriumhoz is jó.|The guests’ screen sharing is worth gold; also good for idea seminars.|A bevételi számokat tartalmazó címeket kezeld óvatosan.|Treat titles with income figures with caution."
+},
+"rileybrownai": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+337000,
+137000
+]
+],
+"r": [
+[
+"2026-12-31",
+67,
+75
+]
+],
+"line": "rileybrownai|UCMcoud_ZW7cfxeIugBflSBw|337000|258|137000|97|0|30/60|e-OkRl8pPBY 19000 How to Get Ahead of AI in 2027 (10 Things to Know)~r-36rTcO_h4 47000 How Pros Are Editing Videos With AI in 2027~Uw8L2R6Mrbo 637000 AI Is About to Go Insane (6 HUGE Predictions for 2027)|NnYLzGMk8Tg 1100000 Can I Vibecode a $250M App Better Than a Pro Developer? (Wit…~Ju41cQSe7hY 768000 I Spent 100 Hours Using GPT-6 Astra (This Feels Like AGI)~Uw8L2R6Mrbo 637000 AI Is About to Go Insane (6 HUGE Predictions for 2027)",
+"ed": "rileybrownai|Riley Brown|kod,ugy|22,14,14|1|Alkalmazásépítés beszélgetve, kódolási előismeret nélkül.|Building apps by conversation, without a coding background.|Jól látszik nála, meddig jut el egy nem programozó.|Shows how far a non-programmer can get.|Saját alkalmazásépítő terméke is van.|He also has his own app-building product."
+},
+"DavidOndrej": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+445000,
+95000
+]
+],
+"r": [
+[
+"2026-12-31",
+94,
+69
+]
+],
+"line": "DavidOndrej|UCPGrgwfbkjTIgPoOh2q1BAg|445000|625|95000|77|3|30/120|Pk8Ix_4xUWI 391000 Ex-YC partner reveals what to build in 2027~Jis_xny300Y 173000 The only abliterated AI model you'll ever need~hkMvZsa8s8g 95000 Director just destroyed all other AI agents… it’s insane|XVO3zsHdvio 1700000 Build Everything with AI Agents: Here's How~1he_Izj8AHc 1300000 Sam Altman - The Man Who Owns Silicon Valley~N_P4pJjVTKc 1100000 Build Anything With ChatGPT, Here’s How",
+"ed": "DavidOndrej|David Ondrej|ugy,kod|20,13,13|1|Ügynökök, helyi modellek és alapítói interjúk.|Agents, local models and founder interviews.|Az interjúkban friss alapítói nézőpontokat hallasz.|The interviews bring fresh founder perspectives.|Erősen túlzó címek.|Strongly exaggerated titles."
+},
+"BenAI92": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+317000,
+147000
+]
+],
+"r": [
+[
+"2026-12-31",
+36,
+80
+]
+],
+"line": "BenAI92|UC3KK7ENB_ierAXvrxVNnbZQ|317000|155|147000|100|2|30/60|5ulv7Ca1y5M 85000 Anthropic Just Revealed How to Make Claude Work 24/7~Wpu8ANU-iAY 218000 Claude's New Apps are Amazing (Use These 7)~3nFkl33KZDw 81000 I Tried 200+ Claude Plugins, These 14 Are The Best|J5EbL1UaqG8 779000 Claude 2.0 is Insane (All Updates Explained)~Lj5fyDX01v8 600000 This 20+ AI Agent Team Automates ALL Your Work (GPT-01) (Rel…~81Jg17dQz1A 507000 Anthropic’s Study Just Revealed How The Top 1% Uses AI diffe…",
+"ed": "BenAI92|Ben AI|ugy,min|24,16,15|2|Claude-készségek, bővítmények és ügynökcsapatok üzleti használatra.|Claude skills, plugins and agent teams for business use.|Bővítményválogatásai időt takarítanak meg, ha céges eszköztárat állítasz össze.|His plugin selections save time when assembling a company toolkit.|Főleg egy gyártó eszközeire épül.|Built mainly around one vendor’s tools."
+},
+"futurepedia_io": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+781000,
+123000
+]
+],
+"r": [
+[
+"2026-12-31",
+13,
+83
+]
+],
+"line": "futurepedia_io|UC_RovKmk0OCbuZjA8f08opw|781000|259|123000|97|3|30/180|vtEMMdJ3xIk 67000 From Zero to Your First AI Agent in 6 Minutes~G3bYKnQhsHY 102000 GPT-6.3 Astra + Blender is Insane (Full Tutorial)~xOf5t-UPcmQ 28000 3 Brand New Claude Features - Explore, Profiles, and Apps|EH5jx5qPabU 4800000 From Zero to Your First AI Agent in 25 Minutes (No Coding)~ZYUt4WE4Mrw 2200000 23 AI Tools You Won't Believe are Free~1X4JAG1EA5Y 1900000 10 Free AI Animation Tools: Bring Images to Life",
+"ed": "futurepedia_io|Futurepedia|min,ugy,film|27,16,15|3|Letisztult, kezdőbarát útmutatók minden fontosabb AI-eszközhöz.|Clean, beginner-friendly guides to every major AI tool.|Kollégáknak ezt küldd először: egy videó, egy eszköz, érthető lépések.|Send this to colleagues first: one video, one tool, clear steps.|Haladónak kevés újat mond.|Offers little new to advanced users."
+},
+"SkillLeapAI": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+351000,
+48000
+]
+],
+"r": [
+[
+"2026-12-31",
+53,
+77
+]
+],
+"line": "SkillLeapAI|UCwSozl89jl2zUDzQ4jGJD3g|351000|433|48000|100|7|30/150|8DG_aIUcSoU 55000 ChatGPT 6.3 Astra Makes Insane Games (Full Tutorial)~pK4otouZWrI 239000 ChatGPT Makes Videos Now?~UAQsyKIem7w 11000 ChatGPT Skydive Tutorial: Control Your Computer With Your Vo…|ve2hbZdbO-I 2700000 Oculus Quest 2 Unboxing, Setup and Review~FQ2rH3KrfcM 1300000 How to Use Telegram~pmzZF2EnKaA 1200000 I Discovered The Perfect ChatGPT Prompt Formula",
+"ed": "SkillLeapAI|Skill Leap AI|min|25,15,15|2|Teljes útmutatók ChatGPT-hez, Claude-hoz és más irodai eszközökhöz.|Full guides to ChatGPT, Claude and other office tools.|Belső továbbképzéshez kész menetrendet ad.|Offers a ready-made plan for in-house training.|Saját képzési platformját is hirdeti.|Also promotes its own training platform."
+},
+"aiadvantage": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+519000,
+51000
+]
+],
+"r": [
+[
+"2026-12-31",
+48,
+78
+]
+],
+"line": "aiadvantage|UCHhYXsLBEVVnbvsq57n1MTQ|519000|888|51000|97|6|30/90|0wNT9Y_y7Ms 59000 How Far Can You Take Claude Opus 5.6? My 11 Favorite Demos~08qAxcXDkAA 23000 How to Use Gemini Notebook in 7 Minutes~j7gueZdGtIQ 16000 How to Set Up Grok Bot in 7 Minutes|AXn2XVLf7d0 5400000 How To Use ChatGPT by OpenAI For Beginners~zf4z8A-OWBY 2200000 How To Generate INSANE AI Art For Beginners (Midjourney)~GPNq0WiXa50 879000 26 Incredible Use Cases for the New GPT-4o",
+"ed": "aiadvantage|The AI Advantage|min|24,16,15|2|Gyakorlati használati példák, heti eszközszemle.|Practical use cases and a weekly tool review.|Nem hírt mond, hanem azt, mire jó neked egy új funkció.|Tells you what a new feature is good for rather than just the news.|Előfizetéses közösséghez is terel.|Also steers viewers to a paid community."
+},
+"KevinStratvert": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+4540000,
+76000
+]
+],
+"r": [
+[
+"2026-12-31",
+29,
+81
+]
+],
+"line": "KevinStratvert|UCfJT_eYDTmDE-ovKaxVE1ig|4540000|1400|76000|83|3|30/60|sdqD3syITUc 27000 How to Use Google Gemini Notebook – Beginner’s Tutorial~MWdV_fCWYQc 31000 What Is Claude Duet and How to Use It~n6xVNRmRofw 141000 How to Use ChatGPT Skydive|LgXzzu68j7M 8200000 Excel Tutorial for Beginners~DLbxGSjZqeo 7900000 🎦 How to Watch Movies for FREE~ol7PQ_arWPg 7100000 🎬 BEST CapCut Video Editing Tips and Tricks",
+"ed": "KevinStratvert|Kevin Stratvert|min|24,16,15|2|Volt microsoftos oktató tiszta, lépésenkénti anyagai irodai és AI-eszközökről.|Clear step-by-step material on office and AI tools from a former Microsoft employee.|Adminisztrációban dolgozó kollégáknak a legbiztosabb ajánlás.|The safest recommendation for administrative colleagues.|Nem minden videó AI-témájú.|Not every video is about AI."
+},
+"JeffSu": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+1990000,
+388000
+]
+],
+"r": [
+[
+"2026-12-31",
+4,
+86
+]
+],
+"line": "JeffSu|UCwAnu01qlnVg1Ai2AbtTMaA|1990000|323|388000|90|8|30/365|Ck_0F6BGSP0 401000 Claude Changed Completely: Here's What Matters (in 2027)~4U6uNznuO98 1100000 The NEW Google Gemini is Insane (Master it in 15 Minutes)~e0EGefCi7GE 174000 It’s Boring, But These 8 AI Plugins Save You 10 Hours a Week|FwOTs4UxQS4 6000000 AI Agents, Clearly Explained~Tt08KmFfIYQ 4400000 Write an Incredible Resume: 5 Golden Rules!~Yq0QkCxoTHM 4200000 Google’s AI Course for Beginners (in 10 minutes)!",
+"ed": "JeffSu|Jeff Su|min|28,18,15|3|Tömör, szerkesztett anyagok munkahelyi hatékonyságról és AI-ról.|Concise, well-edited material on workplace productivity and AI.|A legjobb perc/haszon arány: egy videóból egy azonnal bevezethető szokás.|The best value per minute: each video gives one habit you can adopt at once.|Ritkábban, de kiérlelten jelentkezik.|Less frequent but well matured."
+},
+"TinaHuang1": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+1410000,
+316000
+]
+],
+"r": [
+[
+"2026-12-31",
+11,
+84
+]
+],
+"line": "TinaHuang1|UC2UXDak6o7rBm23k3Vv5dww|1410000|391|316000|83|10|30/365|vcIk4zXtHKg 370000 Future of Jobs 2027~evmxl4KGqbY 494000 Local AI In 19 Minutes~nPeqb7so9L4 332000 Local AI Memory (build with me)|MHPGeQD8TvI 3400000 How I would learn to code (if I could start over)~ouvbeb2wSGA 3300000 Financial Literacy In 63 Minutes~INymz5VwLmk 2900000 How I consistently study with a full time job (9 months in a…",
+"ed": "TinaHuang1|Tina Huang|min,alap,lok|26,18,15|3|Adattudós háttérrel készült összefoglalók: tanulás, helyi AI, ügynökök.|Summaries with a data science background: learning, local AI, agents.|Egy-egy tanfolyamot húsz percbe sűrít, jegyzetelhető szerkezettel.|Condenses whole courses into twenty minutes with a structure made for notes.|Havonta csak két-három új rész.|Only two or three new videos a month."
+},
+"howiaipodcast": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+134000,
+26000
+]
+],
+"r": [
+[
+"2026-12-31",
+45,
+78
+]
+],
+"line": "howiaipodcast|UCRYY7IEbkHLH_ScJCu9eWDQ|134000|542|26000|97|2|30/90|8-PWQD1OAfk 6600 Inside Loom’s AI playbook: Codex, Cursor, and tiny teams~uXWFncEexBQ 9400 He runs Copilot at Microsoft. Here's how he actually uses it…~7ID1BI4H1wM 37000 Opus 5.6 one shot a Devin clone|QBmgF1kJSK4 3400000 7 Grok Bot agents I use every day~hnCoQ5wB-GU 281000 I tested 4 AI agents on 9 real tasks. Here’s who won.~fD4ktSkNCw4 235000 A 3-step AI coding workflow for solo founders Ryan Carson (5…",
+"ed": "howiaipodcast|How I AI|min,ugy|25,17,14|2|Szakemberek mutatják meg képernyőn, hogyan dolgoznak AI-jal.|Professionals show on screen how they work with AI.|Valós munkafolyamatokat látsz, nem demókat; vezetőknek is hasznos.|You see real workflows, not demos; also useful for managers.|Főleg terméktervezői és szoftveres példák.|Mostly product and software examples."
+},
+"TeachersTech": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+1200000,
+31000
+]
+],
+"r": [
+[
+"2026-12-31",
+44,
+78
+]
+],
+"line": "TeachersTech|UCO66zvpQorlNfs_7hFCfmaw|1200000|579|31000|83|0|30/150|llbfRrwGnc0 4900 How to Create Custom Gemini Skills (Stop Retyping Your Promp…~Ngl5W7US8F8 8600 How to Use Nano Banana 3 Step by Step (Your Photo Comes Apar…~GU2fVpoCTKQ 14000 New AI Video Model Happy Wan (The Test Seedance 2.5 Can't Run)|k1VUZEVuDJ8 13000000 Microsoft Excel Tutorial - Beginners Level 1~wGXI0KpkR50 2700000 How to Use Google Meet - Detailed Tutorial~HC13M8FGlNc 2600000 Microsoft Word Tutorial - Beginners Level 1",
+"ed": "TeachersTech|Teacher’s Tech|okt,min|25,15,15|2|Tanári szemlélettel készült, nyugodt eszközútmutatók.|Calm tool guides made with a teacher’s mindset.|Pedagógusoknak és oktatóknak: Gemini, képgenerálás, irodai programok lépésenként.|For teachers and lecturers: Gemini, image generation and office software step by step.|Alapszintű, haladónak lassú.|Basic level, slow for advanced users."
+},
+"leonvanzyl": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+108000,
+11000
+]
+],
+"r": [
+[
+"2026-12-31",
+73,
+74
+]
+],
+"line": "leonvanzyl|UCtevzRsHEKhs-RK8pAqwSyQ|108000|572|11000|96|8|25/90|sOmt7S5DoSA 3900 ChatGPT Can Now Use Your Computer For You~7zcfc0TbCj8 27000 Ollama + Qwen 4 Is a Really Good AI You Can Run for Free~ZMCwOIqCli8 5800 How to Use Claude Code (Complete Beginner's Guide)|uZGDO0L-Dr4 326000 OpenCode Tutorial for Beginners: Setup, Agents, Skills & MCP~3x2q6-5XbQ8 279000 Claude Code + Ollama = Free Forever~cTvaMD4Tt9Y 189000 n8n Tutorial: Build an AI Agent That Can See and Speak",
+"ed": "leonvanzyl|Leon van Zyl|kod,ugy,lok|22,17,15|2|Lépésről lépésre követhető útmutatók kódolóügynökökhöz és helyi modellekhez.|Step-by-step guides for coding agents and local models.|Tényleg végig lehet vele telepíteni a dolgokat, kezdőként is.|You really can install things along with him, even as a beginner.|Kevés elemzés, főleg használat.|Little analysis, mostly usage."
+},
+"curiousrefuge": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+280000,
+23000
+]
+],
+"r": [
+[
+"2026-12-31",
+52,
+77
+]
+],
+"line": "curiousrefuge|UClnFtyUEaxQOCd1s5NKYGFA|280000|342|23000|80|30|30/120|dRDU8HXVzi8 28000 How to Make Pro-Level AI Animation (Complete Guide)~jrXoCIkLgrc 27000 Here’s How to Cut Your Seedance 2.5 Costs in Half~V0iq6EPfHmw 17000 We Found a Wild AI Video Conspiracy...|whBmXPaChh4 16000000 The JFK Assassination in 4K 360° VR~KrjL_TSOFrI 4400000 Lord of the Rings by Wes Anderson Trailer The Whimsical Fell…~d-8DT5Q8kzI 3200000 Star Wars by Wes Anderson Trailer The Galactic Menagerie",
+"ed": "curiousrefuge|Curious Refuge|film|26,19,14|3|AI-filmes műhely: munkamenetek, hírek és animációs útmutatók.|An AI filmmaking studio: workflows, news and animation guides.|Egyetemi bemutatófilmhez itt tanulod meg a teljes gyártási sort.|Learn the full production pipeline here for a university promo film.|Fizetős képzését is népszerűsíti; a régi 360°-os videók viszik a nézettséget.|Promotes its paid course; old 360° videos dominate the view counts."
+},
+"TheoreticallyMedia": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+206000,
+70000
+]
+],
+"r": [
+[
+"2026-12-31",
+22,
+81
+]
+],
+"line": "TheoreticallyMedia|UC9Ryt3XOGYBoAJVsBHNGDzA|206000|430|70000|100|8|30/120|OZWVFQt2qSo 102000 Code Is the New Camera? (GPT-Ada and Opus 5.6) & Seedance 2.…~MAkBpsgcjeY 67000 Meta Muse Video 2 Is Basically Sora 3 (AI Film Breakdown)~bneyafInHyg 71000 The Wildest Sci-Fi AI Film You'll See Today (Meta Muse Video…|jHS1RJREG2Q 843000 AI Doom Changes Games Forever~1yLAbK5F3E8 681000 The Most Insane AI Film You'll See Today (Seedance 2.5)~f8FHas1dmt8 644000 The Most Epic AI Short Film You'll See Today (Seedance 2.5 &…",
+"ed": "TheoreticallyMedia|Theoretically Media|film|26,18,15|3|Szellemes és tárgyszerű tesztek videó- és képmodellekről.|Witty and factual tests of video and image models.|Megmondja, melyik videómodell mire való, hibákkal együtt.|Tells you which video model is for what, flaws included.|Sok gyorsan avuló modellteszt.|Many model tests that age quickly."
+},
+"taoprompts": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+201000,
+58000
+]
+],
+"r": [
+[
+"2026-12-31",
+60,
+76
+]
+],
+"line": "taoprompts|UCc1qMq2UBJD9cSKbeBwGoZQ|201000|202|58000|100|3|30/240|ndE20AW6TRQ 74000 If You Want to Make AI Anime, Watch This (Kling 4.5 + GPT-6.3)~QebN6Gn5vps 23000 If You Want to Make Realistic AI Micro Dramas, Watch This~R8cxfWt8Kd0 41000 Nano Banana 3 + Happy WAN Just Unlocked AI Animation (Free C…|p2mInyhUj2c 411000 How to Make a Professional Music Video with AI~zzBmvzR-URg 371000 The ONLY 7 Prompts You Need to Create Any AI Video~Mrq34YqIlV0 338000 Create Cinematic Ai Videos with Kling Ai! - Ultra Realistic…",
+"ed": "taoprompts|Tao Prompts|film|24,17,14|2|AI-animáció és valósághű videó promptolása lépésenként.|Prompting AI animation and realistic video step by step.|Konkrét promptszerkezeteket ad, amelyeket átírhatsz a saját témádra.|Gives concrete prompt structures you can adapt to your topic.|Több fizetős szolgáltatásra épít.|Relies on several paid services."
+},
+"Dankieft": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+354000,
+213000
+]
+],
+"r": [
+[
+"2026-12-31",
+46,
+78
+]
+],
+"line": "Dankieft|UCdNj_PP__5kKtjZabuEjbqA|354000|245|213000|100|0|30/120|wa8Tr15eehU 45000 How To Create Ultra Realistic AI Videos in 2027 (Full Course)~322cV7lz64s 238000 GPT Astra 6.3 + C++ is The Best Way To Make AI Videos~gZP1wMuvpfg 173000 How To Make AI Cartoon Animation Videos with Seedance 2.6 &…|sTvsM0ej4Eg 2000000 How To Actually Make Money with Whop Clipping - It's Simple~OO6J2w_FBnE 922000 Claude + Blender Is The Best Way To Make AI Videos (Full Cou…~2hJsvDSPWYM 838000 How I Make Realistic AI Videos with Seedance 2.5 - Full Guide",
+"ed": "Dankieft|Dan Kieft|film,d3|24,15,14|2|Teljes útmutatók AI-videókhoz, köztük kódból és Blenderből készülőkhöz.|Full guides to AI video, including code-driven and Blender-based work.|A „Claude + Blender” irány műszaki látványfilmhez kifejezetten érdekes.|The “Claude + Blender” route is especially interesting for technical visuals.|A pénzkereső videók gyengébbek.|The money-making videos are weaker."
+},
+"RourkeHeath": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+114000,
+72000
+]
+],
+"r": [
+[
+"2026-12-31",
+84,
+71
+]
+],
+"line": "RourkeHeath|UCv7m_ohx9SNmgeyOScsG_Pw|114000|388|72000|100|4|30/365|zIEs3gTa8bI 25000 Can AI Compete With Harry Potter VFX?~hDcMWE0FtTU 102000 The AI Video Race Has a New Leader (HappyWan)~3kuatVUk0tw 244000 AI Video Is Basically Free Now (MAGI-2 vs Seedance 2.5)|cDb-wPq0Iyk 787000 Claude Opus 5.5: How To Make Motion Graphics~tYJQusOS2jI 339000 Seedance 2.0 Officially Public! Full Prompting Tutorial (Cla…~M59zhPRXg1I 260000 How to Edit Instagram Videos With AI (Claude Code)",
+"ed": "RourkeHeath|Rourke Heath|film|22,15,14|1|Mozgógrafika, reklám és effektek AI-jal.|Motion graphics, ads and effects with AI.|A mozgógrafikás útmutatói prezentációs videókhoz jól használhatók.|His motion graphics guides work well for presentation videos.|Közösségi médiára hangolt formátumok.|Formats tuned to social media."
+},
+"sebastiankamph": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+182000,
+5400
+]
+],
+"r": [
+[
+"2026-12-31",
+89,
+70
+]
+],
+"line": "sebastiankamph|UCvKqTb-65iAmXK59sFNKINQ|182000|269|5400|90|0|30/330|HE7CURe9tZI 5200 This AI is mine. Get your own.~sWiVzqQhrE4 14000 Why 42 million downloads skip the official one~keYo4aWv1h0 5500 Claude ate ChatGPT for breakfast|35seswQRMag 1000000 The New Kling AI 2.0 is Amazing.~kqXpAKVQDNU 1000000 How to Install Stable Diffusion - automatic1111~23VkGD-4uwk 774000 How to use ComfyUI for beginners.",
+"ed": "sebastiankamph|Sebastian Kamph|film,lok|21,17,14|1|Képgenerálás saját gépen: ComfyUI és nyílt modellek.|Image generation on your own machine: ComfyUI and open models.|Ha a képek nem hagyhatják el a házat, innen indulj.|Start here if images must not leave the building.|Erős hardver kell hozzá.|Needs strong hardware."
+},
+"pixaroma": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+127000,
+21000
+]
+],
+"r": [
+[
+"2026-12-31",
+50,
+78
+]
+],
+"line": "pixaroma|UCmMbwA-s3GZDKVzGZ-kPwaQ|127000|306|21000|100|6|29/120|axQ56d5kYt0 6400 What If ComfyUI Nodes Were Real? Christmas Special~qiIWeqxd-To 17000 Over 1000 Prompt Styles in ComfyUI Just Pick One and Run (Ep…~lTaMPqN30LE 10000 ComfyUI LoRA Explained: Load LoRA, Strength and Trigger Words|HkoRkNLWQzY 1100000 ComfyUI Course - Learn ComfyUI From Scratch Full 5 Hour Cour…~Zko_s2LO9Wo 860000 ComfyUI Tutorial Series: Ep01 - Introduction and Installation~xedwjtaPVzw 231000 ComfyUI Tutorial Series: Ep04 - IMG2IMG and LoRA Basics",
+"ed": "pixaroma|pixaroma|film,lok|24,19,15|2|Rendszeresen bővülő, ingyenes ComfyUI-tanfolyam az alapoktól.|A free, continuously growing ComfyUI course from the basics.|A legrendezettebb képzés a csomópontos képgeneráláshoz.|The most orderly training for node-based image generation.|Egyetlen eszközről szól.|About a single tool."
+},
+"FutureTechPilot": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+100000,
+47000
+]
+],
+"r": [
+[
+"2026-12-31",
+96,
+68
+]
+],
+"line": "FutureTechPilot|UCEuQ7YIThAps6wERHfsY7fQ|100000|356|47000|97|12|30/150|H_7TGeUZ7yI 17000 18 TIPS for Midjourney V9~md4T4YLb_p0 52000 Midjourney V9: This Changes Everything~hehKA_ExmDk 204000 I Let GPT Play GTA 6|du99Jm-G1UA 3600000 I Let GPT-6 Play City Skylines 2~vUj4VNXXC1c 359000 The ULTIMATE Beginners Guide to Midjourney in 2025~LsNHsfZFjlA 308000 The ULTIMATE Beginners Guide to Midjourney in 2024",
+"ed": "FutureTechPilot|Future Tech Pilot|film,d3|20,15,14|1|Midjourney-tippek és kísérletek, ahol a modell játékokat játszik.|Midjourney tips and experiments where models play games.|A Midjourney-stílusokhoz az egyik legrészletesebb forrás.|One of the most detailed sources for Midjourney styles.|Vegyes profil: képkészítés és játékvideók.|Mixed profile: image making and gaming videos."
+},
+"bilawalsidhu": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+299000,
+337000
+]
+],
+"r": [
+[
+"2026-12-31",
+34,
+80
+]
+],
+"line": "bilawalsidhu|UC7bGK0A1weWfNaRfO0hGVdg|299000|296|337000|25|7|28/240|xK5XZmAmQ9Q 30000 Even Santa Can't Hide From God's Eye View~NC3bsI_83WA 454000 AI Can Now Read Your Lips. That's Not the Scary Part.~4xo8a7zcZFk 58000 Los Angeles Earthquakes — 3D Replay in God’s Eye View|pMZR4HmziyA 5200000 Florida Learjet Crash - Final 78 Seconds Reconstructed in Go…~o_FJ1NIH9yw 3600000 God’s Eye View Blew Up. Here's What You Can Do With It.~0p8o7AeHDzg 2000000 I Built God's Eye View to Monitor Iran in 4D",
+"ed": "bilawalsidhu|Bilawal Sidhu|d3,film|24,21,14|3|Térbeli intelligencia: 3D-rekonstrukció, műholdas és drónos adatok látványosítása.|Spatial intelligence: 3D reconstruction and visualising satellite and drone data.|Térképi, drónos és kritikus infrastruktúrás bemutatókhoz a legerősebb ötletforrás.|The strongest source of ideas for mapping, drone and critical infrastructure demos.|A friss címeknek csak negyede szól közvetlenül AI-ról.|Only a quarter of recent titles are directly about AI."
+},
+"stefan_3d_ai": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+241000,
+132000
+]
+],
+"r": [
+[
+"2026-12-31",
+37,
+79
+]
+],
+"line": "stefan_3d_ai|UCRW08KcTVjXEmBzBsVl7XjA|241000|539|132000|87|0|30/30|YKhldkWFodg 78000 Stop Telling AI to Make Your Game Look Better - Say This~4C4zktvK740 130000 You Can Now Make Fully Animated Anime Character Only With AI~3Ilkck98NuM 74000 AI Uses Blender Like Jarvis - GPT 6.3 Astra + InfHeart|19bPFaUszM0 1400000 This Is What $6,528 of Claude Fable 5.2 Tokens Can Create in…~0E5z5XtqgRw 1200000 This AI is Perfect for 3D Printing - Lychee Gen 2 Release~9lFE4T7iZKM 936000 I Ran GPT-6 for 3 Days Non-Stop and It Created This…",
+"ed": "stefan_3d_ai|Stefan 3D AI|d3|24,16,14|2|3D-modellek, animáció és játékkészítés AI-jal, Blenderrel.|3D models, animation and game making with AI and Blender.|3D-nyomtatáshoz és szemléltető modellekhez is ad használható munkamenetet.|Also offers usable workflows for 3D printing and demonstration models.|Eszközbemutató jelleg, gyors avulással.|Tool demos that age quickly."
+},
+"EmergentGarden": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+296000,
+171000
+]
+],
+"r": [
+[
+"2026-12-31",
+69,
+75
+]
+],
+"line": "EmergentGarden|UCwBhBDsqiQflTMLy2epbQVw|296000|76|171000|63|11|30/730|NyXR19wM9vA 83000 AI Beats Minecraft~OwZrotHHn4I 1200000 Rogue AI Agents~ZBdAe3ZwKds 685000 AI plays Age of Empires II|KxaPYhfJV4U 1900000 4 AIs Survive 10 Days in Minecraft~TkwXa7Cvfr8 1700000 Watching Neural Networks Learn~0HqUYpGQIfs 1400000 Emergent Complexity",
+"ed": "EmergentGarden|Emergent Garden|d3,kut|21,21,15|2|Kísérletek: nyelvi modellek Minecraftban, evolúció, neurális hálók látványosan.|Experiments: language models in Minecraft, evolution, neural networks made visible.|Ügynökök viselkedését mutatja meg játékon át; hallgatói projektnek kiváló minta.|Shows agent behaviour through games; an excellent model for student projects.|Ritka megjelenés.|Rare uploads."
+},
+"aiwarehouse": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+831000,
+5100000
+]
+],
+"r": [
+[
+"2026-12-31",
+97,
+68
+]
+],
+"line": "aiwarehouse|UCMT1Aw4R4nf_sFNDeuJqc6w|831000|21|5100000|100|365|12/1460|MrbizZybHi4 1900000 AI Learns to Race Hurdles (deep reinforcement learning)~Xk2gwh0qG5s 1000000 AI Learns to Sumo Wrestle (deep reinforcement learning)~M8eSyh4YlbI 4600000 AI Learns Red Light Green Light (reinforcement learning)|L_4BPjLBF4E 13000000 AI Learns to Walk (deep reinforcement learning)~hCmrMOzx5VA 9900000 AI Learns to Play Tag (and breaks the game)~ta99S6Fh53c 9000000 AI Learns to Play Soccer (and breaks physics)",
+"ed": "aiwarehouse|AI Warehouse|d3,rob|18,18,15|1|Megerősítéses tanulás aranyos figurákkal: járás, fogócska, foci.|Reinforcement learning with cute characters: walking, tag, football.|A megerősítéses tanulás elve öt perc alatt átjön, akár középiskolásoknak is.|Conveys the idea of reinforcement learning in five minutes, even to teenagers.|Egy éve nem jelent meg új videó.|No new video for a year."
+},
+"CodeBullet": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+3470000,
+2900000
+]
+],
+"r": [
+[
+"2026-12-31",
+87,
+71
+]
+],
+"line": "CodeBullet|UC0e3QhIYukixgh5VVpKHH9Q|3470000|95|2900000|53|9|30/2190|jnKVe2eIlGo 3200000 AI Learns to Fly a Car (Deep Reinforcement Learning)~F3BGWNuVMUE 1600000 $10 vs $10,000 Game.~zy-ZowzY8rI 1700000 AI Learns to Play Mario|wHRubMACen0 17000000 DESTROYING Piano Tiles with an Auto clicker~f9smvQ5fc7Q 17000000 A.I. Solves a 55 x 55 x 55 Rubik's Cube~WSW-5m8lRMs 14000000 A.I. Learns to play Flappy Bird",
+"ed": "CodeBullet|Code Bullet|d3,kod|16,16,15|1|Humoros kísérletek: a gép megtanul játszani, vezetni, repülni.|Humorous experiments: the machine learns to play, drive and fly.|Kedvcsináló a megerősítéses tanuláshoz, például autóvezetéshez.|An appetiser for reinforcement learning, for example driving.|Szórakoztatás, nem tananyag; durvább humor.|Entertainment, not a course; rougher humour."
+},
+"AZisk": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+595000,
+273000
+]
+],
+"r": [
+[
+"2026-12-31",
+9,
+85
+]
+],
+"line": "AZisk|UCajiMK_CY9icRhLepS8_3ug|595000|1200|273000|36|1|22/90|zeiaiG3zZNs 232000 I Thought 512GB of RAM Was Enough~i3x7ErmNEBU 116000 I Asked AI to Make Itself Run Twice as Fast~T-I-0FJLRnE 277000 I Ordered Another $23000 M5 Ultra Just to Be Sure|_yrw6c5gw3E 1300000 M5 Ultra vs 2 DGX Sparks… The Number You're Not Looking At~dkITChVXii0 1300000 128GB AI Desktops… HUGE Price difference (ACTUALLY Tested)~ujs0_cpAnaw 1200000 I Gave Local AI and the Cloud the Exact Same Job",
+"ed": "AZisk|Alex Ziskind|lok,kod|25,21,15|3|Hardvertesztek helyi AI-hoz: laptopok, asztali AI-gépek, mérésekkel.|Hardware tests for local AI: laptops and desktop AI machines, with measurements.|Laborbeszerzés előtt kötelező: ugyanaz a modell több gépen, számokkal.|Essential before buying lab hardware: the same model on several machines, with numbers.|Sok Apple-gépre szabott teszt.|Many tests centred on Apple machines."
+},
+"fahdmirza": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+750000,
+3800
+]
+],
+"r": [
+[
+"2026-12-31",
+92,
+69
+]
+],
+"line": "fahdmirza|UCPix8N6PMRI4KzgyjuZeF0g|750000|5700|3800|57|0|30/14|aQlUsYzGAyA 682 GSQ-RCO with Colibri: Running NemoChonk 95B Locally~G6ZMcwu2_WQ 4800 MiniCPM-o 5.5: It Sees, Listens, Talks and Uses Tools at Once~YTL5mSKL9sc 3300 TinyASR: Telegram's 34 MB Speech-to-Text for 75 Languages (R…|egofv8c7oEk 2100000 OpenClaw with Local Ollama Models - Complete Easy Setup Guide~CRo2NO9o6dk 645000 Qwen3.5 0.8B: Install & Run the Smallest Multimodal AI Model…~Owzn47EBsow 497000 DeepSeek V4 is Here - Pro and Flash - Model That Made All GP…",
+"ed": "fahdmirza|Fahd Mirza|lok|21,16,12|1|Naponta több telepítési bemutató a legújabb nyílt modellekről.|Several install demos a day of the newest open models.|Ha egy friss nyílt modellt kipróbálnál, nála szinte biztosan van róla videó.|If you want to try a fresh open model, he almost certainly has a video on it.|Hatalmas mennyiség, kevés értékelés.|Huge volume, little evaluation."
+},
+"Bijanbowen": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+87200,
+98000
+]
+],
+"r": [
+[
+"2026-12-31",
+51,
+78
+]
+],
+"line": "Bijanbowen|UCOCahKBCEUuzDJawM7yN1dg|87200|490|98000|97|0|30/30|FLJPHNoEkQk 19000 I Built an AI Receptionist – Then I Pretended to Be a Custom…~RZdjbbUtO68 49000 Kimi K3.2 Flash Is Surprisingly GOOD – The BEST Flash Model…~_925z_GCec0 66000 Claude Sonnet 5.6 Is INSANE – How Is THIS The CHEAPER Model?|-PjMC0gyH9s 369000 NVIDIA Jetson Orin Nano Super COMPLETE Setup Guide & Tutorial~OdMpNiByntM 191000 Inkling 2 Mini Is INSANE – Is THIS the BEST Local AI Model?~9jSWQ9V5RUU 187000 Qwen4 35B Is INSANE – Is THIS the BEST Local AI Model?",
+"ed": "Bijanbowen|Bijan Bowen|lok,hir|23,17,14|2|Új modellek próbája gyakorlati feladatokkal, helyi gépen is.|New models tested with practical tasks, also on local machines.|Beágyazott gépen (Jetson) is tesztel, ami robotikai projekthez hasznos.|Also tests on embedded hardware (Jetson), useful for robotics projects.|Majdnem minden modell „őrületes”.|Nearly every model is “insane”."
+},
+"DigitalSpaceport": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+106000,
+68000
+]
+],
+"r": [
+[
+"2026-12-31",
+72,
+74
+]
+],
+"line": "DigitalSpaceport|UCiaQzXI5528Il6r2NNkrkJA|106000|213|68000|93|14|30/180|IGstfS_zynQ 68000 ID Required for Local AI?!~CEkJbp6ujXU 53000 The Local AI GPU Bubble MIGHT Be Popping~opyJVz_T1GY 142000 Nvidia GPU UNLOCK for Local AI - 3090's Prefill 62% FASTER!|yFKOOK6qqT8 657000 Deepseek R1 671b Running LOCAL AI LLM is a ChatGPT Killer!~Tq_cmN4j2yY 491000 Deepseek R1 671b Running and Testing on a $2000 Local AI Ser…~gqltZ40D9fQ 299000 They Want to Ban Local AI (Here's Why)",
+"ed": "DigitalSpaceport|Digital Spaceport|lok|23,19,13|2|Otthoni AI-szerverek építése használt kártyákból, költségekkel.|Building home AI servers from used cards, with costs.|Egy tanszéki AI-szerver összerakásához valós ár- és teljesítményadatok.|Real price and performance data for building a departmental AI server.|Haladó hardveres tudást kér.|Requires advanced hardware skills."
+},
+"donatocapitella": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+115000,
+47000
+]
+],
+"r": [
+[
+"2026-12-31",
+40,
+79
+]
+],
+"line": "donatocapitella|UCP0QFok6EimQYTMj5qOLNow|115000|106|47000|87|9|30/365|R1dqfT0EhfQ 25000 DeepSeek V4.1 Flash 1214 on AMD Ryzen AI Halo with 192GB Guf…~nWi-BAke1yw 62000 Qwen4-35B-A3B on Strix Halo and R9700 Lemonade, Gufo, Loom,…~RUsjXfG4_O0 24000 Inkling 2 Mini on Strix Halo: Looped Transformers, Gufo, AMD…|wCBLMXgk3No 145000 GLM 4.5-Air-106B and Qwen3-235B on AMD \"Strix Halo\" AI Ryzen…~zp8j4vO-wz0 99000 Refurbished 64GB VRAM AI Server for Local AI: 4x NVIDIA V100…~Nm_zN6RQ_eE 95000 Qwen3.8-Flash-Next on AMD Strix Halo: Halogen, N-grams and B…",
+"ed": "donatocapitella|Donato Capitella|lok,kut|24,23,12|2|Helyi modellek alapos mérése AMD-gépeken, biztonsági szakértői háttérrel.|Thorough measurement of local models on AMD machines, with a security background.|Nyugodt, számszerű; megmutatja, mi fut el egy kis munkaállomáson.|Calm and numerical; shows what runs on a small workstation.|Szűk hardverkör.|Narrow range of hardware."
+},
+"nikodembartnik": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+258000,
+73000
+]
+],
+"r": [
+[
+"2026-12-31",
+65,
+75
+]
+],
+"line": "nikodembartnik|UChrCgXmIW1toX2B7viP6S7Q|258000|239|73000|77|21|30/730|qL5PtLVhsEk 73000 I Gave an AI Agent Full Control of a Real Robot Arm~5r9cEZqyCss 111000 The $2,200 Open-Source Robot Arm~YDRVZvzxAHs 19000 I Built an AI Security Camera That Talks Back|U3sSp1PQtVQ 2500000 I put ChatGPT on a Robot and let it explore the world~8smjYAsxAts 1200000 6 Robots You Can Build in 2026~MKnYFxdpcXQ 950000 Cooling Fan: Toroidal vs Normal",
+"ed": "nikodembartnik|Nikodem Bartnik|rob|24,19,15|3|Megépíthető robotok, robotkarok és AI-val vezérelt gépek.|Buildable robots, robot arms and AI-controlled machines.|Közvetlen hallgatói laborötletek: nyílt robotkar és nyelvi modellel irányított robot.|Direct student lab ideas: an open robot arm and a robot steered by a language model.|Ritkábban jelentkezik.|Uploads less often."
+},
+"jamesbruton": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+1400000,
+136000
+]
+],
+"r": [
+[
+"2026-12-31",
+70,
+75
+]
+],
+"line": "jamesbruton|UCUbDcUPed50Y_7KmfCXKohA|1400000|807|136000|40|8|30/730|8MEqwcVecgA 124000 Navigating by Image and Depth Perception Robot~Tu8ajyDQeFk 550000 Auto-Driving Ball-Wheeled Omni-Directional Car~94AMYAVnpsk 121000 I Built a Neural Net for Competitive Robots|ZVFB2g25OkM 10000000 I built an Omni-Directional Ball-Wheeled Bike~dNIPYDTxNIY 10000000 Iron Man Hulkbuster Cosplay #35 Working on the Helmet James…~zUXDinEY1LA 4700000 Star Wars BB-8 Unboxing Review & Comparison Sphero, Bladez,…",
+"ed": "jamesbruton|James Bruton|rob|21,20,14|2|Heti robotépítések nyílt tervekkel: önjáró járművek, különleges kerekek, látás.|Weekly robot builds with open designs: autonomous vehicles, unusual wheels, vision.|A gömbkerekes önvezető jármű és a neurális hálós versenyrobot járműves tárgyhoz is beépíthető.|The ball-wheeled self-driving car and neural-net competition robot could go into a vehicle course.|Nem minden projektben van AI.|Not every project involves AI."
+},
+"CyrillStachniss": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+67500,
+1300
+]
+],
+"r": [
+[
+"2026-12-31",
+88,
+70
+]
+],
+"line": "CyrillStachniss|UCi1TC2fLRvgBQNe-T4dp8Eg|67500|504|1300|27|30|30/730|SUV5D5Q8hOo 3000 Neural Radiance Fields (NeRFs) - 5 Minutes with Cyrill~1rdLsXgwvRc 4000 3D vs. 2D Gaussian Splatting - 5 Minutes with Cyrill~YwNO3qLLe2U 12000 Gaussian Splatting - 5 Minutes with Cyrill|wVsfCnyt5jA 364000 SLAM-Course - 01 - Introduction to Robot Mapping (2013/14; C…~U6vr3iNrwRA 187000 SLAM-Course - 00 - Course Introduction (2013/14; Cyrill Stac…~DE6Jn2cB4J4 137000 SLAM-Course - 04 - Extended Kalman Filter (2013/14; Cyrill S…",
+"ed": "CyrillStachniss|Cyrill Stachniss|rob,okt|23,25,13|2|Robotikai professzor előadásai: térképezés, helymeghatározás, 3D-látás.|A robotics professor’s lectures: mapping, localisation, 3D vision.|Önvezetéshez és drónokhoz az egyik legjobb nyilvános egyetemi forrás; vannak ötperces összefoglalók is.|One of the best public university sources for self-driving and drones; there are five-minute summaries too.|Kis nézettség, mert szakmai közönségnek készül.|Low views because it targets a professional audience."
+},
+"kevinwoodrobotics": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+86500,
+8300
+]
+],
+"r": [
+[
+"2026-12-31",
+75,
+73
+]
+],
+"line": "kevinwoodrobotics|UC0jeEKE9IzfYKDuIbQLJIog|86500|832|8300|86|28|28/150|rRokY5AwXFg 5200 LingBot-Map 2.0 + LingBot-Navi: Real-Time 3D Mapping and Rob…~70KUASCjjFY 82000 I Built a 7DOF 3D Printed Robotic Arm for $2,000!~V4SgnH8SAJE 23000 Atlas World Labs Tutorial: Turn ANY Image into a 3D World fo…|HJAE5Pk8Nyw 394000 Learn ROS 2: Beginner to Advanced Course (Concepts and Code)~fOvvz72rWJo 172000 Robotics Software Engineer Roadmap 2026! (Get Started with R…~Q4p03s60MQQ 161000 Learn Physical AI with this $300 Robot Arm Kit! (SO-101 Tuto…",
+"ed": "kevinwoodrobotics|Kevin Wood – Robotics & AI|rob|24,19,14|3|ROS 2, robotkarok és fizikai AI gyakorlati bemutatókkal.|ROS 2, robot arms and physical AI with hands-on demos.|Teljes ROS 2-kurzus és olcsó robotkaros gyakorlatok, laborba átemelhetően.|A complete ROS 2 course and low-cost robot arm exercises you can bring to the lab.|Néhány hetes szünetek előfordulnak.|Gaps of a few weeks occur."
+},
+"lexfridman": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+5090000,
+1300000
+]
+],
+"r": [
+[
+"2026-12-31",
+56,
+77
+]
+],
+"line": "lexfridman|UCSHZKyawb77ixDdsGog4iWA|5090000|874|1300000|30|10|30/365|Ghu6Od2nCuA 1600000 Anthropic, Claude, Claude Code, AI Agents & the Future of Pr…~69lmLakvDdE 1500000 Threat of Superintelligent AI and the Future of Human Civili…~v1X9Fqs5a14 473000 GTA 6, Crime, Money, Prison Gangs & Biggest Jewelry Thief in…|T3FC7qIAGZk 20000000 Andrew Bustamante: CIA Spy Lex Fridman Podcast #310~f_lRdkH_QoY 16000000 Tucker Carlson: Putin, Navalny, Trump, CIA, NSA, War, Politi…~sY8aFSY2zv4 16000000 Jordan Peterson: Life, Death, Power, Fame, and Meaning Lex F…",
+"ed": "lexfridman|Lex Fridman|str|22,19,11|2|Többórás interjúk kutatókkal, alapítókkal, történészekkel.|Multi-hour interviews with researchers, founders and historians.|A nagy laborok vezetőit ritkán hallod máshol ennyi ideig, vágatlanul.|You rarely hear lab leaders elsewhere for this long and uncut.|Csak az adások harmada AI, és kevés a visszakérdezés.|Only a third of episodes are about AI, and few claims are challenged."
+},
+"DwarkeshPatel": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+1500000,
+406000
+]
+],
+"r": [
+[
+"2026-12-31",
+2,
+87
+]
+],
+"line": "DwarkeshPatel|UCXl4i9dYBrFOabk0xGmbkRA|1500000|1100|406000|50|8|30/210|ZEheHVY89Iw 561000 Are the big labs about to eat robotics? – Sergey Levine~f-D4266zN_U 323000 Mr. Amodei, tear down this wall~TbKkN1cesTo 1100000 An honest conversation about what's happening in AI|LbkO84MsmyM 6500000 Sarah Paine — The war for India (Lecture & interview)~YcVSgYz5SJ8 5900000 Sarah C. M. Paine — Why dictators keep making the same fatal…~BYXbuik3dgA 2900000 Elon Musk – \"In 36 months, the cheapest place to put AI will…",
+"ed": "DwarkeshPatel|Dwarkesh Patel|str,kut|26,24,12|3|Rendkívül felkészült interjúk az AI fejlődéséről, gazdaságáról és történelemről.|Extremely well-prepared interviews on AI progress, economics and history.|A legjobb kérdező: a robotikáról és a kutatás gyorsulásáról szóló részek stratégiához is jók.|The best interviewer: episodes on robotics and research acceleration also inform strategy.|Hosszú és sűrű; a történelmi részek nem AI-témájúak.|Long and dense; the history episodes are not about AI."
+},
+"NoPriorsPodcast": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+111000,
+10000
+]
+],
+"r": [
+[
+"2026-12-31",
+76,
+73
+]
+],
+"line": "NoPriorsPodcast|UCSI7h9hydQ40K5MJHnCrQvw|111000|464|10000|60|8|30/210|RW2ExRs1U3o 433000 A Conversation with Jensen Huang: Rebuilding Trust Through A…~mWmSEsssR9Y 51000 What's Next in AI for 2027? RSI, Biology, Robotics & Cyberse…~K-7ml6dpVJo 12000 How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Ag…|kwSVtQ7dziU 1000000 Skill Issue: Andrej Karpathy on Code Agents, AutoResearch, a…~RW2ExRs1U3o 433000 A Conversation with Jensen Huang: Rebuilding Trust Through A…~hM_h0UA7upI 245000 No Priors Ep. 80 With Andrej Karpathy from OpenAI and Tesla",
+"ed": "NoPriorsPodcast|No Priors|str|23,20,13|2|Két befektető beszélget AI-cégek vezetőivel.|Two investors talk with AI company leaders.|Félórás, tömör interjúk arról, merre mennek a cégek.|Tight half-hour interviews on where companies are heading.|Befektetői nézőpont, kevés kritikával.|An investor’s viewpoint with little criticism."
+},
+"LatentSpacePod": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+565000,
+13000
+]
+],
+"r": [
+[
+"2026-12-31",
+42,
+79
+]
+],
+"line": "LatentSpacePod|UCxBcwypKK-W3GHd_RZ9FZrQ|565000|868|13000|77|0|30/30|RlczppXDDs8 3100 How AI Agents are Transforming Healthcare Dhruv Parthasarath…~Qsw8ZwEOick 11000 What Comes After Apps? The 5 Primitives of AI-Native Softwar…~ftEec0Ein6E 12000 Do AI Models Know When They’re Cheating? — Daniel Balsam, Go…|3uSI8q_RN-o 415000 The Inference Frontier: from 100 to 10,000 tokens per second…~cFx9Z3ZXca0 363000 Why I couldn't build Jev at OpenAI — Diogo Almeida, TypeSafe…~eDFXtSg3zB8 220000 Recursive Self-Improvement: from Auto Research to Superintel…",
+"ed": "LatentSpacePod|Latent Space|str,kod|24,23,11|2|AI-mérnököknek szóló podcast és konferenciabeszélgetések.|A podcast for AI engineers, with conference conversations.|Itt derül ki, hogyan készülnek a modellek és eszközök a színfalak mögött.|Reveals how models and tools are made behind the scenes.|Szakzsargon, angol gyorsbeszéd.|Jargon and fast English."
+},
+"CognitiveRevolutionPodcast": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+46200,
+43000
+]
+],
+"r": [
+[
+"2026-12-31",
+58,
+77
+]
+],
+"line": "CognitiveRevolutionPodcast|UCjNRVMBVI30Sak_p6HRWhIA|46200|859|43000|87|0|30/90|CQEJ4wqBpVs 798 AI:AM: Was 2026 the Last Normal Year? METR on Anthropic, an…~mWW3bJCUHug 784 Don't Trust, Verify: The Tech Needed for a US-China Pacing T…~iPmKODJXwbY 1600 AI:AM: GPT-Ada the Discovery Machine, Anthropic's Slide Into…|nsWdSaKVbIY 2800000 Three Kinds of Software Survive: Tasklet's Andrew Lee on Com…~b51Nwea2KKg 1700000 Shortwave Rides the Tidal Wave: Inbox Agents, Hyper-Growth &…~ILMVUSJDF40 1600000 How Tasklet Puts the Agency in Agents, with CEO Andrew Lee",
+"ed": "CognitiveRevolutionPodcast|The Cognitive Revolution|str|22,22,11|1|Hosszú interjúk arról, mit változtat meg az AI egyes iparágakban.|Long interviews on what AI changes in specific industries.|Egészségügytől a szoftverig alapos iparági példák.|Thorough industry examples from healthcare to software.|A videók nézettsége nagyon szór, a medián mögött néhány kiugró rész áll.|Views vary widely; a few outliers shape the median."
+},
+"RobertMilesAI": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+175000,
+163000
+]
+],
+"r": [
+[
+"2026-12-31",
+66,
+75
+]
+],
+"line": "RobertMilesAI|UCLB7AzTwc6VFZrBsO2ucBMg|175000|79|163000|87|180|30/3285|Gj9vxVK4GEE 66000 The AI Industry is Spending $10 Million Against One Guy?~zATXsGm_xJo 83000 Tech is Good, AI Will Be Different~OpufM6yK4Go 85000 AI Safety Career Advice! (And So Can You!)|hEUO6pjwFOo 714000 Intelligence and Stupidity: The Orthogonality Thesis~JRuNA2eK7w0 389000 Is AI Safety a Pascal's Mugging?~9i1WlcCudpU 364000 10 Reasons to Ignore AI Safety",
+"ed": "RobertMilesAI|Robert Miles AI Safety|str,alap|22,24,15|2|A mesterséges intelligencia biztonságának alapfogalmai, közérthetően.|The basic concepts of AI safety, in plain language.|Ha biztonságról tanítasz, ez a legjobb kiindulás: cél, jutalom, félreértés.|If you teach safety, this is the best start: goals, rewards, misalignment.|Évente csak néhány videó.|Only a few videos a year."
+},
+"RationalAnimations": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+510000,
+253000
+]
+],
+"r": [
+[
+"2026-12-31",
+91,
+70
+]
+],
+"line": "RationalAnimations|UCgqt1RE0k0MIr0LoyJRy2lg|510000|146|253000|53|11|30/1095|fPM78lbBeaA 140000 How to Make Civilization Pandemic-Proof~tC_FB086zH0 752000 We rushed this video to give you an important update~vV7dRkjTPo4 592000 Scientists predicted a singularity on Nov 13, 2026. They wer…|C2vgICfQawE 5600000 epic conway's game of life~Bbwp4PbWYzw 3000000 The Goddess of Everything Else~qV_rOlHjvvs 3000000 The True Story of How GPT-2 Became Maximally Lewd",
+"ed": "RationalAnimations|Rational Animations|str,alap|18,19,15|1|Animációs filmek az AI kockázatairól és nagy ötletekről.|Animated films on AI risk and big ideas.|Vitaindítónak kiváló, tíz percben.|Excellent as a ten-minute discussion starter.|Erős világnézeti álláspont a kockázatokról.|A strong worldview on risk."
+},
+"AISpecies": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+484000,
+823000
+]
+],
+"r": [
+[
+"2026-12-31",
+83,
+72
+]
+],
+"line": "AISpecies|UCEENWVBdvDy-QWfuQoXC9HQ|484000|48|823000|83|1|30/730|4_cL_qAvAeA 225000 You Need to Understand the OpenAI Wedding~C9xOYjL7Ino 523000 How Sam Altman Could Become Dictator of Earth: A Scenario~LlhdnpsADZs 560000 I don't think people realize what just happened.|FLcrvMfHUJM 19000000 MIT Explains the 12 Possible Endings for AI~f9HwA5IR-sg 11000000 It Begins: An AI Literally Attempted Murder To Avoid Shutdown~uRDBco-cSK4 6400000 Scientists Left 1000 AIs Alone in Minecraft. They Created A…",
+"ed": "AISpecies|Species – Documenting AGI|str|17,15,15|1|Dokumentumfilmes stílusú videók az AI veszélyeiről.|Documentary-style videos on the dangers of AI.|Megmutatja, milyen félelmek hatnak a közvéleményre.|Shows which fears shape public opinion.|Drámai forgatókönyvek; a tényt és a feltételezést külön kell választani.|Dramatic scenarios; separate fact from assumption."
+},
+"hardfork": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+86100,
+50000
+]
+],
+"r": [
+[
+"2026-12-31",
+77,
+73
+]
+],
+"line": "hardfork|UCZcR2SVWaGWNlMqPxvQS3vw|86100|725|50000|47|12|30/180|uBNdA_R--KA 61000 Let’s Talk About the Insane Year We Just Lived Through Hard…~ABqseuYe6o8 72000 Inside the Chips at the Center of the Nvidia Scandal Hard Fork~wT7hXcFK4r4 46000 Why More People Are Trusting A.I. for Love Hard Fork|zcZ4fSZJFzM 1000000 Why Nathan Fielder's ‘You Can See Everything’ Left Us Reelin…~rFi9b5iQmqs 889000 A Spoiler-Filled Guide to 'You Can See Everything' Hard Fork~RgV57kDzcng 439000 Sundar Pichai on A.I. Backlash, the Future of Work and Googl…",
+"ed": "hardfork|Hard Fork|str,hir|22,20,14|2|A New York Times tech-podcastja két tapasztalt újságíróval.|The New York Times tech podcast with two experienced journalists.|Heti egy adás, újságírói kétkedéssel és humorral.|One weekly episode with journalistic scepticism and humour.|Nem csak AI, amerikai fókusz.|Not only AI, with a US focus."
+},
+"DrAndyStapleton": {
+"l": "en",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+393000,
+18000
+]
+],
+"r": [
+[
+"2026-12-31",
+43,
+78
+]
+],
+"line": "DrAndyStapleton|UCFqXmQ56-Gp1rIKa-GoAJvQ|393000|860|18000|63|7|30/60|mQmgOOf-IPM 9400 I Read REAL Peer Review Comments That Get More Unhinged (The…~86Aa8KxxnAY 29000 Researchers Are Using Gemini for Wild Things Now (And It Sti…~QOqmvLvSF3E 63000 AI News for Academics: AI Flags 500 Fake-Data Papers, Claude…|RRjdbm5mbU0 984000 The Simplest Breakdown: Masters and PhD Theses~8oEOa9wStjk 731000 The fastest way to do your literature review [Do it in SECON…~sgAlFPMugWw 649000 Things you don't say out loud in academia [9 open secrets]",
+"ed": "DrAndyStapleton|Andy Stapleton|okt|26,17,15|3|AI-eszközök kutatóknak: irodalomkutatás, írás, bírálat.|AI tools for researchers: literature search, writing, reviewing.|Doktoranduszoknak és oktatóknak azonnal használható; a heti akadémiai AI-hírek egyedülállók.|Immediately useful for PhD students and lecturers; the weekly academic AI news is unique.|Sok az eszközajánló, ami gyorsan avul.|Many tool recommendations that age quickly."
+},
+"AIaMindennapokban": {
+"l": "hu",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+20000,
+16000
+]
+],
+"r": [
+[
+"2026-12-31",
+1,
+90
+]
+],
+"line": "AIaMindennapokban|UCwLS7bYBo_CmmIixxFJSS7Q|20000|147|16000|97|1|29/210|HSUposEh_Eo 17000 MAGYARUL BESZÉL a Claude. De tervezni is tud?~3G2y1otvMNk 21000 GPT-6.3 Astra + Skydive: HANGGAL irányítom a gépem~OzBY1PIC9Zg 10000 Nano Banana 3 TESZT: Photoshop helyett is jó lesz?|aDCI5kJWGkw 72000 Mire jó a ChatGPT Dots? KIPRÓBÁLTAM az új AI-ügynököt~mgRQ-jVq2Pk 70000 Kipróbáltam a Hermes Agentet a szuperolcsó MiniMax M3-mal (M…~8Q6oQGIZN0c 69000 CLAUDE DESKTOP teljes bemutató: konnektor, skill, ütemezés",
+"ed": "AIaMindennapokban|AI a Mindennapokban – Szabolccsal|min,ugy|28,18,15|3|Alapos, magyar nyelvű próbák és teljes bemutatók ChatGPT-ről, Claude-ról, ügynökökről.|Thorough Hungarian tests and full walkthroughs of ChatGPT, Claude and agents.|Ha egy magyar csatornára iratkozol fel, ez legyen: friss, követhető, és őszintén szól a hibákról.|If you subscribe to one Hungarian channel, make it this one: fresh, easy to follow and frank about flaws.|Kevés oktatási vagy ipari példa.|Few educational or industrial examples."
+},
+"iranyatech": {
+"l": "hu",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+17300,
+9900
+]
+],
+"r": [
+[
+"2026-12-31",
+6,
+82
+]
+],
+"line": "iranyatech|UCx6cWFnfmDVNW5__6QyD_Eg|17300|508|9900|88|1|16/90|T3vvBe5hq1c 7800 Spyware volt a Claude-ban? Hatalmas a felháborodás!~QeZV2-opSlg 17000 Opus 5.6 - Miért utálják az Anthropicot?~d58aZyonXzU 10000 Ezeket az appokat fejlesztettem AI-val!|FpyydVrycdQ 52000 AI 🧠 Itt az OpenAI GPT-4o! Meg fogsz lepődni miket tud!~AR_aekOIFqc 40000 AI 🧠 Itt a DeepSeek R1! Jobb mint az OpenAI o1?~ODvN56auDU4 37000 Beindult a Jev őrület! Mire jó ez az új modell és mire nem?",
+"ed": "iranyatech|Irány a tech|hir|24,16,14|3|Magyar AI-hírek és modellbemutatók, rendszeres jelentkezéssel.|Hungarian AI news and model reviews on a regular schedule.|A legjobb magyar hírforrás videóban; a fő eseményekről nem maradsz le.|The best Hungarian video news source; you will not miss the main events.|Néha a felháborodásra épít a cím.|Some titles rely on outrage."
+},
+"nemethdavidai": {
+"l": "hu",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+7640,
+2800
+]
+],
+"r": [
+[
+"2026-12-31",
+12,
+78
+]
+],
+"line": "nemethdavidai|UCGzjvRasW1pmuEeTt32iqOw|7640|1300|2800|90|1|30/90|kdFHZtz_ztY 755 Ezt a Játékot Egyetlen Prompttal Csinálta az AI (Próbáld Ki…~i2K-VSAVaEQ 3000 Melyik a Legjobb AI Modell Most? (Claude Opus 5.6 vs GPT-6.3…~WoE4fGsGhUs 1100 6 Prompttal Készítettem Egy Luxus Reklámfilmet, Forgatás Nél…|4066DMswkpc 24000 Claude Code Kezdőknek (Teljes Útmutató)~h7UjJhc51Q8 20000 Ebből a Videóból Megtanulod a Claude Alapjai 99%-át (Jobb Mi…~e4SIRbSLSlE 16000 A GPT-6 Astra Mindent Megváltoztat?!",
+"ed": "nemethdavidai|Németh Dávid – AI Megoldások|kod,min|24,14,14|2|Kezdőbarát útmutatók Claude-hoz, Claude Code-hoz, tartalomkészítéshez.|Beginner-friendly guides to Claude, Claude Code and content creation.|Magyarul ritka a rendes Claude Code-bevezető; itt van.|A proper Claude Code introduction is rare in Hungarian; here is one.|Nagy mennyiség, ismétlődő ígéretekkel.|High volume with repeated promises."
+},
+"huszarkarolyai": {
+"l": "hu",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+5050,
+4100
+]
+],
+"r": [
+[
+"2026-12-31",
+14,
+76
+]
+],
+"line": "huszarkarolyai|UC41d9UWnZkCM2pfGK9XFGOA|5050|217|4100|97|14|30/150|hnE9XoAYDas 1800 Hogyan \"Hosztold\" és Töltsd fel az Internetre a Weboldaladat…~ZYdZmUuf3WA 6200 Építs Saját Weboldalt és CRM-et Egyetlen Promptból (Claude C…~BlY9rEXvp5o 2500 Claude Meetings Bemutató|4HXccj_CJTA 39000 Tanuld Meg a Claude 97%-át 21 Perc Alatt~ipGWfBuelSc 35000 Adj Nekem 15 Percet, Adok Neked 10,000 Órányi Claude Tudást~mRlkTem3VSE 24000 ChatGPT és Claude Skill-ek ELMAGYARÁZVA (Teljes Útmutató)",
+"ed": "huszarkarolyai|Huszár Károly|min,kod|25,15,14|3|Teljes Claude- és ChatGPT-útmutatók, weboldal- és ügyfélkezelő-építés.|Complete Claude and ChatGPT guides, building websites and CRM.|A húszperces Claude-összefoglalója kollégáknak is kiadható.|His twenty-minute Claude summary can be handed to colleagues.|A címek többet ígérnek, mint amennyi belefér.|Titles promise more than fits in a video."
+},
+"affilionai": {
+"l": "hu",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+7720,
+8700
+]
+],
+"r": [
+[
+"2026-12-31",
+13,
+78
+]
+],
+"line": "affilionai|UCZQfRMqX9InehxaeeQDVmjw|7720|322|8700|97|0|30/60|r48F7dHMKJU 3600 A gyereked hív és pénzt kér. De nem ő az, hanem egy AI~IYK_Ekoj5FQ 9000 I Asked ChatGPT to Make Me a Video Game… THIS Is What I Got…~WZqdazNGkRk 22000 AI in 2027 Will Be 10x Crazier!😳 Anthropic's Co-Founder Said…|HgSeOa3s4Rc 105000 Így lesz a Claude-ból valódi AI asszisztens! - Nekem ezek kö…~foeWA8gOOnM 50000 VÉGRE elérhető a ChatGPT Dots! 🔥 A ChatGPT legdurvább új fun…~VqQ5KRo3Yyg 39000 Az AI-beszélgetésük miatt buktak le Magyarországon?! 😳 Ezt t…",
+"ed": "affilionai|Affilion AI|hir,min|22,14,14|2|Napi AI-újdonságok és eszközpróbák magyarul.|Daily AI novelties and tool tests in Hungarian.|Gyors és élő: az új funkciókat hamar megmutatja, a csalásokra is figyelmeztet.|Fast and lively: shows new features quickly and also warns about scams.|Harsány címek, vegyes mélység.|Loud titles, mixed depth."
+},
+"mibazis": {
+"l": "hu",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+2360,
+5000
+]
+],
+"r": [
+[
+"2026-12-31",
+16,
+76
+]
+],
+"line": "mibazis|UC8h_-yYlGCbA51yNZNPMtmw|2360|45|5000|97|1|30/90|2bvDA67VcoY 1600 🎮 Így készíts játékot ChatGPT-vel: Kódolás nélkül is megy?!…~wr2fbm3UHSI 3000 🏆 ChatGPT vs Claude: Melyik AI győz egy valódi kampányban?!…~iGHSj6f8IG0 1000 📊 Google Táblázatok AI tutorial: Készíts interaktív appot kó…|JMmGd_MO54g 19000 🛑 MEGELEVENEDETT A SCI-FI RÉMÁLOM?! (+ Gemini az űrben és a…~uvm7enXXWiY 19000 CHATGPT-6: Végleg lemaradunk?! 🛑 (+ verekedő robot 🤖 és 600.…~jc3lgh1z4OI 18000 🚨 GEMINI 4 ARGON: Trónfosztás az AI-ban?! (+ aligátoretető r…",
+"ed": "mibazis|MI BÁZIS|hir,min|22,14,14|2|Heti hírműsor és gyakorlati bemutatók, humorral.|A weekly news show and practical demos with humour.|Kis csatorna, erős nézettséggel; a táblázatos és játékkészítős bemutatók jól követhetők.|A small channel with strong views; the spreadsheet and game demos are easy to follow.|A hírek közé bulváros elemek is kerülnek.|Some tabloid items mixed into the news."
+},
+"QueryCraftAcademy": {
+"l": "hu",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+2750,
+2000
+]
+],
+"r": [
+[
+"2026-12-31",
+3,
+84
+]
+],
+"line": "QueryCraftAcademy|UCsEbDQm3UBmoVNHxKRJOqzg|2750|165|2000|97|1|30/30|DSEqtXRUpS8 1600 Mi jön 2027-ben? Saját app, 3D-film, és miért nem lesz tagság~DUceUK3qO0U 4800 Telefonról szólok, és otthon a gép elvégzi? Megmutatom a saj…~wjnJKTwqNoc 5700 Mire jó egy AI-ügynök? Úgy építsd fel, mint egy jó konyhát|A66Jv7waL9o 53000 Elég az ingyenes ChatGPT vagy Gemini? Ugyanaz a 4 feladat, k…~RBp_3j1tavo 51000 Melyik a legjobb AI? ChatGPT, Claude, Gemini, Grok vs. DeepS…~DQkI72hUnjY 26000 Napelem, szigetelés vagy hőszivattyú? A Claude kiszámolta eg…",
+"ed": "QueryCraftAcademy|Query Craft Academy|ugy,min|26,18,15|3|Hétköznapi feladatokon mutatja be, melyik modell mire jó.|Shows on everyday tasks which model is good for what.|Azonos feladattal hasonlít össze modelleket, és végigszámol valós döntéseket (pl. napelem vagy hőszivattyú).|Compares models on the same task and works through real decisions (such as solar or heat pump).|Napi ütem, ezért rövidebb elemzések.|Daily pace, so shorter analyses."
+},
+"AI-velem": {
+"l": "hu",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+1610,
+5100
+]
+],
+"r": [
+[
+"2026-12-31",
+4,
+84
+]
+],
+"line": "AI-velem|UC692F0R4wDTWbMzzCemip5g|1610|108|5100|93|0|15/30|J2A4DH21dbw 1600 Az AI írja a következő AI-t?~JELirBqeYJY 3700 Megvan már az AGI? Tíz próbán néztük meg~6nkAWfti3qc 3200 Amit az AI-ról tudsz, már nem igaz|r3tCEwsbo3o 25000 Csak rákötöm egy AI-ra. Mi baj lehet?~AIEZILf9B2s 14000 Miért nem tud az AI magyarul rímelni?~jiLQJMDTnjA 11000 2013-ban írták. Egy AI-detektor mégis lebuktatta",
+"ed": "AI-velem|János – AI Velem|str,alap|24,19,15|3|Gondolatébresztő, közérthető részek arról, hogyan működik és mire nem képes az AI.|Thoughtful, accessible episodes on how AI works and what it cannot do.|Nem eszközt mutat, hanem gondolkodni tanít: órai vitaindítónak kiváló.|Teaches thinking rather than tools: excellent for class discussion.|Kevés gyakorlati lépés.|Few practical steps."
+},
+"pinterzsoltai": {
+"l": "hu",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+13800,
+1300
+]
+],
+"r": [
+[
+"2026-12-31",
+5,
+82
+]
+],
+"line": "pinterzsoltai|UC-3YkVvPQbZiApqrRXEOaPg|13800|1200|1300|62|0|29/30|XRO8kWXp9xE 972 Megéri a háromszoros ár? GPT-6.3 Astra, 6.2 Astra, Gemini 4…~kRKH13j-R9w 783 Claude Opus 5.6 vs Claude Sonnet 5.6 vs GPT 6.2 Sol vs Gemin…~IlIS9ec15BE 906 Ma nem - 1 rész - Az űrlap - Halálosan komoly történetek egy…|GBVWU7-7atY 41000 LLPlayer: nézd magyar vagy bármilyen más nyelvű felirattal a…~9Z4yPCptiTU 17000 Lakástűz~1Qoh18zH-bE 16000 Jev: Az új AI modell ami felrobbantotta az internetet",
+"ed": "pinterzsoltai|Zsolt Pinter – AI|hir,lok|25,20,13|3|Modellek összemérése magyar nyelvű feladatokon („LLM Aréna”), költségekkel.|Compares models on Hungarian-language tasks (“LLM Arena”), with costs.|Egyedülálló itthon: azt méri, hogyan teljesítenek a modellek magyarul.|Unique in Hungary: measures how models perform in Hungarian.|A csatornán régi, nem AI-témájú videók is vannak.|The channel also has older, unrelated videos."
+},
+"aibot_hu": {
+"l": "hu",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+7600,
+736
+]
+],
+"r": [
+[
+"2026-12-31",
+8,
+80
+]
+],
+"line": "aibot_hu|UC6hWpG3zDutslNyq7ty-5jA|7600|48|736|100|1|30/210|YunGpFO4otQ 811 Claude Code telepítés kezdőknek + 3D-s figura Blenderrel és…~18E1ANTRMaU 5900 Claude Code az alapoktól a saját pixelartos AI-csapatig (1.…~04xgvgqeUdM 736 Claude Google Docs, Táblázat, Diák (kezdő tutorial magyarul)|AOFi1tMX0jc 9600 Claude.ai: Teljes Útmutató Kezdőknek 2026~YC9Rit3mcdE 7100 Így Használd a Google Gemini-t Ingyen! - Teljes Magyar Tutor…~18E1ANTRMaU 5900 Claude Code az alapoktól a saját pixelartos AI-csapatig (1.…",
+"ed": "aibot_hu|AiBoT Academy|kod,min|25,17,15|3|Kezdőknek készült, felépített magyar tananyag Claude Code-hoz és Geminihez.|Structured Hungarian material for beginners on Claude Code and Gemini.|Sorozatban halad, ezért tanfolyamként is végignézhető.|Runs as a series, so it works as a course.|A friss részek még kevés nézőt érnek el.|Recent episodes still reach few viewers."
+},
+"kobak": {
+"l": "hu",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+2200,
+1000
+]
+],
+"r": [
+[
+"2026-12-31",
+7,
+80
+]
+],
+"line": "kobak|UCp49jI0VPeZlrO5luZkbXZw|2200|495|1000|97|5|30/270|zLhAS_poVL4 4000 Karácsonyi AI hírek, Astra 6.3, Opus 5.6 és itt a 3D tervezé…~17wcKHngYOQ 3400 Gemini Notebook tutorial~Woz28pkVylY 585 Már elérhetőek a mindig figyelő agentek itthon is|cwROqHICjhc 89000 tojás fújás egyszerűen~3CU1fl25QWo 65000 Cambodian wedding, dance, party~-mxxtIiRisA 29000 world war android game",
+"ed": "kobak|Koren Balázs|okt,hir|27,19,14|3|Pedagógus szemmel készült AI-hírek és eszközbemutatók, köztük tanároknak szólók.|AI news and tool demos from an educator, many aimed at teachers.|Oktatónak a leghasznosabb magyar csatorna: rögtön tantermi használatban gondolkodik.|The most useful Hungarian channel for educators: thinks in classroom use at once.|Vegyes archívum, a legnézettebb videók nem AI-ról szólnak.|Mixed archive; the most viewed videos are not about AI."
+},
+"Amazing_AI_hu": {
+"l": "hu",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+5900,
+1400
+]
+],
+"r": [
+[
+"2026-12-31",
+22,
+73
+]
+],
+"line": "Amazing_AI_hu|UCzx1UdtF6Fs-Ad0YS9G7NAw|5900|35|1400|100|2|8/270|cMMm8hsTbtQ 2400 Új ember, automatizálás vagy AI? Mi kell valójában a cégednek?~d-hvUd6Qj5c 280 Az Anthropic tőzsdére lép, 81,3 milliárd dolláros tőkebevoná…~AGb4ZpOydgI 309 Megérkeztek a legfrissebb Anthropic modellek!|e9R7-ykZD1o 10000 Amazing AI Sprint 10x Content - Hogyan gyárts 30 napnyi prém…~cMMm8hsTbtQ 2400 Új ember, automatizálás vagy AI? Mi kell valójában a cégednek?~a__YdGqAg9g 1500 Titkos modell, kvantumáttörés, új Gemini",
+"ed": "Amazing_AI_hu|Amazing AI|ugy,str|22,16,14|2|AI cégeknek: automatizálás, tartalomgyártás, hírek.|AI for companies: automation, content production, news.|Vezetői kérdésből indul: ember, automatizálás vagy AI kell-e.|Starts from a manager’s question: do you need a person, automation or AI?|Hullámzó megjelenés, saját szolgáltatással.|Uneven schedule, with its own service behind it."
+},
+"iamtomzborai": {
+"l": "hu",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+1050,
+6600
+]
+],
+"r": [
+[
+"2026-12-31",
+10,
+79
+]
+],
+"line": "iamtomzborai|UCwE6L61WmcCD8vtNgKDCVZw|1050|57|6600|100|8|10/60|5udV19djSjg 6000 Már mindenki használ AI-t, 2027-ben EZ lesz az előnyöd~kCTjNs0GrI0 11000 Teljesen megváltozott a Claude Projects: így használd~myePzHotxfY 7200 Így használd mesteri szinten a Claude-ot (lépésről lépésre)|B0VpFH3qZxk 23000 Mire jó a Claude? 24 ötlet, amit te is megépíthetsz~kCTjNs0GrI0 11000 Teljesen megváltozott a Claude Projects: így használd~xISA1-AuVjE 8900 Kipróbáltam a Claude Fable 5.2-t, hogy neked ne kelljen",
+"ed": "iamtomzborai|Zborai Tamás|min|24,16,15|3|Friss, igényes Claude-útmutatók, lépésenként.|Fresh, polished Claude guides, step by step.|Alig ezer feliratkozó mellett videónként több ezres nézettség: a legígéretesebb kis magyar oktatócsatornák egyike.|Barely a thousand subscribers but thousands of views per video: one of the most promising small Hungarian tutorial channels.|Egyelőre egy eszközre épül.|So far built around one tool."
+},
+"FerencziMarton": {
+"l": "hu",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+19300,
+7600
+]
+],
+"r": [
+[
+"2026-12-31",
+15,
+76
+]
+],
+"line": "FerencziMarton|UCxdrqb4-MwkTGKG4BRI9YYQ|19300|192|7600|60|8|30/365|GgLGAV8MYuI 133000 Hogyan hagyd le az emberek 99%-át a Claude-dal~EBc9Yf8SR1k 8100 Facebook Hirdetések Kezdőknek (2027 TELJES KURZUS)~QHr0ICDhPmE 9200 Hogyan adj el AI weboldalakat helyi vállalkozásoknak (TELJES…|GgLGAV8MYuI 133000 Hogyan hagyd le az emberek 99%-át a Claude-dal~WVfisJMNW2o 105000 Hagyd le az emberek 99%-át a ChatGPT-vel~QjjBpizhGec 82000 Legyél Olyan Hatékony a ChatGPT-vel, Ami Szinte Már Illegális",
+"ed": "FerencziMarton|Ferenczi Márton|min,ugy|23,14,15|2|Hosszú, teljes kurzusok ChatGPT-ről, Claude-ról és online értékesítésről.|Long complete courses on ChatGPT, Claude and online sales.|A Claude-os nagy videója a legnézettebb magyar AI-útmutatók közé tartozik.|His big Claude video is among the most viewed Hungarian AI guides.|Marketinges szemlélet, túlzó címekkel.|A marketing angle with exaggerated titles."
+},
+"baloghdavidhu": {
+"l": "hu",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+15800,
+515
+]
+],
+"r": [
+[
+"2026-12-31",
+21,
+73
+]
+],
+"line": "baloghdavidhu|UCD5NWerExVQyXydTYarUQrQ|15800|944|515|70|1|30/365|LjPosLsQhpk 1300 Az első munkatársad ma már nem ember~iDSHWTYihbM 9400 Claude Project: így lesz egy egész AI csapatod~PmsGiEHWZfU 481 Fél nap vagy egy hónap: meddig bírja a céged nélküled?|EVRmdcnEvmc 56000 Miért váltottam ChatGPT-ről Claude-ra?~1FYCH556U5E 48000 Az új KEDVENC AI eszközöm (magyar nyelvű Perplexity AI útmut…~msXsrGDt39k 36000 Így beszélgess a ChatGPT-vel a TELEFONODON (magyarul)",
+"ed": "baloghdavidhu|Balogh Dávid – Nélküled|ugy,str|23,15,14|2|AI és folyamatszervezés kisvállalkozóknak.|AI and process design for small businesses.|Cégvezetői nézőpont: mit lehet kiadni a gépnek, és mit nem.|A business owner’s view: what can be handed to the machine and what cannot.|Az új részek nézettsége elmarad a régiektől.|New episodes draw fewer views than older ones."
+},
+"gep.esszel": {
+"l": "hu",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+1700,
+8900
+]
+],
+"r": [
+[
+"2026-12-31",
+17,
+75
+]
+],
+"line": "gep.esszel|UCD0rlWIiC95XH3WgCIIdc2w|1700|36|8900|100|90|5/180|JATjwBMHVw0 25000 Hogyan tettem le a hivatalos Anthropic vizsgát, anélkül hogy…~uDXWxVNpOXs 3200 Elmegy a napod kereséssel? Így kutat helyettem az AI 4 szint…~rUWtWCdLEJY 3100 Az AI elvette a munkámat, de nem bánom (Claude Code, Gemini)|JATjwBMHVw0 25000 Hogyan tettem le a hivatalos Anthropic vizsgát, anélkül hogy…~jhBKFnZpKww 14000 Vége a videóvágó szakmának? Az AI kísérletem eredménye (Clau…~F_rfYEfPyug 8900 Ezért ír „műanyag” szöveget az AI – és így tanítsd meg a saj…",
+"ed": "gep.esszel|Gépésszel – Ihász Ingrid|min,kod|24,18,15|2|Nem programozó szemmel: Claude Code, kutatás, szövegírás saját tapasztalatból.|From a non-programmer’s view: Claude Code, research and writing from experience.|Őszinte beszámolók; megmutatja, hogyan tett le hivatalos vizsgát kódolás nélkül.|Honest accounts; shows how she passed an official exam without coding.|Három hónapja nem jelent meg új videó.|No new video for three months."
+},
+"itlineaiplus": {
+"l": "hu",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+574,
+1100
+]
+],
+"r": [
+[
+"2026-12-31",
+9,
+79
+]
+],
+"line": "itlineaiplus|UCAfOx2La7qweydhKUeBcVcQ|574|101|1100|100|8|24/60|Oai-XxuQJdI 3100 ÚJ Claude AI Opus 5.6 (Anthropic): nagy irodai teszt cégeknek~nPKxjI5XX4g 1900 Cégeknek, fejlesztőktől: nullát ér a szoftver az AI korában?~K6GQIX6QjlE 1900 Fejlesztőknek: az AI tényleg kinyírja a juniorokat? Night Sh…|aR4E7wuLD2E 22000 Ingyen Office irodáknak: Word, Excel, PowerPoint AI-jal, let…~u5Icae6RS7E 7100 Vége az AI automatizálásnak? Fejlesztőknek és cégvezetőknek…~oqNoUaWk3Ag 5800 Cégvezetőknek: az AI-lufi mindenkit magával ránt?",
+"ed": "itlineaiplus|AI+ Iroda – ITLine|min,kod|25,19,13|3|Informatikai cég nagy irodai modelltesztjei és fejlesztői beszélgetések.|An IT company’s large office tests of models and developer talks.|Valódi irodai feladatokkal mér, ami beszerzési döntéshez kell.|Measures real office tasks, which is what purchasing decisions need.|Kis közönség, hosszabb részek.|Small audience, longer episodes."
+},
+"gergobodis": {
+"l": "hu",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+116,
+458
+]
+],
+"r": [
+[
+"2026-12-31",
+30,
+67
+]
+],
+"line": "gergobodis|UCrDRocVvKUVjAWYJjfwoDmA|116|136|458|75|5|4/240|4YG-qLMBWSU 458 This Is Not a Video Model~x9NuEDGSPXo 4000 Megcsináltam 2027 vágóprogramját~xLiNLdG5fMo 318 Készítsd el az első profi AI videód – lépésről lépésre|x9NuEDGSPXo 4000 Megcsináltam 2027 vágóprogramját~4YG-qLMBWSU 458 This Is Not a Video Model~xLiNLdG5fMo 318 Készítsd el az első profi AI videód – lépésről lépésre",
+"ed": "gergobodis|Bódis Gergő|film,kod|21,18,14|2|AI-videókkal és saját készítésű vágóprogrammal kísérletezik.|Experiments with AI video and editing software he built himself.|Ritka nézőpont: kódból készült videó és vágóeszköz egy gyakorló alkotótól.|A rare view: code-driven video and editing tools from a working creator.|Kevés új rész, részben angolul.|Few new episodes, partly in English."
+},
+"fabton": {
+"l": "hu",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+3730,
+826
+]
+],
+"r": [
+[
+"2026-12-31",
+24,
+72
+]
+],
+"line": "fabton|UCsVWeKmiwCU2mM5zU4VShqg|3730|97|826|73|0|30/365|LySUOvnLVCI 3300 Nem ember van benne: ezt tudja az AI 2026 végén~EzxkaCdVUmg 1900 Claude Opus 5.6 teszt: 7 másodperc után leállt, pedig csak j…~Cx4hcC44Vmk 6700 Milliók nézték meg ezeket a ChatGPT-videókat. Mi igaz belőlük?|7p1NlBQTFYg 44000 Az AI talált valamit a titkosításban. És nem mondják meg, mit.~_N0IUcBXU-4 28000 Vége az AI-ügynököknek? Ezt üzente valójában az Anthropic~E_cSIuGhbQ4 12000 Az AI három szintje – Mit érdemes tudni? AI Napló #01",
+"ed": "fabton|Fabton|hir,str|22,16,14|2|Tényellenőrző és elemző videók AI-hírekről.|Fact-checking and analytical videos on AI news.|Utánajár, mi igaz a sokmilliós AI-videókból.|Checks what is true in AI videos with millions of views.|Korábbi, más témájú anyagok is vannak a csatornán.|The channel also holds earlier, unrelated material."
+},
+"digitalpedro": {
+"l": "hu",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+12100,
+3300
+]
+],
+"r": [
+[
+"2026-12-31",
+18,
+75
+]
+],
+"line": "digitalpedro|UCYLuJTd8miFbKp_jhbmUn0g|12100|525|3300|37|7|30/365|ab8ezM9iGEk 6900 '27-ben jön az általános AI és utána...~lGc5KnJeORI 29000 MUSE - a valódi digitális asszisztens~KUzUIxEPq88 5700 A nagy tech cégek leállásának okai|98NeYlT2KQU 81000 PEDRO - Az én személyes történetem~Wo0MLuRwzH0 61000 Hol van a D A R K W E B ? Valóban veszélyes? De kik használj…~EhUrFRiew_o 59000 Te magad vagy a Termék! Ez a Big Data röviden.",
+"ed": "digitalpedro|Pedro – A Digitális Transzformáció Hírnöke|str,hir|22,16,15|2|Digitalizáció és AI közérthetően, üzleti szemmel.|Digitalisation and AI in plain terms, from a business angle.|Vezetőknek és idősebb kollégáknak is jól érthető.|Easy to follow for managers and older colleagues.|Csak a videók harmada szól AI-ról.|Only a third of videos are about AI."
+},
+"Qubithu": {
+"l": "hu",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+20000,
+13000
+]
+],
+"r": [
+[
+"2026-12-31",
+2,
+85
+]
+],
+"line": "Qubithu|UC6vPHFdpQ3bSPMrc_3Yld0w|20000|290|13000|70|5|30/210|wW5JNZHpV48 23000 2026: az év, amikor az AI elszabadult AI Híradó~xyJk9zFIOxA 17000 Dario Amodei az év embere, de az év végét az OpenAI nyerte A…~u1tmAb7uwlQ 48000 Putyin világrendje a birodalmak visszatérését jelentené Sz.…|iw9Tp8nwHBM 102000 Oroszországban ma egy alternatívák nélküli világ van Sz. Bír…~vU2DwZj2fsA 98000 A homoszexualitás evolúciógenetikája Scheuring István Qubit.…~vS0iQzf6qV8 96000 Az alkoholnak nincsen biztonságos dózisa Schwab Richárd Qubi…",
+"ed": "Qubithu|Qubit.hu – AI Híradó|hir,str|24,21,14|3|Tudományos újság AI Híradója és kutatói interjúi.|A science magazine’s AI news show and researcher interviews.|Szerkesztőségi háttér és forráskritika: a legmegbízhatóbb magyar AI-hírműsor.|Editorial backing and source criticism: the most reliable Hungarian AI news show.|A csatorna fele más tudományos és közéleti téma.|Half the channel covers other science and public affairs."
+},
+"letscodehu": {
+"l": "hu",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+1760,
+902
+]
+],
+"r": [
+[
+"2026-12-31",
+19,
+74
+]
+],
+"line": "letscodehu|UCnO8ttzf50nMfp4sGSH6iRQ|1760|768|902|77|10|30/365|8-HZ5OrHSIA 1500 Rossz ötletek a szoftverfejlesztésben, amik az AI korában má…~2TVlyetzQws 581 Konfliktuskezelés a fejlesztőcsapatokban: viták, határok és AI~3C86zWc3U1s 654 'S' stands for Security in 'AI'|zpG6L_JMruU 9300 Letscode.hu videóportál promóciós videó~r91a-Ig8IKU 5100 Leállt a felhő, kifizették a számlákat?~px5QJYPAUmE 3700 Neurális hálók közelről és távolról",
+"ed": "letscodehu|Letscode.hu|kod|22,20,13|2|Fejlesztői beszélgetések arról, hogyan változik a szakma az AI miatt.|Developer conversations on how AI changes the profession.|Józan mérnöki nézőpont, biztonsági kérdésekkel.|A sober engineering view that includes security.|Podcast jelleg, kevés képernyős bemutató.|Podcast style with few on-screen demos."
+},
+"programozaskarrier": {
+"l": "hu",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+10600,
+399
+]
+],
+"r": [
+[
+"2026-12-31",
+26,
+72
+]
+],
+"line": "programozaskarrier|UCs6bOI-3hy2aY2QaE4ZXm0g|10600|926|399|60|0|30/150|rAti4hPhQJY 399 Az AI korának legfontosabb képessége, amit nem tanítanak meg…~TnbDtdCq4gk 636 AI-függőség? Amikor a sikerélmény fontosabb lesz az eredmény…~WvewrV8EpUo 989 10 perc alatt saját oktatószoftvert építettem AI-jal. Így ta…|MxzYLJ0DimQ 51000 ChatGPT kezdőknek lépésről lépésre~qtN7dTId7sc 51000 10 jel, hogy soha nem lesz belőled sikeres programozó~Enzva3d3uuk 29000 Git és GitHub: 3 órás tanfolyam (2020)",
+"ed": "programozaskarrier|Programozás Karrier|kod,okt|21,16,14|1|Programozástanulás és karrier az AI korában.|Learning to program and careers in the age of AI.|Pályakezdő informatikusoknak reális képet ad.|Gives junior developers a realistic picture.|Saját képzést hirdet, az új részek nézettsége alacsony.|Promotes its own training; recent views are low."
+},
+"data-science-kepzes": {
+"l": "hu",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+1690,
+417
+]
+],
+"r": [
+[
+"2026-12-31",
+31,
+66
+]
+],
+"line": "data-science-kepzes|UCvCNmaMj0X7IYq91buFuadQ|1690|110|417|55|90|11/1095|DUFGAxnutS0 346 Megint megcsináltam a Budapestes-időutazós játékomat, csak m…~lNNOhwlogyE 193 Claude Code + Kriptó: szerver setup és első lépések (részlet…~ic_go-0a_2o 186 Miért és mire kell MATEMATIKA és STATISZTIKA a DATA SCIENC…|YG9gjHT4HWw 3500 Python Data Science-hez, Kezdő Szint 1. RÉSZ: Python Nulláró…~bH2nWpMYthI 2100 Excelből Pythonba: Kedvenc Excel-es megoldásaid Python-ra fo…~Ml71hkgf8QA 1800 Data Science Képzés: Betekintés a Junior Data Scientist Akad…",
+"ed": "data-science-kepzes|Data36 – Data Science Magyarul|alap,kod|21,20,14|1|Adattudomány és Python magyarul, az alapoktól.|Data science and Python in Hungarian, from the basics.|Ha valaki érteni is akarja az adatot, itt magyarul elkezdheti.|If someone wants to understand data, they can start here in Hungarian.|Ritkán frissül.|Rarely updated."
+},
+"gondolj-bele": {
+"l": "hu",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+5060,
+2300
+]
+],
+"r": [
+[
+"2026-12-31",
+23,
+73
+]
+],
+"line": "gondolj-bele|UCV3CRhcNWJGbwbaKQkmnEmQ|5060|84|2300|60|8|30/300|DxtOZzwTRGo 1400 Nem orvosok – mégis hogyan enyhítik a fájdalmat? Bohócdoktorok~n3pddEtwrZg 130000 Kik lesznek az AI-korszak legnagyobb vesztesei? Rab Árpád~7pzMSTSNF5c 306000 Miért nem találjuk az idegeneket? – A Sötét erdő elmélet Kis…|7pzMSTSNF5c 306000 Miért nem találjuk az idegeneket? – A Sötét erdő elmélet Kis…~-W9KbWZrptQ 217000 4 milliárd ember halhat meg? Így omlik össze a rendszer Stum…~M6Z0iq5ikVg 139000 Mit ne kérdezz SOHA az AI-tól? Krasznay Csaba",
+"ed": "gondolj-bele|Gondolj bele!|str|20,18,14|2|Szakértői interjúk tudományról, köztük jól válogatott AI-részek.|Expert interviews on science, including well-chosen AI episodes.|Rab Árpád és Krasznay Csaba részei előadáshoz is jó háttéranyagok.|The episodes with Árpád Rab and Csaba Krasznay are good background for talks.|Nem AI-csatorna, erős címekkel.|Not an AI channel, with strong titles."
+},
+"AI_Jel_a_Zajban": {
+"l": "hu",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+272,
+485
+]
+],
+"r": [
+[
+"2026-12-31",
+25,
+72
+]
+],
+"line": "AI_Jel_a_Zajban|UCS7Bbuxw9XyV11qEM1aepLA|272|166|485|97|0|30/28|nTykrMC-X5o 88 Gemini-kódlopás a Google-nél: már az FBI is nyomoz~PsIGHMhH_MQ 201 Langlands-program: névtelen szerző 18 millió soros MI-bizony…~ivKPoTxNsFA 918 Claude Desktop: rejtett modul gyűjtött adatokat a gépekről|VrkH05S8CGk 3700 GPT-6 Astra AGI-t ígér, közben leáll a ChatGPT~fLrzthBA7pQ 2700 A Grok titkosított utasítással is kiszivárogtathat adatokat~zTAqIMBxGe8 1900 GPT-6.3 Astra: itt az OpenAI új csúcsmodellje a legnehezebb…",
+"ed": "AI_Jel_a_Zajban|AI Jel a Zajban|hir|22,15,14|2|Napi rövid AI-hírek magyarul, tárgyszerűen.|Short daily AI news in Hungarian, factual.|Naponta jelentkezik, rövid és sallangmentes; gyors áttekintésre jó.|Appears daily, short and plain; good for a quick overview.|Még kiforratlan, kevés elemzéssel.|Still taking shape, with little analysis."
+},
+"Profitod": {
+"l": "hu",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+227,
+3000
+]
+],
+"r": [
+[
+"2026-12-31",
+28,
+69
+]
+],
+"line": "Profitod|UCq4kCDTyt3sxqBWl-PrCxsw|227|33|3000|100|14|5/30|oPVkaTFVd4Q 7200 Ez lenne a jövő?! (elképesztő, hogy mire képes a ChatGPT Sky…~oncpwu_eH_A 3000 Leteszteltem mit tud a GPT-6.3 Astra (17 perc alatt épített…~CuuyGjemHUQ 211 35 másodperc a leállításig (így működik az OpenAI vészféke)|EuvsP6vkxFc 10000 Feladatot adtam a ChatGPT Dotnak (Brutális, hogy mire képes)~oPVkaTFVd4Q 7200 Ez lenne a jövő?! (elképesztő, hogy mire képes a ChatGPT Sky…~oncpwu_eH_A 3000 Leteszteltem mit tud a GPT-6.3 Astra (17 perc alatt épített…",
+"ed": "Profitod|Profitod|min,ugy|21,14,14|2|Friss próbák az új ChatGPT-funkciókkal.|Fresh tests of new ChatGPT features.|Kétszáz feliratkozóval is több ezres nézettség: jól választ témát, és tényleg kipróbálja.|Thousands of views with two hundred subscribers: picks topics well and really tries things.|Kevés videó, felfokozott címek.|Few videos, heated titles."
+},
+"azagyvalto": {
+"l": "hu",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+199,
+153
+]
+],
+"r": [
+[
+"2026-12-31",
+20,
+73
+]
+],
+"line": "azagyvalto|UCvSVQEDa5V6TsrRVFJg30Zg|199|9|153|100|30|9/90|OrxB3UEqyRA 98 AI in 2030 (Epoch AI) visszamérve: évi 3x helyett 12,3x egy…~KIJx8JyxqfY 428 Hol tart valójában az MI? A Stanford AI Index 2026 számokban~c6KrJA04FUA 22 Tőzsdére megy az Anthropic: mit árul el a saját tájékoztatója?|T6Gcqk4f7R8 35000 AI 2027: a jelentés, ami megírta, hogyan ér véget minden~NDh-duToEeM 507 AI 2040: Plan A — a jó forgatókönyv, amiben az emberek 88%-a…~KIJx8JyxqfY 428 Hol tart valójában az MI? A Stanford AI Index 2026 számokban",
+"ed": "azagyvalto|Agyváltó|kut,str|24,21,14|3|Jelentések és előrejelzések számonkérése adatokkal: Stanford AI Index, Epoch AI, AI 2027.|Holds reports and forecasts to account with data: Stanford AI Index, Epoch AI, AI 2027.|Ritka kincs: magyarul, forrásokkal ellenőrzi az előrejelzéseket. Stratégiai anyaghoz is jó.|A rare gem: checks forecasts against sources in Hungarian. Also good for strategy work.|Még csak kilenc videó van.|Only nine videos so far."
+},
+"AItudatosan": {
+"l": "hu",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+263,
+14000
+]
+],
+"r": [
+[
+"2026-12-31",
+11,
+78
+]
+],
+"line": "AItudatosan|UCGhEXms-qHv9B3Z3jPFTeGQ|263|2|14000|100|10|2/60|A3_OTZSiEVY 434 Hosszú YouTube-videók? Kérdezd ki AI-jal, magyarul (Gemini N…~Nx9uEI_h668 14000 Hogyan tanulj AI-jal? Tanulási mód: ChatGPT, Gemini, Claude|Nx9uEI_h668 14000 Hogyan tanulj AI-jal? Tanulási mód: ChatGPT, Gemini, Claude~A3_OTZSiEVY 434 Hosszú YouTube-videók? Kérdezd ki AI-jal, magyarul (Gemini N…",
+"ed": "AItudatosan|AI tudatosan|okt,min|24,17,15|3|Tanulás AI-jal: hogyan használd úgy, hogy közben te is gondolkodj.|Learning with AI: how to use it while still thinking yourself.|Két videóból az egyik már 14 ezres nézettségű; hallgatóknak közvetlenül ajánlható.|One of its two videos already has 14 thousand views; can be recommended to students directly.|Egyelőre két videó, a folytatás még bizonyít.|Only two videos so far; it still has to prove itself."
+},
+"aikisokos": {
+"l": "hu",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+177,
+166
+]
+],
+"r": [
+[
+"2026-12-31",
+32,
+66
+]
+],
+"line": "aikisokos|UCThJa0dELO_MX45JkEC0izA|177|292|166|74|0|23/21|scfJtgUdhhQ 98 16 AI-t szorítottak sarokba. A legtöbb zsarolt.~S7x_OPZKXE8 92 Lefotóztam a Holdat. A krátereket a telefonom tette hozzá.~rM9PUB_JBFE 281 A butaság veszélyesebb, mint a gonoszság. És az AI rábólint.|9RSjhmhtgHM 465 Lebuksz, ha AI-val írod a beadandót?~LnY3fiDsvZo 363 5 szabály, és az AI elsőre azt adja, amit kérsz (prompt-írás…~rM9PUB_JBFE 281 A butaság veszélyesebb, mint a gonoszság. És az AI rábólint.",
+"ed": "aikisokos|AI Kisokos|alap,hir|20,14,14|1|Napi rövid magyarázók és figyelmeztető történetek az AI-ról.|Short daily explainers and cautionary stories about AI.|A „lebuksz, ha AI-val írod a beadandót?” típusú témák hallgatókat érdeklik.|Topics like “will you be caught if AI writes your essay?” interest students.|Nagyon rövid részek, forrás nélkül nehéz ellenőrizni.|Very short episodes, hard to verify without sources."
+},
+"td_aimarketing": {
+"l": "hu",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+548,
+140
+]
+],
+"r": [
+[
+"2026-12-31",
+27,
+69
+]
+],
+"line": "td_aimarketing|UC9L8i4EcuECwN1xbQ4-4UBg|548|42|140|86|2|29/210|p459cJRNMAg 392 Működő landing oldal 1 mondatból?! Élesben teszteltem egy Cl…~_bxZkaKgeLI 3600 Kipróbáltam a Claude új képességét – Erre nem számítottam!~pQMuY3IQZn4 10000 VÉGRE magyarul beszél a Claude! Beállítás, új funkciók vs. C…|1RKExsaPgy0 15000 Megérkezett a Meta Muse: leválthatja a ChatGPT-t? – (első te…~pQMuY3IQZn4 10000 VÉGRE magyarul beszél a Claude! Beállítás, új funkciók vs. C…~iF8YdLbXENQ 4000 Meta Muse AI: 0 Ft-ból vállalkozást épített nekem?! (teszt)",
+"ed": "td_aimarketing|Tóth Dániel – AI & Marketing|min,ugy|22,15,14|2|Élő tesztek új Claude- és Muse-funkciókkal, marketinges szemmel.|Live tests of new Claude and Muse features from a marketing view.|Élesben próbál, a kudarcot is megmutatja.|Tests for real and shows failures too.|Marketingre szűkül.|Limited to marketing."
+},
+"innogoldprokft": {
+"l": "hu",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+1720,
+40
+]
+],
+"r": [
+[
+"2026-12-31",
+35,
+63
+]
+],
+"line": "innogoldprokft|UCWQT7JuCey7op_k-YjLjmmw|1720|78|40|93|7|30/365|E4yfy9AvhR0 1700 Egy induló vállalkozás marketingje 1 óra alatt ChatGPT Skydi…~lDpSkzwF_rc 488 Megkértem az ChatGPT-t, hogy vágja meg a saját bemutatóvideó…~lMYYgraDs1w 605 AI az alapoktól az automatizálásig|nwsHwp6385Q 5800 🎥 Exkluzív tartalom: Az OpenAI Sora bemutatója! - AI-dventi…~dK2HfXa_Fe0 5800 Szívünk hazatalál - Szeretem Székesfehérvárt! ❤️~xRDDbq_M8HY 2000 🔗 Új korszak a ChatGPT-ben: Integrációk Gmaillel, Drive-val…",
+"ed": "innogoldprokft|innoGold Pro|ugy,min|21,14,13|1|Vállalkozói AI-bemutatók: marketing, videóvágás, automatizálás.|AI demos for businesses: marketing, video editing, automation.|Egy órás, végigvitt vállalkozói példákat látsz.|You see hour-long, complete business examples.|Alacsony nézettség, a csatornán céges anyagok is vannak.|Low views; the channel also hosts company material."
+},
+"mikisokos": {
+"l": "hu",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+25,
+66
+]
+],
+"r": [
+[
+"2026-12-31",
+39,
+59
+]
+],
+"line": "mikisokos|UCBDhEO5HtUDvyO-8T8cKxOQ|25|37|66|83|30|12/30|dwOezB1FCRo 77 Mi az a Grok, és mire jó? MI-ábécé 5.~NsuoG78wsjU 275 Mi az a Perplexity, és mire jó? MI-ábécé 4.~rA0FjvEIQ2c 203 Mi az a Claude, és mire jó? MI-ábécé 3.|NsuoG78wsjU 275 Mi az a Perplexity, és mire jó? MI-ábécé 4.~rA0FjvEIQ2c 203 Mi az a Claude, és mire jó? MI-ábécé 3.~n_lP9w6AylY 153 Lufi a mesterséges intelligencia? Mítosz vagy valóság 2.",
+"ed": "mikisokos|MI Kisokos|alap|18,13,15|1|„MI-ábécé”: egy eszköz, egy rövid bemutatás.|An “AI alphabet”: one tool, one short introduction.|Teljesen kezdőknek, például szülőknek, nagyszülőknek is jó.|Good for complete beginners, such as parents and grandparents.|Nagyon kicsi csatorna; egy hónapja nincs új rész.|A very small channel; no new episode for a month."
+},
+"aimuhely": {
+"l": "hu",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+12,
+151
+]
+],
+"r": [
+[
+"2026-12-31",
+33,
+66
+]
+],
+"line": "aimuhely|UCfpGQhJtGprYYWYmv6BYZWw|12|29|151|95|1|20/30|6p9KybzQfxs 89 Egy falusi utca, egy lakás és egy zombis játék 3D-ben Aimágia~4kzYwu6B2xg 240 Csaló hívás a barátod arcával: így ismered fel! AI hírek mag…~jpy3q5rSnRw 165 Az utolsó fényfüzér 🎄 Karácsonyi kisfilm – Ki gyújtotta viss…|tGcbhWrC86Y 392 GPT-6.3 Astra és Nano Banana 3 – Te kiszúrod, mi változott?…~eAzMQ4oQL8A 369 Az utolsó impulzus Rövidfilm, amit egy AI kódból írt és rend…~fEzTHq_SIU4 342 AI-ügynökök új szabályai – és miért fogy a ChatGPT-kereted?…",
+"ed": "aimuhely|Aimágia AI Műhely|film,hir|20,15,14|2|Kódból és AI-jal készült kisfilmek, játékok, mellettük magyar AI-hírek.|Short films and games made with code and AI, plus Hungarian AI news.|Kreatív kísérletek magyarul, például egy kódból rendezett rövidfilm.|Creative experiments in Hungarian, such as a short film directed from code.|Tizenkét feliratkozó: igazi kezdő, kevés visszajelzéssel.|Twelve subscribers: a true newcomer with little feedback."
+},
+"bendesoftsolutions": {
+"l": "hu",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+10,
+8
+]
+],
+"r": [
+[
+"2026-12-31",
+37,
+60
+]
+],
+"line": "bendesoftsolutions|UC9zvHjc9uwc1gDF8NCoqBWg|10|22|8|78|1|18/365|AikyBNIE0Rs 2 Nem az ügyfeled jön, hanem az AI-asszisztense: felkészült rá…~k7_WbKaOodY 4 A Codex lett a futóedzőm Daily Brain Dump 2026. 12. 29.~2_PS2UPuR1I 490 Így dolgozz ma a Claude Code-dal: mit adj át az AI-nak, és m…|2_PS2UPuR1I 490 Így dolgozz ma a Claude Code-dal: mit adj át az AI-nak, és m…~weYrVHZzbPI 117 Helyi AI 8 GB RAM-mal, videógyártás Claude-dal Daily Brain D…~7e7v-UgTKlY 108 Így dolgozik hatékonyabban egy autómentő csapat BENDESOFT",
+"ed": "bendesoftsolutions|BendeSoft|kod,lok|20,16,13|1|Szoftverfejlesztő napi jegyzetei Claude Code-ról, Codexről és helyi AI-ról.|A software developer’s daily notes on Claude Code, Codex and local AI.|Valódi munkából hozott, őszinte példák, akár 8 GB memóriás géppel.|Honest examples from real work, even on an 8 GB machine.|Alig van nézője, a forma még keresi önmagát.|Hardly any viewers; the format is still forming."
+},
+"ai.janival.es.krisszel": {
+"l": "hu",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+145,
+134
+]
+],
+"r": [
+[
+"2026-12-31",
+40,
+58
+]
+],
+"line": "ai.janival.es.krisszel|UC_SOT8xsRcIWaFm1edLvpmA|145|12|134|75|210|12/330|ZQARYNTAHEw 110 Szakács Szilvia: az osztály digitális kabalája~zkDlyAwCJ0I 72 Vibe kóding bemutató AI studióban ( supabase+ api használat)~TRiUEPfsBmU 48 Vibe kóding bemutató - Komplett windows applikáció Cursorban|_5Yy-2hfmR4 257 LM Studio - lokális LLM modellek futtatása Mac-en és PC-n~hIpTUw2YkUY 202 Prompt Library böngésző plugin telepítése~09hiMoTTcLs 189 Flowwe bemutató",
+"ed": "ai.janival.es.krisszel|AI – Janival és Krisszel|okt,lok|22,16,13|1|Tanároknak: helyi modellek, vibe kódolás, osztálytermi ötletek.|For teachers: local models, vibe coding, classroom ideas.|Oktatóktól oktatóknak, valós iskolai példákkal.|From educators to educators, with real school examples.|Hét hónapja nem frissült.|Not updated for seven months."
+},
+"DataScienceEurope": {
+"l": "hu",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+264,
+120
+]
+],
+"r": [
+[
+"2026-12-31",
+34,
+64
+]
+],
+"line": "DataScienceEurope|UC0Bftgcgkx2EuwINlyRWJzg|264|25|120|100|270|25/365|fEWmIAVWmyk 140 Ezért fog elbukni az AI projekted (és hogyan kerüld el) (10…~Np25gkt2JfQ 11000 Deep Learning/neurális hálózatok MAGYARUL! kurzus~jW_v2JtOSbQ 391 Magyarul - Neurális háló első gyakorlat - Gépi tanulás - Ada…|Np25gkt2JfQ 11000 Deep Learning/neurális hálózatok MAGYARUL! kurzus~jyZ1BF-jmho 979 Machine Learning - Adattudomány gyorstalpaló - AI: Osztályo…~FF5OOD1e9oA 596 Gépi tanulás - Adattudomány gyorstalpaló - AI: Machine Learn…",
+"ed": "DataScienceEurope|Data Science Europe|alap|21,21,13|1|Magyar nyelvű mélytanulás- és gépi tanulás-kurzus.|A deep learning and machine learning course in Hungarian.|Kevés teljes neurális hálós kurzus van magyarul; ez az egyik.|Few complete neural network courses exist in Hungarian; this is one.|Kilenc hónapja nem jelent meg új rész.|No new episode for nine months."
+},
+"janosjanosi1148": {
+"l": "hu",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+977,
+118
+]
+],
+"r": [
+[
+"2026-12-31",
+36,
+61
+]
+],
+"line": "janosjanosi1148|UC58VvJQs_UlpA2RHi79pwlA|977|112|118|33|30|30/730|tvQ4VWiDwyw 48 Óvodai felmérés eredményének rögzítése könnyedén (apró segít…~_kVTCZiFU8E 72 05. AI trükkök tanároknak: A nagy \"titok\"~kYDCLfWSRjQ 118 04. AI trükkök tanároknak - Pedagógiai jellemzés létrehozása…|2qt2f9sSCBA 67000 A Google Meet program gyors bemutatása~KE3RDX4LzPQ 20000 CASIO fx-991CE X -es számológép a matematika érettségin III.~4nDqweO8TY8 15000 Látószög szerkesztése",
+"ed": "janosjanosi1148|Jánosi János|okt|21,15,14|1|„AI trükkök tanároknak” sorozat és digitális oktatási segédletek.|The “AI tricks for teachers” series and digital teaching aids.|Rövid, tantermi feladatra szabott tippek: jellemzés, felmérés, óravázlat.|Short tips for classroom tasks: assessments, surveys, lesson plans.|A csatorna nagyobb része nem AI.|Most of the channel is not about AI."
+},
+"stipi_digital": {
+"l": "hu",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+2440,
+1000
+]
+],
+"r": [
+[
+"2026-12-31",
+29,
+67
+]
+],
+"line": "stipi_digital|UCzq_2Y1McBBF-Z1OyifOyCQ|2440|214|1000|50|14|28/730|fO-q3zbUTQI 378 3 mérőszám, amit szinte senki nem mér, pedig iszonyú hasznos.~wfYI0LvQjWk 1600 Így lesz minden más 2027-ben~8cz3GzhGk80 1000 Így lesz az AI-jal gyártott tartalmad *fogyasztható*|w6vJ-2XlktU 22000 Ne csak beszélj vele: így fogd munkára a mesterséges intelli…~AKGcebIZ1Vk 8000 Notion kezdőknek: Mi micsoda? Mi hogyan működik? - 2024~LaNCYRu3lEc 4800 Projektmenedzsment Notionben – Teljes rendszer 10 perc alatt!",
+"ed": "stipi_digital|Stipi – Digitális megoldások|min,ugy|21,16,14|1|Notion, folyamatok és AI-jal gyártott tartalom.|Notion, processes and AI-made content.|Rendszerben gondolkodik: előbb folyamat, aztán eszköz.|Thinks in systems: process first, tool second.|A videók fele nem AI-téma.|Half the videos are not about AI."
+},
+"GDE-MIT": {
+"l": "hu",
+"first": "2026-12-31",
+"h": [
+[
+"2026-12-31",
+30,
+59
+]
+],
+"r": [
+[
+"2026-12-31",
+38,
+59
+]
+],
+"line": "GDE-MIT|UCG3z5nBVnVcl4E2rVGHyYQg|30|17|59|67|14|9/365|emHxhzhSZZE 135 AI Highlights I Kövesd velünk a legizgalmasabb AI-sztorikat…~Q-NN9yx9x6Q 129 AI Highlights I Kövesd velünk a legizgalmasabb AI-sztorikat…~9WrYd1P6Me0 218 AI Highlights I Kövesd velünk a legizgalmasabb AI-sztorikat…|HXOHQ1jM2L4 311 MI Jövünk!~9WrYd1P6Me0 218 AI Highlights I Kövesd velünk a legizgalmasabb AI-sztorikat…~emHxhzhSZZE 135 AI Highlights I Kövesd velünk a legizgalmasabb AI-sztorikat…",
+"ed": "GDE-MIT|GDE Mesterséges Intelligencia Tudásközpont|okt,hir|20,18,13|1|A Gábor Dénes Egyetem tudásközpontjának AI-hírei és oktatási beszélgetései.|AI news and education talks from Gábor Dénes University’s knowledge centre.|Egyetemi testvérkezdeményezés: jó minta és lehetséges partner.|A sister university initiative: a good model and a possible partner.|Kevés videó, kis közönség.|Few videos, small audience."
+}
+}

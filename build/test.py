@@ -1,6 +1,6 @@
 import sys,json
 from playwright.sync_api import sync_playwright
-routes=['home','flow','show','role/okt','role/fej','ask','kit','paths','path/video','lab','tools','tool/blender','tool/chatgpt','arena','cmp','top/all','arc','p/HvfY1vjP0EQ','top/tier/S','top/cat/w3d','p/suIHOhNhgao','p/NBAoDrQbvq4','p/aa6wJacGy48','how','an/views','an/tools','galaxy','sze','an/overview','an/models','an/creators','an/timeline','score','name','fav','changes','dl','stats']
+routes=['home','flow','show','role/okt','role/fej','ask','kit','paths','path/video','lab','tools','tool/blender','tool/chatgpt','arena','cmp','top/all','arc','p/HvfY1vjP0EQ','top/tier/S','top/cat/w3d','p/suIHOhNhgao','p/NBAoDrQbvq4','p/aa6wJacGy48','how','an/views','an/tools','yt/top','yt/hu','yt/t/rob','yt/t/okt','yt/sub','yt/new','yt/vid','yt/how','y/TwoMinutePapers','y/AIaMindennapokban','y/theo','galaxy','sze','an/overview','an/models','an/creators','an/timeline','score','name','fav','changes','dl','stats']
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox'])
     errs=[]
@@ -14,7 +14,7 @@ with sync_playwright() as p:
             m=pg.evaluate("[document.documentElement.scrollWidth,innerWidth,document.documentElement.scrollHeight,document.querySelector('#nav').scrollWidth,document.querySelector('#nav').clientWidth,document.querySelectorAll('#nav a,#nav button').length]")
             flag='' if m[0]<=m[1] and m[3]<=m[4] else '  <<< OVERFLOW'
             if flag or tag in 'dm': print(tag,r,m,flag)
-            if tag[0] in 'dm' and r in ('arc','top/cat/robot','p/HvfY1vjP0EQ','an/timeline','home','flow','role/okt','kit','path/video','lab','tool/blender','arena','cmp','p/suIHOhNhgao','top/all','show','ask'): pg.screenshot(path=f'shot_{tag}_{r.replace("/","_")}.png')
+            if tag[0] in 'dm' and r in ('arc','top/cat/robot','p/HvfY1vjP0EQ','an/timeline','home','flow','role/okt','kit','path/video','lab','tool/blender','arena','cmp','p/suIHOhNhgao','top/all','show','ask','yt/top','yt/hu','yt/sub','yt/new','yt/how','y/TwoMinutePapers'): pg.screenshot(path=f'shot_{tag}_{r.replace("/","_")}.png')
         pg.evaluate("localStorage.removeItem('awi_arc')"); tag=tag[0]
         if tag=='m':
             pg.evaluate("location.hash='#/top/cat/robot'"); pg.wait_for_timeout(200); pg.click('#ham'); pg.wait_for_timeout(400); pg.screenshot(path='shot_m_menu.png')

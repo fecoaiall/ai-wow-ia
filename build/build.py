@@ -107,6 +107,7 @@ json.dump({i['id']:i['rank'] for i in items+arch},open(os.path.join(B,'ranks_cur
 vault.save(V_); print('Archívum:',len(arch),'tétel · a tárban összesen:',len(V_))
 DATA=dict(version=meta['version'],stamp=stamp,**{'from':meta['from'],'to':meta['to']},days=(d1-d0).days,first=prev is None,items=items,archive=arch,changes=meta['changes'],
  cats={k:dict(hu=v[0],en=v[1],c=v[2],dhu=v[3],den=v[4]) for k,v in CATS.items()},models={k:dict(n=v[0],o=v[1],u=v[2],s=v[3]) for k,v in MODELS.items()},recipes=RECIPES,tools=TOOLS,sze=json.loads(R('sze.enc.json')),x=json.loads(R('extra.json')))
+import yt; DATA['yt']=yt.build(meta['yt_day']); DATA['ytFirst']='2026-12-31'
 DATA['x'].pop('_megj',None)
 assert set(DATA['x']['rx'])==set(RECIPES),'extra.json rx kulcsok'
 assert all(k in TOOLS for g in DATA['x']['tg'].values() for k in g['t']),'extra.json tg'
@@ -135,8 +136,8 @@ for fam,w,stl in [('saira',800,'italic'),('saira',600,'normal'),('saira',700,'no
         p=os.path.join(B,'fonts',f'{fam}-{sub}-{w}-{stl}.woff2')
         fonts+=f'@font-face{{font-family:"{fam.capitalize()}";font-style:{stl};font-weight:{w};font-display:swap;src:url(data:font/woff2;base64,{b64(p)}) format("woff2");unicode-range:{rng}}}\n'
 html=R('index.tpl.html')
-for k,v in [('/*FONTS*/',fonts),('/*CSS*/',R('app.css')+R('app3.css')),('/*LOGO*/',logo),('/*SZE_D*/',ASSET['sze_d']),('/*SZE_L*/',ASSET['sze_l']),('/*FECO_D*/',ASSET['feco_d']),('/*FECO_L*/',ASSET['feco_l']),
-            ('/*DATA*/',json.dumps(DATA,ensure_ascii=False).replace('</','<\\/')),('/*ASSET*/',json.dumps(ASSET,ensure_ascii=False).replace('</','<\\/')),('/*JS*/',R('app1.js')+'\n'+R('app3.js')+'\n'+R('app2.js'))]:
+for k,v in [('/*FONTS*/',fonts),('/*CSS*/',R('app.css')+R('app3.css')+R('app4.css')),('/*LOGO*/',logo),('/*SZE_D*/',ASSET['sze_d']),('/*SZE_L*/',ASSET['sze_l']),('/*FECO_D*/',ASSET['feco_d']),('/*FECO_L*/',ASSET['feco_l']),
+            ('/*DATA*/',json.dumps(DATA,ensure_ascii=False).replace('</','<\\/')),('/*ASSET*/',json.dumps(ASSET,ensure_ascii=False).replace('</','<\\/')),('/*JS*/',R('app1.js')+'\n'+R('app3.js')+'\n'+R('app4.js')+'\n'+R('app2.js'))]:
     assert k in html,k; html=html.replace(k,v)
 os.makedirs(os.path.join(B,'dist','media'),exist_ok=True)
 open(os.path.join(B,'dist','index.html'),'w',encoding='utf8').write(html)
@@ -163,6 +164,10 @@ for it in items+arch:
 <p><a class="b" href="{BASE}#/p/{it['id']}">Megnyitás a portálon: útmutató, mintaprompt, eszközök →</a></p><script>location.replace({json.dumps(BASE+'#/p/'+it['id'])})</script></body></html>""")
     col={'S':'#F2A230','A':'#50ADC9','B':'#7C8CF8','C':'#9AA6C4'}[it['tier']]
     W('badge/'+it['id']+'.svg',f"""<svg xmlns="http://www.w3.org/2000/svg" width="260" height="64" viewBox="0 0 260 64" role="img" aria-label="AI wow IA #{it['rank']}"><rect width="260" height="64" rx="12" fill="#242943"/><rect x="1" y="1" width="258" height="62" rx="11" fill="none" stroke="{col}" stroke-width="2"/><circle cx="34" cy="32" r="21" fill="none" stroke="{col}" stroke-width="4"/><text x="34" y="38" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="17" fill="#fff">{it['total']}</text><text x="66" y="27" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="17" fill="#fff">AI wow IA · #{it['rank']}</text><text x="66" y="46" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#AEB6C8">{('Archívum · csúcs: #%d · '%it['arc']['best']) if 'arc' in it else 'Top 100 · '+meta['from'][5:].replace('-','.')+'–'+meta['to'][5:].replace('-','.')+' · '}{it['tier']}</text></svg>""")
+for c in DATA['yt']['en']+DATA['yt']['hu']:
+    u=BASE+'y/'+c['u']+'/'; img='https://i.ytimg.com/vi/'+c['pv'][0][0]+'/hqdefault.jpg'; t='#%d %s – AI-YouTuberek'%(c['rank'],c['n']); d='%d pont · %s %s'%(c['total'],c['ab'][0],c['why'][0])
+    W('y/'+c['u']+'/index.html',f"""<!DOCTYPE html><html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(t)}</title><meta name="description" content="{E(d)}"><link rel="canonical" href="{u}"><meta property="og:type" content="article"><meta property="og:site_name" content="AI wow IA"><meta property="og:title" content="{E(t)}"><meta property="og:description" content="{E(d)}"><meta property="og:image" content="{img}"><meta property="og:url" content="{u}"><meta name="twitter:card" content="summary_large_image"></head>
+<body style="font:16px/1.6 system-ui,sans-serif;max-width:720px;margin:0 auto;padding:24px"><h1>{E(c['n'])}</h1><p>{E(d)}</p><p lang="en">{E(c['ab'][1])} {E(c['why'][1])}</p><p><a href="{BASE}#/y/{c['u']}">Megnyitás a portálon →</a></p><script>location.replace({json.dumps(BASE+'#/y/'+c['u'])})</script></body></html>""")
 arc=meta['to']
 W('archive/'+arc+'/index.html',html.replace('<head>','<head><base href="../../">',1))
 arcs=sorted(set([d for d in os.listdir(os.path.join(B,'..','archive')) if re.match(r'\d{4}-\d\d-\d\d$',d)] if os.path.isdir(os.path.join(B,'..','archive')) else [])|{arc},reverse=True)
@@ -171,7 +176,7 @@ top=items[:5]
 W('embed.html',f"""<!DOCTYPE html><html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI wow IA – a hét öt csúcsa</title><base target="_blank">
 <style>body{{margin:0;font:14px/1.4 system-ui,sans-serif;background:#1E2338;color:#EEF2F7}}a{{color:inherit;text-decoration:none}}.h{{padding:10px 12px;font-weight:800;color:#F2A230;border-bottom:1px solid #323952}}.r{{display:flex;gap:10px;align-items:center;padding:8px 12px;border-bottom:1px solid #323952}}.r img{{width:88px;aspect-ratio:16/9;object-fit:cover;border-radius:6px}}.n{{font-weight:800;color:#F2A230;width:26px}}.s{{color:#AEB6C8;font-size:12px}}.f{{padding:8px 12px;font-size:12px;color:#6CC3DD}}</style></head><body>
 <a class="h" href="{BASE}" style="display:block">AI wow IA · a hét öt csúcsa</a>{''.join(f'<a class="r" href="{BASE}p/{i["id"]}/"><span class="n">#{i["rank"]}</span><img loading="lazy" src="https://i.ytimg.com/vi/{i["id"]}/mqdefault.jpg" alt=""><span><b>{E(i["title"])}</b><br><span class="s">{E(i["ch"])} · {i["total"]} pont</span></span></a>' for i in top)}<a class="f" href="{BASE}" style="display:block">Mind a 100 projekt, útmutatóval →</a></body></html>""")
-urls=[BASE]+[BASE+'p/'+i['id']+'/' for i in items+arch]+[BASE+'archive/'+x+'/' for x in arcs]
+urls=[BASE]+[BASE+'p/'+i['id']+'/' for i in items+arch]+[BASE+'y/'+c['u']+'/' for c in DATA['yt']['en']+DATA['yt']['hu']]+[BASE+'archive/'+x+'/' for x in arcs]
 W('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{u}</loc><lastmod>{stamp[:10]}</lastmod></url>\n' for u in urls)+'</urlset>\n')
 W('robots.txt','User-agent: *\nAllow: /\nSitemap: '+BASE+'sitemap.xml\n')
 ico="<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='112' fill='#242943'/><path d='M256 96a160 160 0 0 0 0 320z' fill='#F2A230'/><path d='M256 96a160 160 0 0 1 0 320' fill='none' stroke='#50ADC9' stroke-width='40' stroke-dasharray='40 32'/><circle cx='256' cy='256' r='48' fill='#242943'/></svg>"

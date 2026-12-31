@@ -91,3 +91,12 @@ szerepelhet olvasható formában a repóban.
 - **Sorrend:** az Archívum 101-től, pontszám szerint. Mivel a top 100 az elmúlt kb. 15 napot mutatja, egy archív tétel pontszáma lehet magasabb, mint a 100. helyezetté; az összevetést az „Örökranglista” rendezés adja.
 - **Felület:** „Archívum” oldal, „Archívummal együtt” kapcsoló a témákban, szinteknél, elemzésekben, eszköz- és szerepoldalakon; a kezdőlap, a Wow-folyam, a galaxis és az Előadás mód mindig a top 100-at mutatja.
 - **Ellenőrzés:** `cd build && python3 test3.py` is fusson le hiba nélkül (a `test.py` és a `test2.py` mellett).
+
+
+## 3h. YouTuberek (v1.8) – `build/yt_int.txt`, `yt_hu.txt`, `yt_ed.txt`, `yt.py`
+
+- `yt_int.txt` (pontosan 100 angol nyelvű csatorna) és `yt_hu.txt` (magyar csatornák, kb. 40): YouTube-adatok, a formátum a `yt.py` elején van. `yt_ed.txt`: szerkesztői pontok (Hasznosság 0–30, Mélység 0–25, Érthetőség 0–15), ajánlás (1–3), leírás, „miért érdekes”, kritika, magyarul és angolul. A Frissesség és az Elérés számolt.
+- Heti frissítés (csak ha a Claude in Chrome elérhető; különben az adat és a `meta.json` `yt_day` mezője marad a régi): egy YouTube-lapon, **egyesével, legalább 1,2 mp szünettel** kérd le minden csatorna `/youtubei/v1/browse` válaszát (`browseId` = a sor 2. mezője, `params` = `EgZ2aWRlb3PyBgQKAjoA`, hl=en). A feliratkozó- és videószám a fejléc `accessibilityLabel` szövegében, a nézettség és a kor a `metadataParts` elemek `accessibilityLabel` mezőjében van; a „Members only” videókat hagyd ki; a „Popular” gomb folytatási tokenje adja a legnézettebbeket. 45 mp-nél hosszabb futást háttérben indíts, és kérdezd le az állapotát. Ha kevés az idő, elég a feliratkozó, a medián, a kor és a 3 legújabb videó. Utána írd át a sorokat, és állítsd a `yt_day` mezőt a mai napra. Kitalált adat tilos; azonosítót csak a lekérdezésből vegyél.
+- **Aki egyszer felkerült, soha nem törlődik:** ha egy csatorna kikerül a `yt_int.txt` / `yt_hu.txt` fájlból, a `yt_vault.json` alapján a lista végén, „Archívum” jelöléssel marad. A `yt_ed.txt` sorát ne töröld.
+- Havonta egyszer keress új csatornákat, főleg kicsi magyarokat (keresés magyar AI-kifejezésekre, az elmúlt hónapra szűrve). A módszertan-oldal figyelőlistáját (`app4.js`, `yt/how`) és a „Kire iratkozz fel?” csomagokat (`YPK`) ilyenkor nézd át.
+- Ellenőrzés: a `build` mappában `python3 test4.py`. A „HIBA” sorok közül ártalmatlan, ha az ötödik érték csak a „nulláról” szó miatt igaz, vagy ha egy csatornának háromnál kevesebb videója van.

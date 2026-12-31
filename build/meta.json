@@ -1,9 +1,25 @@
 {
- "version": "1.7",
+ "version": "1.8",
  "from": "2026-12-11",
  "to": "2026-12-31",
  "stamp": "",
  "changes": [
+  {
+   "v": "1.8",
+   "stamp": "2026-12-31",
+   "hu": [
+    "Új főmenü: YouTuberek. A világ 100 legjobb angol nyelvű AI-csatornája és 40 magyar csatorna, kritikusan pontozva (hasznosság, mélység, érthetőség, frissesség, elérés).",
+    "Mind a 140 csatornának saját oldala van: miért érdekes, mire figyelj vele kapcsolatban, fő témák, legújabb és legnézettebb videók, hasonló csatornák, feliratkozás gomb.",
+    "Tizenkét téma szerint is böngészhető; „Kire iratkozz fel?” ajánló kilenc célra, saját csillagozott listával.",
+    "Friss videók és legnézettebb videók külön oldalon; magyar „Felfedezett” jelölés a kis, de ígéretes csatornáknak."
+   ],
+   "en": [
+    "New main menu: YouTubers. The world’s 100 best English-language AI channels and 40 Hungarian ones, critically scored (usefulness, depth, clarity, freshness, reach).",
+    "Each of the 140 channels has its own page: why it matters, what to watch out for, main topics, newest and most viewed videos, similar channels and a subscribe button.",
+    "Browsable by twelve themes; “Who to subscribe to” suggestions for nine goals, plus your own starred list.",
+    "Newest and most viewed videos on separate pages; a “Discovery” mark for small but promising Hungarian channels."
+   ]
+  },
   {
    "v": "1.7",
    "stamp": "2026-12-31",
@@ -142,5 +158,6 @@
     "From the next edition, new entries, drop-outs and rank changes will be listed here."
    ]
   }
- ]
+ ],
+ "yt_day": "2026-12-31"
 }

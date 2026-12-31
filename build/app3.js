@@ -19,7 +19,7 @@ const XQ={fast:i=>RX[i.how.r].min<=30,free:i=>RX[i.how.r].cost===0,nocode:i=>!RX
 const XQL=()=>({fast:tx('30 perc alatt','Under 30 min'),free:tx('Ingyen is megy','Works for free'),nocode:t('x_nocode'),now:t('x_now'),easy:tx('Könnyű','Easy')});
 function xQuickChips(){const l=XQL();return `<div class="qk"><span class="note">${t('x_quick')}:</span>${Object.keys(XQ).map(k=>`<button class="chip ${st.quick===k?'on':''}" data-quick="${k}">${l[k]} · ${IT.filter(XQ[k]).length}</button>`).join('')}</div>`}
 const thumb=(it,q)=>`<img loading="lazy" src="https://i.ytimg.com/vi/${it.id}/${q||'mqdefault'}.jpg" alt="" onerror="this.onerror=null;this.src=BYPH('${it.id}')">`;
-const xTitle=r=>r.startsWith('tool/')?TOOL[r.slice(5)].n:r;
+const xTitle=r=>r.startsWith('tool/')?TOOL[r.slice(5)].n:r.startsWith('y/')?YB[r.slice(2)].n:r;
 const best=rid=>IT.find(i=>i.how.r===rid)||IT.find(i=>i.how.subs.some(s=>s.r===rid));
 const nrm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 const toolLink=k=>`<a href="#/tool/${k}">${esc(TOOL[k].n)}</a>`;
