@@ -34,6 +34,12 @@
 "2026-12-31",
 51,
 79
+],
+[
+"1.9",
+"2027-01-01",
+51,
+79
 ]
 ],
 "en": "A monster attack in one continuous 45-second shot, generated in a single pass.",
@@ -104,6 +110,12 @@
 [
 "1.8",
 "2026-12-31",
+15,
+87
+],
+[
+"1.9",
+"2027-01-01",
 15,
 87
 ]
@@ -223,6 +235,12 @@
 [
 "1.8",
 "2026-12-31",
+56,
+78
+],
+[
+"1.9",
+"2027-01-01",
 56,
 78
 ]
@@ -347,6 +365,12 @@
 "2026-12-31",
 10,
 87
+],
+[
+"1.9",
+"2027-01-01",
+10,
+87
 ]
 ],
 "en": "Unitree's open-source skill framework: robots completing complex tasks fully on their own.",
@@ -416,6 +440,12 @@
 [
 "1.8",
 "2026-12-31",
+43,
+79
+],
+[
+"1.9",
+"2027-01-01",
 43,
 79
 ]
@@ -494,6 +524,12 @@
 [
 "1.8",
 "2026-12-31",
+69,
+77
+],
+[
+"1.9",
+"2027-01-01",
 69,
 77
 ]
@@ -615,6 +651,12 @@
 [
 "1.8",
 "2026-12-31",
+45,
+79
+],
+[
+"1.9",
+"2027-01-01",
 45,
 79
 ]
@@ -771,6 +813,12 @@
 "2026-12-31",
 93,
 72
+],
+[
+"1.9",
+"2027-01-01",
+93,
+72
 ]
 ],
 "en": "Meta's 30B open model runs on a single GPU or a Mac – and measures surprisingly well.",
@@ -854,6 +902,12 @@
 [
 "1.8",
 "2026-12-31",
+88,
+73
+],
+[
+"1.9",
+"2027-01-01",
 88,
 73
 ]
@@ -952,6 +1006,12 @@
 [
 "1.8",
 "2026-12-31",
+22,
+83
+],
+[
+"1.9",
+"2027-01-01",
 22,
 83
 ]
@@ -1072,6 +1132,12 @@
 "2026-12-31",
 63,
 77
+],
+[
+"1.9",
+"2027-01-01",
+63,
+77
 ]
 ],
 "en": "The same prompt (a 3D racing game) at every effort level: what does more thinking buy, and at what cost?",
@@ -1178,6 +1244,12 @@
 "2026-12-31",
 19,
 85
+],
+[
+"1.9",
+"2027-01-01",
+19,
+85
 ]
 ],
 "en": "Unlimited tokens and cloud GPUs for 24 hours: Opus 5.6 builds the creator's hardest game idea with an agentic workflow.",
@@ -1277,6 +1349,12 @@
 "2026-12-31",
 74,
 76
+],
+[
+"1.9",
+"2027-01-01",
+74,
+76
 ]
 ],
 "en": "An ordinary desk becomes a miniature racetrack – three model generations on the same scene.",
@@ -1342,6 +1420,12 @@
 "2026-12-31",
 94,
 72
+],
+[
+"1.9",
+"2027-01-01",
+94,
+72
 ]
 ],
 "en": "Electronic duo Mathame, Milan session musicians and a research engineer spend a creative day with Lyria 4.",
@@ -1396,6 +1480,12 @@
 [
 "1.8",
 "2026-12-31",
+25,
+82
+],
+[
+"1.9",
+"2027-01-01",
 25,
 82
 ]
@@ -1506,6 +1596,12 @@
 [
 "1.8",
 "2026-12-31",
+75,
+76
+],
+[
+"1.9",
+"2027-01-01",
 75,
 76
 ]
@@ -1708,6 +1804,12 @@
 "2026-12-31",
 62,
 77
+],
+[
+"1.9",
+"2027-01-01",
+62,
+77
 ]
 ],
 "en": "Opus 5.6 built a 3-on-3 arena game in three prompts – yet the test paints a mixed picture.",
@@ -1828,6 +1930,12 @@
 "2026-12-31",
 30,
 81
+],
+[
+"1.9",
+"2027-01-01",
+30,
+81
 ]
 ],
 "en": "One task, three time budgets: how much better does a GTA-style game get with 1 minute, 1 hour or 24 hours? (in Russian)",
@@ -1926,6 +2034,12 @@
 [
 "1.8",
 "2026-12-31",
+2,
+92
+],
+[
+"1.9",
+"2027-01-01",
 2,
 92
 ]
@@ -2045,6 +2159,12 @@
 [
 "1.8",
 "2026-12-31",
+31,
+81
+],
+[
+"1.9",
+"2027-01-01",
 31,
 81
 ]
@@ -2185,6 +2305,12 @@
 "2026-12-31",
 82,
 75
+],
+[
+"1.9",
+"2027-01-01",
+82,
+75
 ]
 ],
 "en": "Three tests on two models (animation, recreating a game, bug hunting) with real API cost and raw results.",
@@ -2284,6 +2410,12 @@
 "2026-12-31",
 35,
 81
+],
+[
+"1.9",
+"2027-01-01",
+35,
+81
 ]
 ],
 "en": "Unreal Engine 5.9 builds 3D generation into the engine: Unreal Canvas is a node graph that connects different AIs.",
@@ -2380,6 +2512,12 @@
 [
 "1.8",
 "2026-12-31",
+86,
+74
+],
+[
+"1.9",
+"2027-01-01",
 86,
 74
 ]
@@ -2530,6 +2668,12 @@
 "2026-12-31",
 53,
 79
+],
+[
+"1.9",
+"2027-01-01",
+53,
+79
 ]
 ],
 "en": "Károly Zsolnai-Fehér on OpenAI's proof for a mathematics problem with a million-dollar prize.",
@@ -2599,6 +2743,12 @@
 [
 "1.8",
 "2026-12-31",
+4,
+89
+],
+[
+"1.9",
+"2027-01-01",
 4,
 89
 ]
@@ -2673,6 +2823,12 @@
 [
 "1.8",
 "2026-12-31",
+16,
+86
+],
+[
+"1.9",
+"2027-01-01",
 16,
 86
 ]
@@ -2779,6 +2935,12 @@
 "2026-12-31",
 8,
 88
+],
+[
+"1.9",
+"2027-01-01",
+8,
+88
 ]
 ],
 "en": "Two games in two weeks with GPT-Ada, the first model in OpenAI Voyager, built from filmmakers' footage and concept art.",
@@ -2848,6 +3010,12 @@
 "2026-12-31",
 55,
 78
+],
+[
+"1.9",
+"2027-01-01",
+55,
+78
 ]
 ],
 "en": "Can the model build a GTA 5-style game from scratch in 24 hours? The result is downloadable. (in Russian)",
@@ -2912,6 +3080,12 @@
 [
 "1.8",
 "2026-12-31",
+73,
+76
+],
+[
+"1.9",
+"2027-01-01",
 73,
 76
 ]
@@ -3066,6 +3240,12 @@
 "2026-12-31",
 6,
 88
+],
+[
+"1.9",
+"2027-01-01",
+6,
+88
 ]
 ],
 "en": "Claude 3D Builds in three examples with no CAD experience: designing and exporting objects from a chat.",
@@ -3170,6 +3350,12 @@
 "2026-12-31",
 42,
 80
+],
+[
+"1.9",
+"2027-01-01",
+42,
+80
 ]
 ],
 "en": "Physical Intelligence's new model lets robots do real, long tasks – explained in plain terms.",
@@ -3268,6 +3454,12 @@
 [
 "1.8",
 "2026-12-31",
+91,
+73
+],
+[
+"1.9",
+"2027-01-01",
 91,
 73
 ]
@@ -3419,6 +3611,12 @@
 "2026-12-31",
 24,
 82
+],
+[
+"1.9",
+"2027-01-01",
+24,
+82
 ]
 ],
 "en": "A four-minute anime made with Kling 4.5: a lone swordswoman in a snowy village. Scene-by-scene prompts are public.",
@@ -3491,6 +3689,12 @@
 [
 "1.8",
 "2026-12-31",
+5,
+89
+],
+[
+"1.9",
+"2027-01-01",
 5,
 89
 ]
@@ -3612,6 +3816,12 @@
 "2026-12-31",
 23,
 83
+],
+[
+"1.9",
+"2027-01-01",
+23,
+83
 ]
 ],
 "en": "Six frontier models play war games in a purpose-made game, and the battles become a mock history documentary.",
@@ -3713,6 +3923,12 @@
 "2026-12-31",
 97,
 70
+],
+[
+"1.9",
+"2027-01-01",
+97,
+70
 ]
 ],
 "en": "The Indian Army unveiled TAARA, its humanoid robot soldier – a notable development from a defence point of view.",
@@ -3799,6 +4015,12 @@
 "2026-12-31",
 37,
 81
+],
+[
+"1.9",
+"2027-01-01",
+37,
+81
 ]
 ],
 "en": "The year-end shift: code as the camera. What it means for filmmakers when models program a scene instead of painting pixels.",
@@ -3874,6 +4096,12 @@
 "2026-12-31",
 67,
 77
+],
+[
+"1.9",
+"2027-01-01",
+67,
+77
 ]
 ],
 "en": "A realism test of Muse Video 2: the creator calls it the most realistic model video he has seen.",
@@ -3934,6 +4162,12 @@
 [
 "1.8",
 "2026-12-31",
+84,
+74
+],
+[
+"1.9",
+"2027-01-01",
 84,
 74
 ]
@@ -4013,6 +4247,12 @@
 "2026-12-31",
 66,
 77
+],
+[
+"1.9",
+"2027-01-01",
+66,
+77
 ]
 ],
 "en": "What does the system card say about controlling Astra? A sober, source-based analysis.",
@@ -4082,6 +4322,12 @@
 "2026-12-31",
 13,
 87
+],
+[
+"1.9",
+"2027-01-01",
+13,
+87
 ]
 ],
 "en": "Quanta's annual review: in 2026 AI upended mathematics. The most thorough science piece in the list.",
@@ -4142,6 +4388,12 @@
 [
 "1.8",
 "2026-12-31",
+9,
+87
+],
+[
+"1.9",
+"2027-01-01",
 9,
 87
 ]
@@ -4212,6 +4464,12 @@
 [
 "1.8",
 "2026-12-31",
+71,
+77
+],
+[
+"1.9",
+"2027-01-01",
 71,
 77
 ]
@@ -4306,6 +4564,12 @@
 [
 "1.8",
 "2026-12-31",
+57,
+78
+],
+[
+"1.9",
+"2027-01-01",
 57,
 78
 ]
@@ -4429,6 +4693,12 @@
 "2026-12-31",
 90,
 73
+],
+[
+"1.9",
+"2027-01-01",
+90,
+73
 ]
 ],
 "en": "Oxford mathematician Marcus du Sautoy on what it means that models are going after the hardest problems.",
@@ -4525,6 +4795,12 @@
 "2026-12-31",
 80,
 76
+],
+[
+"1.9",
+"2027-01-01",
+80,
+76
 ]
 ],
 "en": "Astra tested in Blender and Unreal Engine through a 3D artist's eyes. (in Russian)",
@@ -4617,6 +4893,12 @@
 [
 "1.8",
 "2026-12-31",
+36,
+81
+],
+[
+"1.9",
+"2027-01-01",
 36,
 81
 ]
@@ -4856,6 +5138,12 @@
 "2026-12-31",
 40,
 80
+],
+[
+"1.9",
+"2027-01-01",
+40,
+80
 ]
 ],
 "en": "DeepSeek V4.1 Flash 1214 in Blender and physics tests: what an open model can do today.",
@@ -4953,6 +5241,12 @@
 [
 "1.8",
 "2026-12-31",
+92,
+73
+],
+[
+"1.9",
+"2027-01-01",
 92,
 73
 ]
@@ -5060,6 +5354,12 @@
 [
 "1.8",
 "2026-12-31",
+17,
+85
+],
+[
+"1.9",
+"2027-01-01",
 17,
 85
 ]
@@ -5272,6 +5572,12 @@
 "2026-12-31",
 7,
 88
+],
+[
+"1.9",
+"2027-01-01",
+7,
+88
 ]
 ],
 "en": "Video without a video generator: Astra renders the film in C++, so every frame is an editable program.",
@@ -5391,6 +5697,12 @@
 "2026-12-31",
 68,
 77
+],
+[
+"1.9",
+"2027-01-01",
+68,
+77
 ]
 ],
 "en": "A shooter built with Opus 5.6 and generated 3D assets – the maker says he could not stop playing it.",
@@ -5499,6 +5811,12 @@
 "2026-12-31",
 98,
 70
+],
+[
+"1.9",
+"2027-01-01",
+98,
+70
 ]
 ],
 "en": "Fans make their favourite anime fight with Kling 4.5 – and argue about what that means for animators.",
@@ -5564,6 +5882,12 @@
 "2026-12-31",
 65,
 77
+],
+[
+"1.9",
+"2027-01-01",
+65,
+77
 ]
 ],
 "en": "ChatGPT Voice gets live camera input: show it what is around you and talk about it as you go.",
@@ -5627,6 +5951,12 @@
 [
 "1.8",
 "2026-12-31",
+46,
+79
+],
+[
+"1.9",
+"2027-01-01",
 46,
 79
 ]
@@ -5703,6 +6033,12 @@
 "2026-12-31",
 33,
 81
+],
+[
+"1.9",
+"2027-01-01",
+33,
+81
 ]
 ],
 "en": "Claude Code drives video generation over MCP and the command line: ad films on an agent pipeline.",
@@ -5773,6 +6109,12 @@
 [
 "1.8",
 "2026-12-31",
+70,
+77
+],
+[
+"1.9",
+"2027-01-01",
 70,
 77
 ]
@@ -5889,6 +6231,12 @@
 [
 "1.8",
 "2026-12-31",
+44,
+79
+],
+[
+"1.9",
+"2027-01-01",
 44,
 79
 ]
@@ -6159,6 +6507,12 @@
 "2026-12-31",
 58,
 78
+],
+[
+"1.9",
+"2027-01-01",
+58,
+78
 ]
 ],
 "en": "How ITOKIRI was made: the whole four-minute anime from a single ChatGPT chat, step by step.",
@@ -6286,6 +6640,12 @@
 "2026-12-31",
 61,
 77
+],
+[
+"1.9",
+"2027-01-01",
+61,
+77
 ]
 ],
 "en": "Opus and Sonnet 5.6 in six minutes: what the new models can do, at Fireship pace.",
@@ -6347,6 +6707,12 @@
 [
 "1.8",
 "2026-12-31",
+49,
+79
+],
+[
+"1.9",
+"2027-01-01",
 49,
 79
 ]
@@ -6592,6 +6958,12 @@
 "2026-12-31",
 26,
 82
+],
+[
+"1.9",
+"2027-01-01",
+26,
+82
 ]
 ],
 "en": "Home redesign with Astra: the model shows what the space would feel like after the change, as something you can walk through.",
@@ -6665,6 +7037,12 @@
 [
 "1.8",
 "2026-12-31",
+47,
+79
+],
+[
+"1.9",
+"2027-01-01",
 47,
 79
 ]
@@ -6784,6 +7162,12 @@
 "2026-12-31",
 18,
 85
+],
+[
+"1.9",
+"2027-01-01",
+18,
+85
 ]
 ],
 "en": "One sentence in, and 44 minutes later the creator is at the helm of a boat in a lost-research-ship story. (in Turkish)",
@@ -6893,6 +7277,12 @@
 "2026-12-31",
 83,
 74
+],
+[
+"1.9",
+"2027-01-01",
+83,
+74
 ]
 ],
 "en": "Can the model reassemble a torn sheet of paper? Three difficulty levels in two and a half minutes.",
@@ -7000,6 +7390,12 @@
 "2026-12-31",
 89,
 73
+],
+[
+"1.9",
+"2027-01-01",
+89,
+73
 ]
 ],
 "en": "OpenAI posted an 896-page proof of the Birch and Swinnerton-Dyer conjecture. Verification is still under way, so treat it with care.",
@@ -7076,6 +7472,12 @@
 [
 "1.8",
 "2026-12-31",
+3,
+91
+],
+[
+"1.9",
+"2027-01-01",
 3,
 91
 ]
@@ -7185,6 +7587,12 @@
 "2026-12-31",
 64,
 77
+],
+[
+"1.9",
+"2027-01-01",
+64,
+77
 ]
 ],
 "en": "Motion graphics and animation from code: an honest comparison, value for money included.",
@@ -7255,6 +7663,12 @@
 "2026-12-31",
 87,
 73
+],
+[
+"1.9",
+"2027-01-01",
+87,
+73
 ]
 ],
 "en": "An early-access developer test on launch day, on real codebases.",
@@ -7322,6 +7736,12 @@
 [
 "1.8",
 "2026-12-31",
+14,
+87
+],
+[
+"1.9",
+"2027-01-01",
 14,
 87
 ]
@@ -7429,6 +7849,12 @@
 [
 "1.8",
 "2026-12-31",
+50,
+79
+],
+[
+"1.9",
+"2027-01-01",
 50,
 79
 ]
@@ -7541,6 +7967,12 @@
 "2026-12-31",
 21,
 83
+],
+[
+"1.9",
+"2027-01-01",
+21,
+83
 ]
 ],
 "en": "The API now accepts live video, so you can build voice agents that see, listen and speak at the same time.",
@@ -7602,6 +8034,12 @@
 [
 "1.8",
 "2026-12-31",
+96,
+71
+],
+[
+"1.9",
+"2027-01-01",
 96,
 71
 ]
@@ -7693,6 +8131,12 @@
 "2026-12-31",
 11,
 87
+],
+[
+"1.9",
+"2027-01-01",
+11,
+87
 ]
 ],
 "en": "A video made entirely by the model, from planning to the final cut. Short, and the cleanest proof of capability in the list.",
@@ -7749,6 +8193,12 @@
 [
 "1.8",
 "2026-12-31",
+81,
+76
+],
+[
+"1.9",
+"2027-01-01",
 81,
 76
 ]
@@ -7813,6 +8263,12 @@
 [
 "1.8",
 "2026-12-31",
+48,
+79
+],
+[
+"1.9",
+"2027-01-01",
 48,
 79
 ]
@@ -7927,6 +8383,12 @@
 "2026-12-31",
 60,
 77
+],
+[
+"1.9",
+"2027-01-01",
+60,
+77
 ]
 ],
 "en": "Astra arrived 24 days after its predecessor – a fast, sarcastic snapshot of the model race.",
@@ -7981,6 +8443,12 @@
 [
 "1.8",
 "2026-12-31",
+95,
+71
+],
+[
+"1.9",
+"2027-01-01",
 95,
 71
 ]
@@ -8052,6 +8520,12 @@
 [
 "1.8",
 "2026-12-31",
+76,
+76
+],
+[
+"1.9",
+"2027-01-01",
 76,
 76
 ]
@@ -8232,6 +8706,12 @@
 "2026-12-31",
 34,
 81
+],
+[
+"1.9",
+"2027-01-01",
+34,
+81
 ]
 ],
 "en": "Eight tests in 3D and game dev: Astra against Fable 5.2 and Gemini 4 Neon.",
@@ -8395,6 +8875,12 @@
 "2026-12-31",
 78,
 76
+],
+[
+"1.9",
+"2027-01-01",
+78,
+76
 ]
 ],
 "en": "A thorough local test: an in-browser operating system, games and computer use with an open model.",
@@ -8533,6 +9019,12 @@
 "2026-12-31",
 77,
 76
+],
+[
+"1.9",
+"2027-01-01",
+77,
+76
 ]
 ],
 "en": "Vision, spatial awareness and code-made visuals: what is new, the benchmarks and the cost in one place.",
@@ -8644,6 +9136,12 @@
 [
 "1.8",
 "2026-12-31",
+12,
+87
+],
+[
+"1.9",
+"2027-01-01",
 12,
 87
 ]
@@ -8767,6 +9265,12 @@
 [
 "1.8",
 "2026-12-31",
+38,
+80
+],
+[
+"1.9",
+"2027-01-01",
 38,
 80
 ]
@@ -9033,6 +9537,12 @@
 "2026-12-31",
 79,
 76
+],
+[
+"1.9",
+"2027-01-01",
+79,
+76
 ]
 ],
 "en": "The EngineAI T800 humanoid does a standing triple somersault forwards and backwards – 1,080 degrees in the air.",
@@ -9094,6 +9604,12 @@
 [
 "1.8",
 "2026-12-31",
+72,
+76
+],
+[
+"1.9",
+"2027-01-01",
 72,
 76
 ]
@@ -9162,6 +9678,12 @@
 "2026-12-31",
 27,
 82
+],
+[
+"1.9",
+"2027-01-01",
+27,
+82
 ]
 ],
 "en": "A new result from DeepMind's AlphaFold line on kinases: AI that speeds up biology research.",
@@ -9220,6 +9742,12 @@
 [
 "1.8",
 "2026-12-31",
+28,
+82
+],
+[
+"1.9",
+"2027-01-01",
 28,
 82
 ]
@@ -9317,6 +9845,12 @@
 [
 "1.8",
 "2026-12-31",
+54,
+78
+],
+[
+"1.9",
+"2027-01-01",
 54,
 78
 ]
@@ -9422,6 +9956,12 @@
 [
 "1.8",
 "2026-12-31",
+100,
+70
+],
+[
+"1.9",
+"2027-01-01",
 100,
 70
 ]
@@ -9592,6 +10132,12 @@
 "2026-12-31",
 1,
 94
+],
+[
+"1.9",
+"2027-01-01",
+1,
+94
 ]
 ],
 "en": "Sam Altman and team demo Skydive live: ChatGPT operates your computer by voice or text, at high speed.",
@@ -9665,6 +10211,12 @@
 [
 "1.8",
 "2026-12-31",
+85,
+74
+],
+[
+"1.9",
+"2027-01-01",
 85,
 74
 ]
@@ -9791,6 +10343,12 @@
 [
 "1.8",
 "2026-12-31",
+59,
+78
+],
+[
+"1.9",
+"2027-01-01",
 59,
 78
 ]
@@ -9938,6 +10496,12 @@
 "2026-12-31",
 99,
 70
+],
+[
+"1.9",
+"2027-01-01",
+99,
+70
 ]
 ],
 "en": "An open-source voice studio on your own computer: voice cloning, new voices from a description and multi-voice audiobooks, installed and driven by Antigravity.",
@@ -10050,6 +10614,12 @@
 [
 "1.8",
 "2026-12-31",
+41,
+80
+],
+[
+"1.9",
+"2027-01-01",
 41,
 80
 ]
@@ -10175,6 +10745,12 @@
 [
 "1.8",
 "2026-12-31",
+32,
+81
+],
+[
+"1.9",
+"2027-01-01",
 32,
 81
 ]
@@ -10374,6 +10950,12 @@
 "2026-12-31",
 52,
 79
+],
+[
+"1.9",
+"2027-01-01",
+52,
+79
 ]
 ],
 "en": "A complete cinematic short from scratch in native 4K with Seedance 2.6.",
@@ -10473,6 +11055,12 @@
 "2026-12-31",
 39,
 80
+],
+[
+"1.9",
+"2027-01-01",
+39,
+80
 ]
 ],
 "en": "Kling 4.5 Preview's official action reel: dense, fast motion without cuts or speed ramps.",
@@ -10533,6 +11121,12 @@
 [
 "1.8",
 "2026-12-31",
+29,
+81
+],
+[
+"1.9",
+"2027-01-01",
 29,
 81
 ]
@@ -10641,6 +11235,12 @@
 [
 "1.8",
 "2026-12-31",
+20,
+84
+],
+[
+"1.9",
+"2027-01-01",
 20,
 84
 ]

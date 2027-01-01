@@ -1,9 +1,25 @@
 {
- "version": "1.8",
+ "version": "1.9",
  "from": "2026-12-11",
- "to": "2026-12-31",
+ "to": "2027-01-01",
  "stamp": "",
  "changes": [
+  {
+   "v": "1.9",
+   "stamp": "2027-01-01",
+   "hu": [
+    "Heti frissítés új belépő nélkül: ezen a futáson a YouTube nem volt elérhető, így egyetlen új videó megjelenési dátumát, nézettségét és leírását sem lehetett forrásból igazolni. Igazolatlan adat nem kerül a listára.",
+    "A száz projekt ezért változatlan, senki nem esett ki. Az időszak átmenetileg 21 nap (december 11. – január 1.): a december 17. előtti 41 tétel a helyén maradt, hogy a lista teljes legyen.",
+    "A nézettségi számok az utolsó mért állapotot mutatják (december 26., az öt legújabb tételnél december 31.); új mérés most nem készült, a helyezések legfeljebb a napi átlag újraszámolása miatt mozdulhattak el.",
+    "Az időszak új megjelenései, amelyekhez a következő frissítés keres videót: OpenAI Sound (hangeffekt és zene a ChatGPT-ben és a Codexben), Mistral 5 Flash és Nano, Inkling Interaction, Muse Glimmer 1.5, EverWorld Omni 1.0, ComfyUI v0.50.0."
+   ],
+   "en": [
+    "A weekly update with no new entries: YouTube was unreachable on this run, so no new video's release date, view count or description could be verified from a source. Unverified data does not go on the list.",
+    "The hundred projects are therefore unchanged and nothing dropped out. The period is temporarily 21 days (11 December – 1 January): the 41 entries from before 17 December stay in place to keep the list full.",
+    "View counts show the last measured state (26 December; 31 December for the five newest entries); no new measurement was taken, so ranks can only have moved through the recalculated daily average.",
+    "New releases in the period, for which the next update will look for videos: OpenAI Sound (sound effects and music in ChatGPT and Codex), Mistral 5 Flash and Nano, Inkling Interaction, Muse Glimmer 1.5, EverWorld Omni 1.0, ComfyUI v0.50.0."
+   ]
+  },
   {
    "v": "1.8",
    "stamp": "2026-12-31",
