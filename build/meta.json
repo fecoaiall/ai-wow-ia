@@ -1,9 +1,23 @@
 {
- "version": "1.9",
+ "version": "1.10",
  "from": "2026-12-11",
  "to": "2027-01-01",
  "stamp": "",
  "changes": [
+  {
+   "v": "1.10",
+   "stamp": "2027-01-01",
+   "hu": [
+    "Új belépő Feco ajánlására: „I Put My Entire Claude & Grok Setup In My Glasses” (Better Creating) – saját Claude egy okosszemüvegen, közös tudástárral. Az útmutató szemüveg nélkül is használható.",
+    "Az Archívumba került: „AI News: We Got A Flood of New AI This Week!” (Matt Wolfe). Teljes oldala megmaradt.",
+    "Három új eszközoldal: Notion, Tailscale, Even Realities G2."
+   ],
+   "en": [
+    "New entry recommended by Feco: “I Put My Entire Claude & Grok Setup In My Glasses” (Better Creating) – your own Claude on smart glasses, backed by a shared knowledge base. The guide works without the glasses too.",
+    "Moved to the Archive: “AI News: We Got A Flood of New AI This Week!” (Matt Wolfe). Its full page is kept.",
+    "Three new tool pages: Notion, Tailscale, Even Realities G2."
+   ]
+  },
   {
    "v": "1.9",
    "stamp": "2027-01-01",

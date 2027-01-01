@@ -61,3 +61,6 @@ paper|Az eredeti cikk vagy közlemény||Az elsődleges forrás, a videó leírá
 cuprio|Cuprio||AI-val vezérelhető nyomtatottáramkör-tervező|PCB design tool that an AI can drive
 voicestudio|VoiceStudio||Nyílt forráskódú hangstúdió, a saját gépeden fut|Open-source voice studio that runs on your own computer
 antigravity|Google Antigravity|https://antigravity.google/|A Google ügynökös fejlesztőkörnyezete|Google's agentic development environment
+notion|Notion|https://www.notion.com/|Jegyzet- és tudástár, amelyhez AI-k is csatlakoztathatók|Notes and knowledge base that AIs can connect to
+tailscale|Tailscale|https://tailscale.com/|Magánhálózat a saját eszközeid között|Private network between your own devices
+eveng2|Even Realities G2|https://www.evenrealities.com/|Kamera nélküli okosszemüveg szöveges kijelzővel|Camera-free smart glasses with a text display

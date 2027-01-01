@@ -1058,3 +1058,15 @@ s: 9:24 ~ Connect VoiceStudio to Antigravity With MCP
 s: 11:59 ~ Clone Your Voice With AI for Free
 s: 14:09 ~ Design a Brand-New AI Voice
 s: 15:20 ~ Turn a Story Into a Multi-Voice Audiobook
+
+=WPwUjpweXcM|agentdev|ccode,claude,mcp,notion,tailscale,eveng2
+x.hu: egyetlen közös tudástár az utasításaimmal, skilljeimmel és futó projektjeimmel, amelyet a Claude és egy másik AI is ugyanonnan olvas, és amelyet telefonról, hanggal is elérek (okosszemüveg nem szükséges)
+x.en: one shared knowledge base with my instructions, skills and current projects that both Claude and another AI read from the same place, reachable from my phone by voice (no smart glasses needed)
+m.hu: Simon az Even Realities G2 szemüvegre köti a saját Claude-rendszerét: a szemüveg a telefonos alkalmazáson és egy Tailscale-magánhálózaton át éri el a Macen futó Claude Code-ot, amely a Notionban tárolt utasításokat, skilleket és emlékeket használja. Slack- és e-mail-összefoglalót kér, feladatot vesz fel, weboldalt javíttat séta közben. A gépnek végig ébren kell lennie, és egyszerre egy kérdést kezel. A hasznos rész szemüveg nélkül is megépíthető: a közös tudástár.
+m.en: Simon connects his own Claude setup to Even Realities G2 glasses: through the phone app and a private Tailscale network they reach Claude Code on his Mac, which uses instructions, skills and memories kept in Notion. He asks for Slack and email summaries, adds tasks and has a website fixed while walking. The computer must stay awake, and it handles one question at a time. The useful part can be built without the glasses: the shared knowledge base.
+s: 1:19 ~ How I put my own AI on the Even Realities G2 glasses
+s: 3:36 ~ Connecting my own set up to Even AI
+s: 7:10 ~ What I actually use it for
+s: 8:33 ~ Even Realities Conversate and the knowledge base
+s: 12:07 ~ What still needs work
+s: 13:46 ~ Are The Even Realities G2 Glasses worth it
